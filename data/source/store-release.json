@@ -1,0 +1,513 @@
+{
+  "fetched_utc": "2026-12-08T12:25:10.785236+00:00",
+  "source": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/",
+  "items": [
+    {
+      "appid": 427410,
+      "name": "Abiotic Factor",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1753205877
+      }
+    },
+    {
+      "appid": 553850,
+      "name": "HELLDIVERS™ 2",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1707382200
+      }
+    },
+    {
+      "appid": 813230,
+      "name": "ANIMAL WELL",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1715259611
+      }
+    },
+    {
+      "appid": 850190,
+      "name": "Goat Simulator 3",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1708005701
+      }
+    },
+    {
+      "appid": 934700,
+      "name": "Dead Island 2",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1713797578
+      }
+    },
+    {
+      "appid": 1001270,
+      "name": "Kebab Chefs! - Restaurant Simulator",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1781196993,
+        "original_steam_release_date": 1705687210,
+        "release_from_early_access_date": 1781161200,
+        "release_from_early_access_style": 1
+      }
+    },
+    {
+      "appid": 1145350,
+      "name": "Hades II",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1758816089,
+        "original_steam_release_date": 1715014173
+      }
+    },
+    {
+      "appid": 1177980,
+      "name": "Little Kitty, Big City",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1715270262
+      }
+    },
+    {
+      "appid": 1214650,
+      "name": "SOUTH PARK: SNOW DAY!",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1711461451
+      }
+    },
+    {
+      "appid": 1249970,
+      "name": "Test Drive Unlimited Solar Crown",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1726156807
+      }
+    },
+    {
+      "appid": 1310410,
+      "name": "Alone in the Dark",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1710943014
+      }
+    },
+    {
+      "appid": 1363080,
+      "name": "Manor Lords",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1714136367,
+        "is_early_access": true
+      }
+    },
+    {
+      "appid": 1373960,
+      "name": "INDIKA",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1714658277
+      }
+    },
+    {
+      "appid": 1422440,
+      "name": "Cataclismo",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1742488793,
+        "original_steam_release_date": 1721652936
+      }
+    },
+    {
+      "appid": 1575940,
+      "name": "Sins of a Solar Empire II",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1723723590
+      }
+    },
+    {
+      "appid": 1623730,
+      "name": "Palworld",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1783652772,
+        "original_steam_release_date": 1705651175,
+        "release_from_early_access_date": 1783666800,
+        "release_from_early_access_style": 1
+      }
+    },
+    {
+      "appid": 1708850,
+      "name": "Drug Dealer Simulator 2",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1718893274
+      }
+    },
+    {
+      "appid": 1778820,
+      "name": "TEKKEN 8",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1706223600
+      }
+    },
+    {
+      "appid": 1785650,
+      "name": "TopSpin 2K25",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1714104480
+      }
+    },
+    {
+      "appid": 1812450,
+      "name": "Bellwright",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1713873625,
+        "is_early_access": true
+      }
+    },
+    {
+      "appid": 1840080,
+      "name": "Homeworld 3",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1715622480
+      }
+    },
+    {
+      "appid": 1859910,
+      "name": "Legend of Mortal",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1718348400
+      }
+    },
+    {
+      "appid": 1887840,
+      "name": "Another Crab's Treasure",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1714060476
+      }
+    },
+    {
+      "appid": 1898300,
+      "name": "ASKA",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1718895248,
+        "is_early_access": true
+      }
+    },
+    {
+      "appid": 1928980,
+      "name": "Nightingale",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1708448158,
+        "is_early_access": true
+      }
+    },
+    {
+      "appid": 1934680,
+      "name": "Age of Mythology: Retold",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1725469217
+      }
+    },
+    {
+      "appid": 1979440,
+      "name": "SAND LAND",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1714082632
+      }
+    },
+    {
+      "appid": 2012510,
+      "name": "Stormgate",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1754419930
+      }
+    },
+    {
+      "appid": 2015270,
+      "name": "Rotwood",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1772551519,
+        "original_steam_release_date": 1713976340
+      }
+    },
+    {
+      "appid": 2076010,
+      "name": "UNDER NIGHT IN-BIRTH II Sys:Celes",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1706137206
+      }
+    },
+    {
+      "appid": 2139460,
+      "name": "Once Human",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1720555235
+      }
+    },
+    {
+      "appid": 2142790,
+      "name": "Fields of Mistria",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1785944790,
+        "original_steam_release_date": 1722876530,
+        "release_from_early_access_date": 1785913200,
+        "release_from_early_access_style": 1
+      }
+    },
+    {
+      "appid": 2183900,
+      "name": "Warhammer 40,000: Space Marine 2",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1725898216
+      }
+    },
+    {
+      "appid": 2187220,
+      "name": "Apollo Justice: Ace Attorney Trilogy",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1706159032
+      }
+    },
+    {
+      "appid": 2215430,
+      "name": "Ghost of Tsushima DIRECTOR'S CUT",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1715871540
+      }
+    },
+    {
+      "appid": 2315690,
+      "name": "WWE 2K24",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1709874296
+      }
+    },
+    {
+      "appid": 2358720,
+      "name": "Black Myth: Wukong",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1724119114
+      }
+    },
+    {
+      "appid": 2366980,
+      "name": "Thank Goodness You're Here!",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1722527998
+      }
+    },
+    {
+      "appid": 2378620,
+      "name": "Anomaly Agent",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1706107876
+      }
+    },
+    {
+      "appid": 2384620,
+      "name": "Out of the Park Baseball 25",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1710523310
+      }
+    },
+    {
+      "appid": 2401970,
+      "name": "Ace Attorney Investigations Collection",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1725595431
+      }
+    },
+    {
+      "appid": 2406770,
+      "name": "Bodycam",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1717801177,
+        "is_early_access": true
+      }
+    },
+    {
+      "appid": 2426960,
+      "name": "Summoners War",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1704679239
+      }
+    },
+    {
+      "appid": 2437170,
+      "name": "SMITE 2",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1724756340,
+        "is_early_access": true
+      }
+    },
+    {
+      "appid": 2446550,
+      "name": "STAR WARS™: Battlefront Classic Collection",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1710392072
+      }
+    },
+    {
+      "appid": 2449710,
+      "name": "Town of Sins",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1711368120
+      }
+    },
+    {
+      "appid": 2484250,
+      "name": "ASTRA: Knights of Veda",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1712017860
+      }
+    },
+    {
+      "appid": 2488620,
+      "name": "F1® 24",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1717167600
+      }
+    },
+    {
+      "appid": 2495450,
+      "name": "Winter Memories",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1704499200
+      }
+    },
+    {
+      "appid": 2524890,
+      "name": "Pixel Gun 3D: PC Edition",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1712071560
+      }
+    },
+    {
+      "appid": 2526380,
+      "name": "Sword of Convallaria",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1722469504
+      }
+    },
+    {
+      "appid": 2552450,
+      "name": "KINGDOM HEARTS III + Re Mind (DLC)",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1718294941
+      }
+    },
+    {
+      "appid": 2582560,
+      "name": "EA SPORTS™ Madden NFL 25",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1723780500
+      }
+    },
+    {
+      "appid": 2593370,
+      "name": "The Hungry Lamb: Traveling in the Late Ming Dynasty",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1713844680
+      }
+    },
+    {
+      "appid": 2622000,
+      "name": "Astral Party ",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1709168725
+      }
+    },
+    {
+      "appid": 2634890,
+      "name": "MARVEL vs. CAPCOM Fighting Collection: Arcade Classics",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1726113756
+      }
+    },
+    {
+      "appid": 2698780,
+      "name": "ContractVille",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1748297151,
+        "original_steam_release_date": 1717181954
+      }
+    },
+    {
+      "appid": 2698940,
+      "name": "The Crew Motorfest",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1713459600
+      }
+    },
+    {
+      "appid": 2707930,
+      "name": "Palia",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1711391760
+      }
+    },
+    {
+      "appid": 2808930,
+      "name": "Lust Goddess",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1708513140
+      }
+    },
+    {
+      "appid": 2878980,
+      "name": "NBA 2K25",
+      "success": 1,
+      "release": {
+        "steam_release_date": 1725422523
+      }
+    }
+  ]
+}
