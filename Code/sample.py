@@ -147,9 +147,12 @@ def prepare(fetch=False):
             if appid not in output:
                 for entry in disclosed[disclosed.app_id == appid].to_dict("records"):
                     report_day = date.fromisoformat(entry["report_date"])
+                    reference_day = date.fromisoformat(entry["comparison_date"])
                     disclosure_checks.append(dict(**entry, name=row["name"], release_day=launch,
                                                   release_day_number=(report_day - launch).days + 1,
-                                                  same_day_archive_estimate=sales.get(report_day)))
+                                                  same_day_archive_estimate=sales.get(report_day),
+                                                  comparison_day_number=(reference_day - launch).days + 1,
+                                                  comparison_date_archive_estimate=sales.get(reference_day)))
             output[appid] = row
     frame = pd.DataFrame(output.values()).sort_values(["release_day", "app_id"])
     frame.to_csv(DATA / "games.csv", index=False)

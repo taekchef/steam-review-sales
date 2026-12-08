@@ -1,0 +1,6646 @@
+{
+ "started_utc": "2026-12-08T13:29:51+00:00",
+ "finished_utc": "2026-12-08T13:32:09+00:00",
+ "catalog": {
+  "4000": {
+   "status": 1,
+   "name": "Garry's Mod",
+   "release": {
+    "steam_release_date": 1164826920,
+    "original_release_date": 1164787200,
+    "mac_release_date": 1285264920
+   },
+   "error": ""
+  },
+  "107410": {
+   "status": 1,
+   "name": "Arma 3",
+   "release": {
+    "steam_release_date": 1378969200
+   },
+   "error": ""
+  },
+  "214950": {
+   "status": 1,
+   "name": "Total War: ROME II - Emperor Edition",
+   "release": {
+    "steam_release_date": 1378105200
+   },
+   "error": ""
+  },
+  "223470": {
+   "status": 1,
+   "name": "POSTAL 2",
+   "release": {
+    "steam_release_date": 1351877280,
+    "original_release_date": 1050303600,
+    "mac_release_date": 1356021720
+   },
+   "error": ""
+  },
+  "231430": {
+   "status": 1,
+   "name": "Company of Heroes 2",
+   "release": {
+    "steam_release_date": 1372179600
+   },
+   "error": ""
+  },
+  "233860": {
+   "status": 1,
+   "name": "Kenshi",
+   "release": {
+    "steam_release_date": 1544108400
+   },
+   "error": ""
+  },
+  "252490": {
+   "status": 1,
+   "name": "Rust",
+   "release": {
+    "steam_release_date": 1518112367
+   },
+   "error": ""
+  },
+  "326410": {
+   "status": 1,
+   "name": "Windward",
+   "release": {
+    "steam_release_date": 1431438020,
+    "original_release_date": 1431414000
+   },
+   "error": ""
+  },
+  "342560": {
+   "status": 1,
+   "name": "Airships: Conquer the Skies",
+   "release": {
+    "steam_release_date": 1534429980,
+    "original_steam_release_date": 1424880000
+   },
+   "error": ""
+  },
+  "377840": {
+   "status": 1,
+   "name": "FINAL FANTASY IX",
+   "release": {
+    "steam_release_date": 1460617221,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "393380": {
+   "status": 1,
+   "name": "Squad",
+   "release": {
+    "steam_release_date": 1600884000,
+    "original_steam_release_date": 1450166340
+   },
+   "error": ""
+  },
+  "394360": {
+   "status": 1,
+   "name": "Hearts of Iron IV",
+   "release": {
+    "steam_release_date": 1465228620
+   },
+   "error": ""
+  },
+  "410900": {
+   "status": 1,
+   "name": "Forts",
+   "release": {
+    "steam_release_date": 1492599625,
+    "original_release_date": 1492585200
+   },
+   "error": ""
+  },
+  "435150": {
+   "status": 1,
+   "name": "Divinity: Original Sin 2 - Definitive Edition",
+   "release": {
+    "steam_release_date": 1505401200,
+    "original_release_date": 1505372400
+   },
+   "error": ""
+  },
+  "445220": {
+   "status": 1,
+   "name": "Avorion",
+   "release": {
+    "steam_release_date": 1583762484,
+    "original_steam_release_date": 1485182076
+   },
+   "error": ""
+  },
+  "446800": {
+   "status": 1,
+   "name": "Transport Fever",
+   "release": {
+    "steam_release_date": 1478592060
+   },
+   "error": ""
+  },
+  "453090": {
+   "status": 1,
+   "name": "Parkitect",
+   "release": {
+    "steam_release_date": 1543511423,
+    "original_steam_release_date": 1462463993
+   },
+   "error": ""
+  },
+  "463530": {
+   "status": 1,
+   "name": "Empires of the Undergrowth",
+   "release": {
+    "steam_release_date": 1717776742,
+    "original_steam_release_date": 1512154910
+   },
+   "error": ""
+  },
+  "529340": {
+   "status": 1,
+   "name": "Victoria 3",
+   "release": {
+    "steam_release_date": 1666713602
+   },
+   "error": ""
+  },
+  "597180": {
+   "status": 1,
+   "name": "Old World",
+   "release": {
+    "steam_release_date": 1652943590,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "602960": {
+   "status": 1,
+   "name": "Barotrauma",
+   "release": {
+    "steam_release_date": 1678725605,
+    "original_release_date": 0,
+    "original_steam_release_date": 1559750440
+   },
+   "error": ""
+  },
+  "606800": {
+   "status": 1,
+   "name": "Startup Company",
+   "release": {
+    "steam_release_date": 1586538113,
+    "original_steam_release_date": 1502456415
+   },
+   "error": ""
+  },
+  "611790": {
+   "status": 1,
+   "name": "House Party",
+   "release": {
+    "steam_release_date": 1657929797,
+    "original_steam_release_date": 1498821780
+   },
+   "error": ""
+  },
+  "613830": {
+   "status": 1,
+   "name": "CHRONO TRIGGER®",
+   "release": {
+    "steam_release_date": 1519750440
+   },
+   "error": ""
+  },
+  "619820": {
+   "status": 1,
+   "name": "Heroes of Hammerwatch II",
+   "release": {
+    "steam_release_date": 1736893073
+   },
+   "error": ""
+  },
+  "637650": {
+   "status": 1,
+   "name": "FINAL FANTASY XV WINDOWS EDITION",
+   "release": {
+    "steam_release_date": 1520355600
+   },
+   "error": ""
+  },
+  "671860": {
+   "status": 1,
+   "name": "BattleBit Remastered",
+   "release": {
+    "steam_release_date": 1686840122,
+    "original_release_date": 0,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "674500": {
+   "status": 1,
+   "name": "Total Tank Simulator",
+   "release": {
+    "steam_release_date": 1589986958
+   },
+   "error": ""
+  },
+  "703080": {
+   "status": 1,
+   "name": "Planet Zoo",
+   "release": {
+    "steam_release_date": 1572954900,
+    "original_release_date": 1572940800
+   },
+   "error": ""
+  },
+  "779340": {
+   "status": 1,
+   "name": "Total War: THREE KINGDOMS",
+   "release": {
+    "steam_release_date": 1558620000
+   },
+   "error": ""
+  },
+  "784150": {
+   "status": 1,
+   "name": "Workers & Resources: Soviet Republic",
+   "release": {
+    "steam_release_date": 1718899558,
+    "original_steam_release_date": 1552658108
+   },
+   "error": ""
+  },
+  "807120": {
+   "status": 1,
+   "name": "Iratus: Lord of the Dead",
+   "release": {
+    "steam_release_date": 1587663188,
+    "original_release_date": 0,
+    "original_steam_release_date": 1563983923
+   },
+   "error": ""
+  },
+  "863590": {
+   "status": 1,
+   "name": "Starcom: Nexus",
+   "release": {
+    "steam_release_date": 1576173951,
+    "original_steam_release_date": 1544634041
+   },
+   "error": ""
+  },
+  "887570": {
+   "status": 1,
+   "name": "NEBULOUS: Fleet Command",
+   "release": {
+    "steam_release_date": 1644595253,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "975370": {
+   "status": 1,
+   "name": "Dwarf Fortress",
+   "release": {
+    "steam_release_date": 1670338727
+   },
+   "error": ""
+  },
+  "1028310": {
+   "status": 1,
+   "name": "BOOK OF HOURS",
+   "release": {
+    "steam_release_date": 1692291600
+   },
+   "error": ""
+  },
+  "1066780": {
+   "status": 1,
+   "name": "Transport Fever 2",
+   "release": {
+    "steam_release_date": 1576054800
+   },
+   "error": ""
+  },
+  "1094520": {
+   "status": 1,
+   "name": "Sands of Salzaar",
+   "release": {
+    "steam_release_date": 1639623672,
+    "original_release_date": 0,
+    "original_steam_release_date": 1578018480
+   },
+   "error": ""
+  },
+  "1114220": {
+   "status": 1,
+   "name": "Gedonia",
+   "release": {
+    "steam_release_date": 1665741218,
+    "original_steam_release_date": 1591031900
+   },
+   "error": ""
+  },
+  "1118520": {
+   "status": 1,
+   "name": "Paralives",
+   "release": {
+    "steam_release_date": 1779717649,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "1119730": {
+   "status": 1,
+   "name": "Ranch Simulator: Build, Hunt, Farm",
+   "release": {
+    "steam_release_date": 1699030542,
+    "original_release_date": 0,
+    "original_steam_release_date": 1614868249
+   },
+   "error": ""
+  },
+  "1142710": {
+   "status": 1,
+   "name": "Total War: WARHAMMER III",
+   "release": {
+    "steam_release_date": 1645077600
+   },
+   "error": ""
+  },
+  "1149460": {
+   "status": 1,
+   "name": "ICARUS",
+   "release": {
+    "steam_release_date": 1638566880
+   },
+   "error": ""
+  },
+  "1173400": {
+   "status": 1,
+   "name": "Futa Fix Dick Dine and Dash",
+   "release": {
+    "steam_release_date": 1608606974,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "1194930": {
+   "status": 1,
+   "name": "Blackthorn Arena",
+   "release": {
+    "steam_release_date": 1589940975,
+    "original_release_date": 1579248000,
+    "original_steam_release_date": 1579304979
+   },
+   "error": ""
+  },
+  "1366540": {
+   "status": 1,
+   "name": "Dyson Sphere Program",
+   "release": {
+    "steam_release_date": 1611212340,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "1422440": {
+   "status": 1,
+   "name": "Cataclismo",
+   "release": {
+    "steam_release_date": 1742488793,
+    "original_steam_release_date": 1721652936
+   },
+   "error": ""
+  },
+  "1483870": {
+   "status": 1,
+   "name": "Draw & Guess",
+   "release": {
+    "steam_release_date": 1615544574,
+    "original_steam_release_date": 1609106582
+   },
+   "error": ""
+  },
+  "1534980": {
+   "status": 1,
+   "name": "Terminus: Zombie Survivors",
+   "release": {
+    "steam_release_date": 1724079738,
+    "original_steam_release_date": 1614586009
+   },
+   "error": ""
+  },
+  "1592280": {
+   "status": 1,
+   "name": "Selaco",
+   "release": {
+    "steam_release_date": 1717164081,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "1604270": {
+   "status": 1,
+   "name": "Broken Arrow",
+   "release": {
+    "steam_release_date": 1750348800
+   },
+   "error": ""
+  },
+  "1611600": {
+   "status": 1,
+   "name": "WARNO",
+   "release": {
+    "steam_release_date": 1716448500
+   },
+   "error": ""
+  },
+  "1631270": {
+   "status": 1,
+   "name": "StarRupture",
+   "release": {
+    "steam_release_date": 1767707743,
+    "release_from_early_access_date": 1798790400,
+    "release_from_early_access_style": 4,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "1700870": {
+   "status": 1,
+   "name": "Clanfolk",
+   "release": {
+    "steam_release_date": 1657814240,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "1782120": {
+   "status": 1,
+   "name": "ZERO Sievert",
+   "release": {
+    "steam_release_date": 1729697047,
+    "original_steam_release_date": 1668527898
+   },
+   "error": ""
+  },
+  "1822060": {
+   "status": 1,
+   "name": "Those Who Rule",
+   "release": {
+    "steam_release_date": 1737986490
+   },
+   "error": ""
+  },
+  "1850740": {
+   "status": 1,
+   "name": "Ghost Watchers",
+   "release": {
+    "steam_release_date": 1753365896,
+    "original_steam_release_date": 1659016123
+   },
+   "error": ""
+  },
+  "1857090": {
+   "status": 1,
+   "name": "Norland",
+   "release": {
+    "steam_release_date": 1721307370,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "1867240": {
+   "status": 1,
+   "name": "WARDOGS",
+   "release": {
+    "steam_release_date": 1789055884,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "1963610": {
+   "status": 1,
+   "name": "Road to Vostok",
+   "release": {
+    "steam_release_date": 1775573761,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "1989270": {
+   "status": 1,
+   "name": "Slay the Princess — The Pristine Cut",
+   "release": {
+    "steam_release_date": 1698069541
+   },
+   "error": ""
+  },
+  "2004080": {
+   "status": 1,
+   "name": "Furnish Master",
+   "release": {
+    "steam_release_date": 1708405192,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "2101390": {
+   "status": 1,
+   "name": "Lost and Found Co.",
+   "release": {
+    "steam_release_date": 1772783862
+   },
+   "error": ""
+  },
+  "2103140": {
+   "status": 1,
+   "name": "Magicraft",
+   "release": {
+    "steam_release_date": 1730514735,
+    "original_steam_release_date": 1698891896
+   },
+   "error": ""
+  },
+  "2113850": {
+   "status": 1,
+   "name": "Spirit City: Lofi Sessions",
+   "release": {
+    "steam_release_date": 1712573830
+   },
+   "error": ""
+  },
+  "2119830": {
+   "status": 1,
+   "name": "MISERY",
+   "release": {
+    "steam_release_date": 1761231630
+   },
+   "error": ""
+  },
+  "2132850": {
+   "status": 1,
+   "name": "Rabbit and Steel",
+   "release": {
+    "steam_release_date": 1715270182
+   },
+   "error": ""
+  },
+  "2140020": {
+   "status": 1,
+   "name": "Stronghold: Definitive Edition",
+   "release": {
+    "steam_release_date": 1699375537
+   },
+   "error": ""
+  },
+  "2162800": {
+   "status": 1,
+   "name": "shapez 2 - Factory",
+   "release": {
+    "steam_release_date": 1776943550,
+    "original_steam_release_date": 1723718829,
+    "release_from_early_access_date": 1776927600,
+    "release_from_early_access_style": 1
+   },
+   "error": ""
+  },
+  "2186990": {
+   "status": 1,
+   "name": "Fatekeeper",
+   "release": {
+    "steam_release_date": 1780419403,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "2225960": {
+   "status": 1,
+   "name": "Noobs Are Coming",
+   "release": {
+    "steam_release_date": 1764253711,
+    "original_steam_release_date": 1752591010
+   },
+   "error": ""
+  },
+  "2253100": {
+   "status": 1,
+   "name": "Everwind",
+   "release": {
+    "steam_release_date": 1773765900,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "2351890": {
+   "status": 1,
+   "name": "BloodDome99",
+   "release": {
+    "steam_release_date": 1731691254,
+    "original_steam_release_date": 1701713487
+   },
+   "error": ""
+  },
+  "2400160": {
+   "status": 1,
+   "name": "Glyphica: Typing Survival",
+   "release": {
+    "steam_release_date": 1728482429,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "2408820": {
+   "status": 1,
+   "name": "Luma Island",
+   "release": {
+    "steam_release_date": 1732096458
+   },
+   "error": ""
+  },
+  "2432860": {
+   "status": 1,
+   "name": "MENACE",
+   "release": {
+    "steam_release_date": 1770299805,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "2444750": {
+   "status": 1,
+   "name": "Shape of Dreams",
+   "release": {
+    "steam_release_date": 1757555859
+   },
+   "error": ""
+  },
+  "2479810": {
+   "status": 1,
+   "name": "Gray Zone Warfare",
+   "release": {
+    "steam_release_date": 1714469908,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "2499520": {
+   "status": 1,
+   "name": "Be My Horde",
+   "release": {
+    "steam_release_date": 1718730018,
+    "release_from_early_access_date": 1798790400,
+    "release_from_early_access_style": 4,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "2504090": {
+   "status": 1,
+   "name": "Heroes of Valor",
+   "release": {
+    "steam_release_date": 1749740403,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "2525310": {
+   "status": 1,
+   "name": "Drop Duchy",
+   "release": {
+    "steam_release_date": 1746456799
+   },
+   "error": ""
+  },
+  "2532550": {
+   "status": 1,
+   "name": "LIZARDS MUST DIE",
+   "release": {
+    "steam_release_date": 1695812471
+   },
+   "error": ""
+  },
+  "2583430": {
+   "status": 1,
+   "name": "Alice in the Nightmare Land",
+   "release": {
+    "steam_release_date": 1717815625
+   },
+   "error": ""
+  },
+  "2646460": {
+   "status": 1,
+   "name": "Soulmask",
+   "release": {
+    "steam_release_date": 1775790000,
+    "release_from_early_access_date": 1775804400,
+    "release_from_early_access_style": 1
+   },
+   "error": ""
+  },
+  "2665680": {
+   "status": 1,
+   "name": "Tower of Babel: Survivors of Chaos",
+   "release": {
+    "steam_release_date": 1779789411,
+    "original_steam_release_date": 1747699176,
+    "release_from_early_access_date": 1779778800,
+    "release_from_early_access_style": 1
+   },
+   "error": ""
+  },
+  "2666510": {
+   "status": 1,
+   "name": "Rusty's Retirement",
+   "release": {
+    "steam_release_date": 1714133095
+   },
+   "error": ""
+  },
+  "2683150": {
+   "status": 1,
+   "name": "Ale & Tale Tavern",
+   "release": {
+    "steam_release_date": 1725530304
+   },
+   "error": ""
+  },
+  "2692990": {
+   "status": 1,
+   "name": "DON'T SCREAM TOGETHER",
+   "release": {
+    "steam_release_date": 1764784489
+   },
+   "error": ""
+  },
+  "2698420": {
+   "status": 1,
+   "name": "Restore Your Island",
+   "release": {
+    "steam_release_date": 1775735482
+   },
+   "error": ""
+  },
+  "2756920": {
+   "status": 1,
+   "name": "Keep Driving",
+   "release": {
+    "steam_release_date": 1738846829
+   },
+   "error": ""
+  },
+  "2784470": {
+   "status": 1,
+   "name": "9 Kings",
+   "release": {
+    "steam_release_date": 1794510073,
+    "original_steam_release_date": 1748004922,
+    "release_from_early_access_date": 1794470400,
+    "release_from_early_access_style": 1
+   },
+   "error": ""
+  },
+  "2827200": {
+   "status": 1,
+   "name": "MIMESIS",
+   "release": {
+    "steam_release_date": 1761548726,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "2841770": {
+   "status": 1,
+   "name": "Phantom Squad",
+   "release": {
+    "steam_release_date": 1752836506
+   },
+   "error": ""
+  },
+  "2868840": {
+   "status": 1,
+   "name": "Slay the Spire 2",
+   "release": {
+    "steam_release_date": 1772733048,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "2880730": {
+   "status": 1,
+   "name": "AI2U: With You 'Til The End",
+   "release": {
+    "steam_release_date": 1786561200,
+    "original_steam_release_date": 1737669600,
+    "release_from_early_access_date": 1786518000,
+    "release_from_early_access_style": 1
+   },
+   "error": ""
+  },
+  "2904040": {
+   "status": 1,
+   "name": "Cheap Car Repair",
+   "release": {
+    "steam_release_date": 1779976930
+   },
+   "error": ""
+  },
+  "2914150": {
+   "status": 1,
+   "name": "Yunyun Syndrome!? Rhythm Psychosis",
+   "release": {
+    "steam_release_date": 1777002720
+   },
+   "error": ""
+  },
+  "2956680": {
+   "status": 1,
+   "name": "LORT",
+   "release": {
+    "steam_release_date": 1769006794,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "2963800": {
+   "status": 1,
+   "name": "DrainSim",
+   "release": {
+    "steam_release_date": 1772560878,
+    "release_from_early_access_date": 1798790400,
+    "release_from_early_access_style": 4,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "3024040": {
+   "status": 1,
+   "name": "Stronghold Crusader: Definitive Edition",
+   "release": {
+    "steam_release_date": 1752590643
+   },
+   "error": ""
+  },
+  "3028310": {
+   "status": 1,
+   "name": "Nordhold",
+   "release": {
+    "steam_release_date": 1742921998
+   },
+   "error": ""
+  },
+  "3041230": {
+   "status": 1,
+   "name": "Windrose",
+   "release": {
+    "steam_release_date": 1776153329,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "3105440": {
+   "status": 1,
+   "name": "Heroes of Might and Magic: Olden Era",
+   "release": {
+    "steam_release_date": 1777553730,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "3114900": {
+   "status": 1,
+   "name": "Dread Flats",
+   "release": {
+    "steam_release_date": 1752198659
+   },
+   "error": ""
+  },
+  "3117820": {
+   "status": 1,
+   "name": "Sultan's Game",
+   "release": {
+    "steam_release_date": 1743390037
+   },
+   "error": ""
+  },
+  "3124540": {
+   "status": 1,
+   "name": "Far Far West",
+   "release": {
+    "steam_release_date": 1777381112,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "3156770": {
+   "status": 1,
+   "name": "Witchfire",
+   "release": {
+    "steam_release_date": 1727106719,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "3167020": {
+   "status": 1,
+   "name": "Escape From Duckov",
+   "release": {
+    "steam_release_date": 1760598013
+   },
+   "error": ""
+  },
+  "3199360": {
+   "status": 1,
+   "name": "Skull Horde",
+   "release": {
+    "steam_release_date": 1775833209
+   },
+   "error": ""
+  },
+  "3326230": {
+   "status": 1,
+   "name": "Hozy",
+   "release": {
+    "steam_release_date": 1774882336
+   },
+   "error": ""
+  },
+  "3373660": {
+   "status": 1,
+   "name": "Look Outside",
+   "release": {
+    "steam_release_date": 1742568322
+   },
+   "error": ""
+  },
+  "3398110": {
+   "status": 1,
+   "name": "The Walking Trade",
+   "release": {
+    "steam_release_date": 1772718375
+   },
+   "error": ""
+  },
+  "3405340": {
+   "status": 1,
+   "name": "Megabonk",
+   "release": {
+    "steam_release_date": 1758218421
+   },
+   "error": ""
+  },
+  "3412160": {
+   "status": 1,
+   "name": "The House Always Wins",
+   "release": {
+    "steam_release_date": 1779375611
+   },
+   "error": ""
+  },
+  "3417120": {
+   "status": 1,
+   "name": "Lakeside Bar",
+   "release": {
+    "steam_release_date": 1753943445
+   },
+   "error": ""
+  },
+  "3456800": {
+   "status": 1,
+   "name": "Rock Crusher",
+   "release": {
+    "steam_release_date": 1755534208
+   },
+   "error": ""
+  },
+  "3527290": {
+   "status": 1,
+   "name": "PEAK",
+   "release": {
+    "steam_release_date": 1750093261
+   },
+   "error": ""
+  },
+  "3552140": {
+   "status": 1,
+   "name": "Retro Rewind - Video Store Simulator",
+   "release": {
+    "steam_release_date": 1773755941
+   },
+   "error": ""
+  },
+  "3556750": {
+   "status": 1,
+   "name": "Warhammer 40,000: Dawn of War - Definitive Edition",
+   "release": {
+    "steam_release_date": 1755190560
+   },
+   "error": ""
+  },
+  "3570070": {
+   "status": 1,
+   "name": "Paddle Paddle Paddle",
+   "release": {
+    "steam_release_date": 1753448375
+   },
+   "error": ""
+  },
+  "3604780": {
+   "status": 1,
+   "name": "Sunken Engine",
+   "release": {
+    "steam_release_date": 1789044681,
+    "original_steam_release_date": 1760619085,
+    "release_from_early_access_date": 1789023600,
+    "release_from_early_access_style": 1
+   },
+   "error": ""
+  },
+  "3628950": {
+   "status": 1,
+   "name": "Succubus Successor: Delilah's Juicy Journey",
+   "release": {
+    "steam_release_date": 1782288032
+   },
+   "error": ""
+  },
+  "3641000": {
+   "status": 1,
+   "name": "The Incident at Galley House",
+   "release": {
+    "steam_release_date": 1784037786
+   },
+   "error": ""
+  },
+  "3682050": {
+   "status": 1,
+   "name": "Sickly Days and Summer Traces",
+   "release": {
+    "steam_release_date": 1750413592
+   },
+   "error": ""
+  },
+  "3726250": {
+   "status": 1,
+   "name": "My Little Cafe Nightmare",
+   "release": {
+    "steam_release_date": 1780412620,
+    "original_steam_release_date": 1761753628,
+    "release_from_early_access_date": 1780383600,
+    "release_from_early_access_style": 1
+   },
+   "error": ""
+  },
+  "3772240": {
+   "status": 1,
+   "name": "Void Miner – Incremental Asteroids Roguelite",
+   "release": {
+    "steam_release_date": 1763358967
+   },
+   "error": ""
+  },
+  "3829310": {
+   "status": 1,
+   "name": "Sublight",
+   "release": {
+    "steam_release_date": 1789480818,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "3834090": {
+   "status": 1,
+   "name": "YAPYAP",
+   "release": {
+    "steam_release_date": 1770141401
+   },
+   "error": ""
+  },
+  "3892270": {
+   "status": 1,
+   "name": "Gamble With Your Friends",
+   "release": {
+    "steam_release_date": 1777658518
+   },
+   "error": ""
+  },
+  "3910610": {
+   "status": 1,
+   "name": "Growing Things Up - Season 1",
+   "release": {
+    "steam_release_date": 1768741263
+   },
+   "error": ""
+  },
+  "3979870": {
+   "status": 1,
+   "name": "Birds Watching",
+   "release": {
+    "steam_release_date": 1772786422
+   },
+   "error": ""
+  },
+  "3985950": {
+   "status": 1,
+   "name": "R.I.P. - Reincarnation Insurance Program",
+   "release": {
+    "steam_release_date": 1789518600,
+    "original_steam_release_date": 1769392800
+   },
+   "error": ""
+  },
+  "4001890": {
+   "status": 1,
+   "name": "How to Fish",
+   "release": {
+    "steam_release_date": 1787234619
+   },
+   "error": ""
+  },
+  "4121170": {
+   "status": 1,
+   "name": "Fears to Fathom® - Scratch Creek",
+   "release": {
+    "steam_release_date": 1781110206
+   },
+   "error": ""
+  },
+  "4148240": {
+   "status": 1,
+   "name": "Road to Empress Ⅱ",
+   "release": {
+    "steam_release_date": 1780983628
+   },
+   "error": ""
+  },
+  "4173620": {
+   "status": 1,
+   "name": "I Know a Guy: Shady Life Simulator",
+   "release": {
+    "steam_release_date": 1790355616,
+    "original_steam_release_date": 1775062818,
+    "release_from_early_access_date": 1790319600,
+    "release_from_early_access_style": 1
+   },
+   "error": ""
+  },
+  "4174310": {
+   "status": 1,
+   "name": "Retail Hell",
+   "release": {
+    "steam_release_date": 1779379122
+   },
+   "error": ""
+  },
+  "4244510": {
+   "status": 1,
+   "name": "Pratfall",
+   "release": {
+    "steam_release_date": 1776679190
+   },
+   "error": ""
+  },
+  "4259360": {
+   "status": 1,
+   "name": "Milki Delivery",
+   "release": {
+    "steam_release_date": 1794927594
+   },
+   "error": ""
+  },
+  "4272270": {
+   "status": 1,
+   "name": "It's Chopping Time!",
+   "release": {
+    "steam_release_date": 1784279478
+   },
+   "error": ""
+  },
+  "4304900": {
+   "status": 1,
+   "name": "Big Dig",
+   "release": {
+    "steam_release_date": 1792418289
+   },
+   "error": ""
+  },
+  "4348910": {
+   "status": 1,
+   "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+   "release": {
+    "steam_release_date": 1793192022
+   },
+   "error": ""
+  },
+  "4358310": {
+   "status": 1,
+   "name": "Coin Tavern",
+   "release": {
+    "steam_release_date": 1784816429
+   },
+   "error": ""
+  },
+  "4409870": {
+   "status": 1,
+   "name": "Slots & Diapers",
+   "release": {
+    "steam_release_date": 1780490993
+   },
+   "error": ""
+  },
+  "4421010": {
+   "status": 1,
+   "name": "Bills Must Be Paid",
+   "release": {
+    "steam_release_date": 1785344408
+   },
+   "error": ""
+  },
+  "4426850": {
+   "status": 1,
+   "name": "Little Girl On Earth Asking Why She Asking Why",
+   "release": {
+    "steam_release_date": 1772611331
+   },
+   "error": ""
+  },
+  "4486870": {
+   "status": 1,
+   "name": "FEED THE AI",
+   "release": {
+    "steam_release_date": 1787579981
+   },
+   "error": ""
+  },
+  "4573090": {
+   "status": 1,
+   "name": "Pibcremental",
+   "release": {
+    "steam_release_date": 1789387083
+   },
+   "error": ""
+  },
+  "4609770": {
+   "status": 1,
+   "name": "Not Quite Dead: Open World Survival",
+   "release": {
+    "steam_release_date": 1788282383,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "4656000": {
+   "status": 1,
+   "name": "BOMBANANA!",
+   "release": {
+    "steam_release_date": 1788351952
+   },
+   "error": ""
+  },
+  "4680930": {
+   "status": 1,
+   "name": "Garbage Growth",
+   "release": {
+    "steam_release_date": 1782219685
+   },
+   "error": ""
+  },
+  "4704690": {
+   "status": 1,
+   "name": "MECCHA CHAMELEON",
+   "release": {
+    "steam_release_date": 1781060378
+   },
+   "error": ""
+  },
+  "4834070": {
+   "status": 1,
+   "name": "Don't Sleep With The Fishes",
+   "release": {
+    "steam_release_date": 1782468659
+   },
+   "error": ""
+  },
+  "6510": {
+   "status": 1,
+   "name": "Lost Planet™: Extreme Condition",
+   "release": {
+    "steam_release_date": 1182895200,
+    "original_release_date": 1182841200
+   },
+   "error": ""
+  },
+  "21660": {
+   "status": 1,
+   "name": "Street Fighter® IV",
+   "release": {
+    "steam_release_date": 1246950000,
+    "original_release_date": 1246950000
+   },
+   "error": ""
+  },
+  "21670": {
+   "status": 1,
+   "name": "Bionic Commando",
+   "release": {
+    "steam_release_date": 1248796800,
+    "original_release_date": 1248764400
+   },
+   "error": ""
+  },
+  "21690": {
+   "status": 1,
+   "name": "Resident Evil 5",
+   "release": {
+    "steam_release_date": 1252998000,
+    "original_release_date": 1252998000
+   },
+   "error": ""
+  },
+  "45740": {
+   "status": 1,
+   "name": "Dead Rising® 2",
+   "release": {
+    "steam_release_date": 1285646400,
+    "original_release_date": 1285570800
+   },
+   "error": ""
+  },
+  "45750": {
+   "status": 1,
+   "name": "Lost Planet® 2",
+   "release": {
+    "steam_release_date": 1287158400,
+    "original_release_date": 1287126000
+   },
+   "error": ""
+  },
+  "45760": {
+   "status": 1,
+   "name": "Ultra Street Fighter® IV",
+   "release": {
+    "steam_release_date": 0,
+    "original_release_date": 1407394800
+   },
+   "error": ""
+  },
+  "45770": {
+   "status": 1,
+   "name": "Dead Rising 2: Off the Record",
+   "release": {
+    "steam_release_date": 1318350540,
+    "original_release_date": 1318316400
+   },
+   "error": ""
+  },
+  "49520": {
+   "status": 1,
+   "name": "Borderlands 2",
+   "release": {
+    "steam_release_date": 1347940800,
+    "mac_release_date": 1353446520,
+    "linux_release_date": 1412097480
+   },
+   "error": ""
+  },
+  "105600": {
+   "status": 1,
+   "name": "Terraria",
+   "release": {
+    "steam_release_date": 1305568020
+   },
+   "error": ""
+  },
+  "107100": {
+   "status": 1,
+   "name": "Bastion",
+   "release": {
+    "steam_release_date": 1313514000,
+    "linux_release_date": 1360798380
+   },
+   "error": ""
+  },
+  "203160": {
+   "status": 1,
+   "name": "Tomb Raider Game of the Year",
+   "release": {
+    "steam_release_date": 1362459600,
+    "mac_release_date": 1391114880
+   },
+   "error": ""
+  },
+  "209120": {
+   "status": 1,
+   "name": "Street Fighter X Tekken",
+   "release": {
+    "steam_release_date": 1336751220,
+    "original_release_date": 1336719600
+   },
+   "error": ""
+  },
+  "213670": {
+   "status": 1,
+   "name": "South Park™: The Stick of Truth™",
+   "release": {
+    "steam_release_date": 1393908840,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "214490": {
+   "status": 1,
+   "name": "Alien: Isolation",
+   "release": {
+    "steam_release_date": 1412607600
+   },
+   "error": ""
+  },
+  "219640": {
+   "status": 1,
+   "name": "Chivalry: Medieval Warfare",
+   "release": {
+    "steam_release_date": 1350405000,
+    "mac_release_date": 1424913120,
+    "linux_release_date": 1424913120
+   },
+   "error": ""
+  },
+  "219990": {
+   "status": 1,
+   "name": "Grim Dawn",
+   "release": {
+    "steam_release_date": 1456423234
+   },
+   "error": ""
+  },
+  "220200": {
+   "status": 1,
+   "name": "Kerbal Space Program",
+   "release": {
+    "steam_release_date": 1430154000
+   },
+   "error": ""
+  },
+  "220440": {
+   "status": 1,
+   "name": "DmC: Devil May Cry",
+   "release": {
+    "steam_release_date": 1359090000,
+    "original_release_date": 1359014400
+   },
+   "error": ""
+  },
+  "221040": {
+   "status": 1,
+   "name": "Resident Evil 6",
+   "release": {
+    "steam_release_date": 1363884600,
+    "original_release_date": 1363935600
+   },
+   "error": ""
+  },
+  "222480": {
+   "status": 1,
+   "name": "Resident Evil Revelations",
+   "release": {
+    "steam_release_date": 1369108800,
+    "original_release_date": 1369033200
+   },
+   "error": ""
+  },
+  "222730": {
+   "status": 1,
+   "name": "Reus",
+   "release": {
+    "steam_release_date": 1368723000
+   },
+   "error": ""
+  },
+  "224760": {
+   "status": 1,
+   "name": "FEZ",
+   "release": {
+    "steam_release_date": 1367425860,
+    "mac_release_date": 1378918800,
+    "linux_release_date": 1378918800
+   },
+   "error": ""
+  },
+  "225540": {
+   "status": 1,
+   "name": "Just Cause™ 3",
+   "release": {
+    "steam_release_date": 1448928120
+   },
+   "error": ""
+  },
+  "227300": {
+   "status": 1,
+   "name": "Euro Truck Simulator 2",
+   "release": {
+    "steam_release_date": 1350061200,
+    "original_release_date": 1350543600
+   },
+   "error": ""
+  },
+  "228300": {
+   "status": 1,
+   "name": "Remember Me",
+   "release": {
+    "steam_release_date": 1370318760,
+    "original_release_date": 1370242800
+   },
+   "error": ""
+  },
+  "232430": {
+   "status": 1,
+   "name": "Gone Home",
+   "release": {
+    "steam_release_date": 1376588640
+   },
+   "error": ""
+  },
+  "234670": {
+   "status": 1,
+   "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst HD",
+   "release": {
+    "steam_release_date": 1382652060
+   },
+   "error": ""
+  },
+  "237630": {
+   "status": 1,
+   "name": "DuckTales: Remastered",
+   "release": {
+    "steam_release_date": 1376412720,
+    "original_release_date": 1376377200
+   },
+   "error": ""
+  },
+  "237850": {
+   "status": 1,
+   "name": "Dreamfall Chapters",
+   "release": {
+    "steam_release_date": 1500652800
+   },
+   "error": ""
+  },
+  "237930": {
+   "status": 1,
+   "name": "Transistor",
+   "release": {
+    "steam_release_date": 1400602140
+   },
+   "error": ""
+  },
+  "239030": {
+   "status": 1,
+   "name": "Papers, Please",
+   "release": {
+    "steam_release_date": 1375981200,
+    "linux_release_date": 1392226560
+   },
+   "error": ""
+  },
+  "239140": {
+   "status": 1,
+   "name": "Dying Light",
+   "release": {
+    "steam_release_date": 1422345480,
+    "original_release_date": 1422259200
+   },
+   "error": ""
+  },
+  "243470": {
+   "status": 1,
+   "name": "Watch_Dogs™",
+   "release": {
+    "steam_release_date": 1401112800
+   },
+   "error": ""
+  },
+  "244850": {
+   "status": 1,
+   "name": "Space Engineers",
+   "release": {
+    "steam_release_date": 1551376786,
+    "original_steam_release_date": 1382550972
+   },
+   "error": ""
+  },
+  "251570": {
+   "status": 1,
+   "name": "7 Days to Die",
+   "release": {
+    "steam_release_date": 1721925239,
+    "original_steam_release_date": 1386963008
+   },
+   "error": ""
+  },
+  "253230": {
+   "status": 1,
+   "name": "A Hat in Time",
+   "release": {
+    "steam_release_date": 1507237237
+   },
+   "error": ""
+  },
+  "254700": {
+   "status": 1,
+   "name": "Resident Evil 4 (2005)",
+   "release": {
+    "steam_release_date": 1393563420,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "255710": {
+   "status": 1,
+   "name": "Cities: Skylines",
+   "release": {
+    "steam_release_date": 1426003200,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "261550": {
+   "status": 1,
+   "name": "Mount & Blade II: Bannerlord",
+   "release": {
+    "steam_release_date": 1666681380
+   },
+   "error": ""
+  },
+  "262060": {
+   "status": 1,
+   "name": "Darkest Dungeon®",
+   "release": {
+    "steam_release_date": 1453226400,
+    "original_release_date": 1453190400
+   },
+   "error": ""
+  },
+  "265300": {
+   "status": 1,
+   "name": "Lords Of The Fallen™ 2014",
+   "release": {
+    "steam_release_date": 1414515480,
+    "original_release_date": 1414479600
+   },
+   "error": ""
+  },
+  "265550": {
+   "status": 1,
+   "name": "Dead Rising 3 Apocalypse Edition",
+   "release": {
+    "steam_release_date": 1409949600
+   },
+   "error": ""
+  },
+  "268910": {
+   "status": 1,
+   "name": "Cuphead",
+   "release": {
+    "steam_release_date": 1506693600,
+    "mac_release_date": 1540018800
+   },
+   "error": ""
+  },
+  "270880": {
+   "status": 1,
+   "name": "American Truck Simulator",
+   "release": {
+    "steam_release_date": 1454433666,
+    "original_release_date": 1454400000
+   },
+   "error": ""
+  },
+  "271590": {
+   "status": 1,
+   "name": "Grand Theft Auto V Legacy",
+   "release": {
+    "steam_release_date": 1428966000,
+    "original_release_date": 1428994800
+   },
+   "error": ""
+  },
+  "272510": {
+   "status": 1,
+   "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM Revolution",
+   "release": {
+    "steam_release_date": 1410818400
+   },
+   "error": ""
+  },
+  "274520": {
+   "status": 1,
+   "name": "Darkwood",
+   "release": {
+    "steam_release_date": 1502992909,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "281990": {
+   "status": 1,
+   "name": "Stellaris",
+   "release": {
+    "steam_release_date": 1462809420
+   },
+   "error": ""
+  },
+  "282070": {
+   "status": 1,
+   "name": "This War of Mine",
+   "release": {
+    "steam_release_date": 1415988000
+   },
+   "error": ""
+  },
+  "285380": {
+   "status": 1,
+   "name": "ON THE ROAD - The Truck Simulator",
+   "release": {
+    "steam_release_date": 1573725921,
+    "original_steam_release_date": 1490864443
+   },
+   "error": ""
+  },
+  "287290": {
+   "status": 1,
+   "name": "Resident Evil Revelations 2",
+   "release": {
+    "steam_release_date": 1424841060
+   },
+   "error": ""
+  },
+  "287700": {
+   "status": 1,
+   "name": "METAL GEAR SOLID V: THE PHANTOM PAIN",
+   "release": {
+    "steam_release_date": 1441126800,
+    "original_release_date": 1441090800
+   },
+   "error": ""
+  },
+  "289070": {
+   "status": 1,
+   "name": "Sid Meier’s Civilization® VI",
+   "release": {
+    "steam_release_date": 1477022400
+   },
+   "error": ""
+  },
+  "290340": {
+   "status": 1,
+   "name": "Armello",
+   "release": {
+    "steam_release_date": 1441123578
+   },
+   "error": ""
+  },
+  "292030": {
+   "status": 1,
+   "name": "The Witcher 3: Wild Hunt — Remastered",
+   "release": {
+    "steam_release_date": 1431937260,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "303310": {
+   "status": 1,
+   "name": "The House in Fata Morgana",
+   "release": {
+    "steam_release_date": 1463176843
+   },
+   "error": ""
+  },
+  "303610": {
+   "status": 1,
+   "name": "Suicide Guy",
+   "release": {
+    "steam_release_date": 1500046306
+   },
+   "error": ""
+  },
+  "304240": {
+   "status": 1,
+   "name": "Resident Evil",
+   "release": {
+    "steam_release_date": 1421729835,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "307780": {
+   "status": 1,
+   "name": "Mortal Kombat X",
+   "release": {
+    "steam_release_date": 1428984000
+   },
+   "error": ""
+  },
+  "310950": {
+   "status": 1,
+   "name": "Street Fighter V",
+   "release": {
+    "steam_release_date": 1455598800
+   },
+   "error": ""
+  },
+  "311690": {
+   "status": 1,
+   "name": "Enter the Gungeon",
+   "release": {
+    "steam_release_date": 1459861140
+   },
+   "error": ""
+  },
+  "315460": {
+   "status": 1,
+   "name": "Dig or Die",
+   "release": {
+    "steam_release_date": 1531234535,
+    "original_steam_release_date": 1425538295
+   },
+   "error": ""
+  },
+  "322110": {
+   "status": 1,
+   "name": "20XX",
+   "release": {
+    "steam_release_date": 1502885759
+   },
+   "error": ""
+  },
+  "323190": {
+   "status": 1,
+   "name": "Frostpunk",
+   "release": {
+    "steam_release_date": 1524574920
+   },
+   "error": ""
+  },
+  "323470": {
+   "status": 1,
+   "name": "DRAGON BALL XENOVERSE",
+   "release": {
+    "steam_release_date": 1424991600
+   },
+   "error": ""
+  },
+  "329050": {
+   "status": 1,
+   "name": "Devil May Cry 4 Special Edition",
+   "release": {
+    "steam_release_date": 1435074900,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "330020": {
+   "status": 1,
+   "name": "Children of Morta",
+   "release": {
+    "steam_release_date": 1567522800
+   },
+   "error": ""
+  },
+  "331600": {
+   "status": 1,
+   "name": "One Piece Pirate Warriors 3",
+   "release": {
+    "steam_release_date": 1440712800,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "333980": {
+   "status": 1,
+   "name": "AKIBA'S TRIP: Undead ＆ Undressed",
+   "release": {
+    "steam_release_date": 1432659596
+   },
+   "error": ""
+  },
+  "339340": {
+   "status": 1,
+   "name": "Resident Evil 0",
+   "release": {
+    "steam_release_date": 1453226400
+   },
+   "error": ""
+  },
+  "346010": {
+   "status": 1,
+   "name": "Besiege",
+   "release": {
+    "steam_release_date": 1582034148,
+    "original_steam_release_date": 1422475224
+   },
+   "error": ""
+  },
+  "349040": {
+   "status": 1,
+   "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4",
+   "release": {
+    "steam_release_date": 1454626680,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "357190": {
+   "status": 1,
+   "name": "ULTIMATE MARVEL VS. CAPCOM 3",
+   "release": {
+    "steam_release_date": 1488848400,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "358130": {
+   "status": 1,
+   "name": "Curious Expedition",
+   "release": {
+    "steam_release_date": 1472829462,
+    "original_release_date": 1472799600
+   },
+   "error": ""
+  },
+  "359320": {
+   "status": 1,
+   "name": "Elite Dangerous",
+   "release": {
+    "steam_release_date": 1427990400
+   },
+   "error": ""
+  },
+  "363150": {
+   "status": 1,
+   "name": "Romance of the Three Kingdoms XIII",
+   "release": {
+    "steam_release_date": 1453942680,
+    "original_release_date": 1453881600
+   },
+   "error": ""
+  },
+  "363440": {
+   "status": 1,
+   "name": "Mega Man Legacy Collection",
+   "release": {
+    "steam_release_date": 1440474960
+   },
+   "error": ""
+  },
+  "365590": {
+   "status": 1,
+   "name": "Tom Clancy’s The Division™",
+   "release": {
+    "steam_release_date": 1457413200,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "367500": {
+   "status": 1,
+   "name": "Dragon's Dogma: Dark Arisen",
+   "release": {
+    "steam_release_date": 1452876480,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "367520": {
+   "status": 1,
+   "name": "Hollow Knight",
+   "release": {
+    "steam_release_date": 1487959251
+   },
+   "error": ""
+  },
+  "374320": {
+   "status": 1,
+   "name": "DARK SOULS™ III",
+   "release": {
+    "steam_release_date": 1460397600
+   },
+   "error": ""
+  },
+  "377160": {
+   "status": 1,
+   "name": "Fallout 4",
+   "release": {
+    "steam_release_date": 1447131600
+   },
+   "error": ""
+  },
+  "379430": {
+   "status": 1,
+   "name": "Kingdom Come: Deliverance",
+   "release": {
+    "steam_release_date": 1518508860
+   },
+   "error": ""
+  },
+  "389730": {
+   "status": 1,
+   "name": "TEKKEN 7",
+   "release": {
+    "steam_release_date": 1496354340
+   },
+   "error": ""
+  },
+  "391730": {
+   "status": 1,
+   "name": "Crashlands",
+   "release": {
+    "steam_release_date": 1453381020
+   },
+   "error": ""
+  },
+  "396750": {
+   "status": 1,
+   "name": "EVERSPACE™",
+   "release": {
+    "steam_release_date": 1495749946,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "397540": {
+   "status": 1,
+   "name": "Borderlands 3",
+   "release": {
+    "steam_release_date": 1584108000
+   },
+   "error": ""
+  },
+  "412020": {
+   "status": 1,
+   "name": "Metro Exodus",
+   "release": {
+    "steam_release_date": 1581703200,
+    "original_release_date": 1550131200
+   },
+   "error": ""
+  },
+  "413150": {
+   "status": 1,
+   "name": "Stardew Valley",
+   "release": {
+    "steam_release_date": 1456509578
+   },
+   "error": ""
+  },
+  "413410": {
+   "status": 1,
+   "name": "Danganronpa: Trigger Happy Havoc",
+   "release": {
+    "steam_release_date": 1455818220,
+    "original_release_date": 1455782400
+   },
+   "error": ""
+  },
+  "413420": {
+   "status": 1,
+   "name": "Danganronpa 2: Goodbye Despair",
+   "release": {
+    "steam_release_date": 1461026764
+   },
+   "error": ""
+  },
+  "418370": {
+   "status": 1,
+   "name": "Resident Evil 7 Biohazard",
+   "release": {
+    "steam_release_date": 1485234000,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "427190": {
+   "status": 1,
+   "name": "DEAD RISING®",
+   "release": {
+    "steam_release_date": 1473728400
+   },
+   "error": ""
+  },
+  "427290": {
+   "status": 1,
+   "name": "Vampyr",
+   "release": {
+    "steam_release_date": 1528149600
+   },
+   "error": ""
+  },
+  "427520": {
+   "status": 1,
+   "name": "Factorio",
+   "release": {
+    "steam_release_date": 1597395519,
+    "original_steam_release_date": 1456426831
+   },
+   "error": ""
+  },
+  "429660": {
+   "status": 1,
+   "name": "Tales of Berseria™",
+   "release": {
+    "steam_release_date": 1485471660
+   },
+   "error": ""
+  },
+  "433340": {
+   "status": 1,
+   "name": "Slime Rancher",
+   "release": {
+    "steam_release_date": 1501603265
+   },
+   "error": ""
+  },
+  "448280": {
+   "status": 1,
+   "name": "Job Simulator",
+   "release": {
+    "steam_release_date": 1459862400
+   },
+   "error": ""
+  },
+  "454650": {
+   "status": 1,
+   "name": "DRAGON BALL XENOVERSE 2",
+   "release": {
+    "steam_release_date": 1477605600
+   },
+   "error": ""
+  },
+  "460930": {
+   "status": 1,
+   "name": "Tom Clancy's Ghost Recon® Wildlands",
+   "release": {
+    "steam_release_date": 1488862800
+   },
+   "error": ""
+  },
+  "466560": {
+   "status": 1,
+   "name": "Northgard: Definitive Edition",
+   "release": {
+    "steam_release_date": 1520434717,
+    "original_steam_release_date": 1487786162
+   },
+   "error": ""
+  },
+  "477160": {
+   "status": 1,
+   "name": "Human Fall Flat",
+   "release": {
+    "steam_release_date": 1469206680,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "483770": {
+   "status": 1,
+   "name": "Autobahn Police Simulator 2",
+   "release": {
+    "steam_release_date": 1512633655
+   },
+   "error": ""
+  },
+  "493840": {
+   "status": 1,
+   "name": "Marvel vs. Capcom: Infinite",
+   "release": {
+    "steam_release_date": 1505836800
+   },
+   "error": ""
+  },
+  "494840": {
+   "status": 1,
+   "name": "UBOAT",
+   "release": {
+    "steam_release_date": 1722611399,
+    "original_steam_release_date": 1556636666
+   },
+   "error": ""
+  },
+  "502500": {
+   "status": 1,
+   "name": "ACE COMBAT™ 7: SKIES UNKNOWN",
+   "release": {
+    "steam_release_date": 1548975420
+   },
+   "error": ""
+  },
+  "511740": {
+   "status": 1,
+   "name": "Gal*Gun: Double Peace",
+   "release": {
+    "steam_release_date": 1474994160
+   },
+   "error": ""
+  },
+  "512790": {
+   "status": 1,
+   "name": "Quern - Undying Thoughts",
+   "release": {
+    "steam_release_date": 1480363369
+   },
+   "error": ""
+  },
+  "512900": {
+   "status": 1,
+   "name": "Streets of Rogue",
+   "release": {
+    "steam_release_date": 1562950331,
+    "original_steam_release_date": 1489165685
+   },
+   "error": ""
+  },
+  "523660": {
+   "status": 1,
+   "name": "HYPERCHARGE: Unboxed",
+   "release": {
+    "steam_release_date": 1588002358,
+    "original_release_date": 1587970800,
+    "original_steam_release_date": 1498100997
+   },
+   "error": ""
+  },
+  "524220": {
+   "status": 1,
+   "name": "NieR:Automata™",
+   "release": {
+    "steam_release_date": 1489766340
+   },
+   "error": ""
+  },
+  "527230": {
+   "status": 1,
+   "name": "For The King",
+   "release": {
+    "steam_release_date": 1524150100,
+    "original_steam_release_date": 1488273882
+   },
+   "error": ""
+  },
+  "534380": {
+   "status": 1,
+   "name": "Dying Light 2 Stay Human: Reloaded Edition",
+   "release": {
+    "steam_release_date": 1643932800
+   },
+   "error": ""
+  },
+  "536270": {
+   "status": 1,
+   "name": "Ancestors: The Humankind Odyssey",
+   "release": {
+    "steam_release_date": 1598548383
+   },
+   "error": ""
+  },
+  "543240": {
+   "status": 1,
+   "name": "√Letter - Root Letter -",
+   "release": {
+    "steam_release_date": 1499410862
+   },
+   "error": ""
+  },
+  "544750": {
+   "status": 1,
+   "name": "SOULCALIBUR VI",
+   "release": {
+    "steam_release_date": 1539896400
+   },
+   "error": ""
+  },
+  "548430": {
+   "status": 1,
+   "name": "Deep Rock Galactic",
+   "release": {
+    "steam_release_date": 1589374867,
+    "original_steam_release_date": 1519804887
+   },
+   "error": ""
+  },
+  "552520": {
+   "status": 1,
+   "name": "Far Cry® 5",
+   "release": {
+    "steam_release_date": 1522123200
+   },
+   "error": ""
+  },
+  "553850": {
+   "status": 1,
+   "name": "HELLDIVERS™ 2",
+   "release": {
+    "steam_release_date": 1707382200
+   },
+   "error": ""
+  },
+  "569480": {
+   "status": 1,
+   "name": "Kingdoms and Castles",
+   "release": {
+    "steam_release_date": 1500566066,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "582010": {
+   "status": 1,
+   "name": "Monster Hunter: World",
+   "release": {
+    "steam_release_date": 1533744000,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "586200": {
+   "status": 1,
+   "name": "Street Fighter 30th Anniversary Collection",
+   "release": {
+    "steam_release_date": 1527613200
+   },
+   "error": ""
+  },
+  "587620": {
+   "status": 1,
+   "name": "Okami HD",
+   "release": {
+    "steam_release_date": 1513102740
+   },
+   "error": ""
+  },
+  "588650": {
+   "status": 1,
+   "name": "Dead Cells",
+   "release": {
+    "steam_release_date": 1533592604,
+    "original_release_date": 0,
+    "original_steam_release_date": 1494430334
+   },
+   "error": ""
+  },
+  "589290": {
+   "status": 1,
+   "name": "Holdfast: Nations At War",
+   "release": {
+    "steam_release_date": 1583428347,
+    "original_steam_release_date": 1506016218
+   },
+   "error": ""
+  },
+  "597820": {
+   "status": 1,
+   "name": "BIOMUTANT",
+   "release": {
+    "steam_release_date": 1621962000
+   },
+   "error": ""
+  },
+  "599140": {
+   "status": 1,
+   "name": "Graveyard Keeper",
+   "release": {
+    "steam_release_date": 1534346114
+   },
+   "error": ""
+  },
+  "601150": {
+   "status": 1,
+   "name": "Devil May Cry 5",
+   "release": {
+    "steam_release_date": 1552003200
+   },
+   "error": ""
+  },
+  "606150": {
+   "status": 1,
+   "name": "Moonlighter",
+   "release": {
+    "steam_release_date": 1527597900
+   },
+   "error": ""
+  },
+  "606370": {
+   "status": 1,
+   "name": "Romancing SaGa 2™",
+   "release": {
+    "steam_release_date": 1513327315
+   },
+   "error": ""
+  },
+  "612470": {
+   "status": 1,
+   "name": "Bio Inc. Redemption",
+   "release": {
+    "steam_release_date": 1520512222,
+    "original_steam_release_date": 1495113244
+   },
+   "error": ""
+  },
+  "613100": {
+   "status": 1,
+   "name": "House Flipper",
+   "release": {
+    "steam_release_date": 1526569116,
+    "original_release_date": 1526540400
+   },
+   "error": ""
+  },
+  "629760": {
+   "status": 1,
+   "name": "MORDHAU",
+   "release": {
+    "steam_release_date": 1556557154
+   },
+   "error": ""
+  },
+  "629820": {
+   "status": 1,
+   "name": "Maneater",
+   "release": {
+    "steam_release_date": 1621951198,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "631510": {
+   "status": 1,
+   "name": "Devil May Cry HD Collection",
+   "release": {
+    "steam_release_date": 1520956800,
+    "original_release_date": 1520924400
+   },
+   "error": ""
+  },
+  "632360": {
+   "status": 1,
+   "name": "Risk of Rain 2",
+   "release": {
+    "steam_release_date": 1597157640,
+    "original_steam_release_date": 1553788800
+   },
+   "error": ""
+  },
+  "640820": {
+   "status": 1,
+   "name": "Pathfinder: Kingmaker — Enhanced Plus Edition",
+   "release": {
+    "steam_release_date": 1537884120,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "641320": {
+   "status": 1,
+   "name": "Cooking Simulator",
+   "release": {
+    "steam_release_date": 1559833200,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "648350": {
+   "status": 1,
+   "name": "Jurassic World Evolution",
+   "release": {
+    "steam_release_date": 1528785201,
+    "original_release_date": 1528786800
+   },
+   "error": ""
+  },
+  "654880": {
+   "status": 1,
+   "name": "Dream Daddy: A Dad Dating Simulator",
+   "release": {
+    "steam_release_date": 1500569220,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "666140": {
+   "status": 1,
+   "name": "My Time at Portia",
+   "release": {
+    "steam_release_date": 1547542980,
+    "original_steam_release_date": 1516723620
+   },
+   "error": ""
+  },
+  "678950": {
+   "status": 1,
+   "name": "DRAGON BALL FighterZ",
+   "release": {
+    "steam_release_date": 1516989420
+   },
+   "error": ""
+  },
+  "678960": {
+   "status": 1,
+   "name": "CODE VEIN",
+   "release": {
+    "steam_release_date": 1569535200
+   },
+   "error": ""
+  },
+  "682990": {
+   "status": 1,
+   "name": "Drug Dealer Simulator",
+   "release": {
+    "steam_release_date": 1587049224
+   },
+   "error": ""
+  },
+  "683320": {
+   "status": 1,
+   "name": "GRIS",
+   "release": {
+    "steam_release_date": 1544709292
+   },
+   "error": ""
+  },
+  "686060": {
+   "status": 1,
+   "name": "Mewgenics",
+   "release": {
+    "steam_release_date": 1770732014
+   },
+   "error": ""
+  },
+  "691690": {
+   "status": 1,
+   "name": "Ash of Gods: Redemption",
+   "release": {
+    "steam_release_date": 1521795658,
+    "original_release_date": 1521788400
+   },
+   "error": ""
+  },
+  "692850": {
+   "status": 1,
+   "name": "Bloodstained: Ritual of the Night",
+   "release": {
+    "steam_release_date": 1560862800,
+    "original_release_date": 1560841200
+   },
+   "error": ""
+  },
+  "699130": {
+   "status": 1,
+   "name": "World War Z",
+   "release": {
+    "steam_release_date": 1632227531
+   },
+   "error": ""
+  },
+  "726830": {
+   "status": 1,
+   "name": "Vacation Simulator",
+   "release": {
+    "steam_release_date": 1554822032
+   },
+   "error": ""
+  },
+  "731040": {
+   "status": 1,
+   "name": "The Invincible",
+   "release": {
+    "steam_release_date": 1699282578,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "731490": {
+   "status": 1,
+   "name": "Crash Bandicoot™ N. Sane Trilogy",
+   "release": {
+    "steam_release_date": 1530291600
+   },
+   "error": ""
+  },
+  "738540": {
+   "status": 1,
+   "name": "Tales of Vesperia: Definitive Edition",
+   "release": {
+    "steam_release_date": 1547161560
+   },
+   "error": ""
+  },
+  "739630": {
+   "status": 1,
+   "name": "Phasmophobia",
+   "release": {
+    "steam_release_date": 1600451828,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "740130": {
+   "status": 1,
+   "name": "Tales of ARISE",
+   "release": {
+    "steam_release_date": 1699484400
+   },
+   "error": ""
+  },
+  "742300": {
+   "status": 1,
+   "name": "Mega Man 11",
+   "release": {
+    "steam_release_date": 1538499600
+   },
+   "error": ""
+  },
+  "743890": {
+   "status": 1,
+   "name": "Mega Man X Legacy Collection",
+   "release": {
+    "steam_release_date": 1532448000
+   },
+   "error": ""
+  },
+  "745920": {
+   "status": 1,
+   "name": "Temtem",
+   "release": {
+    "steam_release_date": 1662480335,
+    "original_steam_release_date": 1579629579
+   },
+   "error": ""
+  },
+  "751500": {
+   "status": 1,
+   "name": "TINY METAL",
+   "release": {
+    "steam_release_date": 1513843948,
+    "original_release_date": 1513843200
+   },
+   "error": ""
+  },
+  "752590": {
+   "status": 1,
+   "name": "A Plague Tale: Innocence",
+   "release": {
+    "steam_release_date": 1557849600
+   },
+   "error": ""
+  },
+  "756800": {
+   "status": 1,
+   "name": "Contraband Police",
+   "release": {
+    "steam_release_date": 1678284082
+   },
+   "error": ""
+  },
+  "761030": {
+   "status": 1,
+   "name": "EARTHLOCK",
+   "release": {
+    "steam_release_date": 1520539200,
+    "original_release_date": 1520496000
+   },
+   "error": ""
+  },
+  "774361": {
+   "status": 1,
+   "name": "Blasphemous",
+   "release": {
+    "steam_release_date": 1568113042,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "775500": {
+   "status": 1,
+   "name": "SCARLET NEXUS",
+   "release": {
+    "steam_release_date": 1624572000
+   },
+   "error": ""
+  },
+  "780290": {
+   "status": 1,
+   "name": "Gloomhaven",
+   "release": {
+    "steam_release_date": 1634735327,
+    "original_steam_release_date": 1563358544
+   },
+   "error": ""
+  },
+  "784080": {
+   "status": 1,
+   "name": "MechWarrior 5: Mercenaries",
+   "release": {
+    "steam_release_date": 1622073652,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "785260": {
+   "status": 1,
+   "name": "Team Sonic Racing™",
+   "release": {
+    "steam_release_date": 1558447299
+   },
+   "error": ""
+  },
+  "787480": {
+   "status": 1,
+   "name": "Phoenix Wright: Ace Attorney Trilogy",
+   "release": {
+    "steam_release_date": 1554825739,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "794260": {
+   "status": 1,
+   "name": "Outward Definitive Edition",
+   "release": {
+    "steam_release_date": 1652796000
+   },
+   "error": ""
+  },
+  "814380": {
+   "status": 1,
+   "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
+   "release": {
+    "steam_release_date": 1553187600,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "815370": {
+   "status": 1,
+   "name": "Green Hell",
+   "release": {
+    "steam_release_date": 1567687980,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "829660": {
+   "status": 1,
+   "name": "No Time to Relax",
+   "release": {
+    "steam_release_date": 1566401827,
+    "original_release_date": 1551340800,
+    "original_steam_release_date": 1551387641
+   },
+   "error": ""
+  },
+  "835960": {
+   "status": 1,
+   "name": "The Talos Principle 2",
+   "release": {
+    "steam_release_date": 1698939940
+   },
+   "error": ""
+  },
+  "846770": {
+   "status": 1,
+   "name": "DYSMANTLE",
+   "release": {
+    "steam_release_date": 1637064149,
+    "original_steam_release_date": 1604659750
+   },
+   "error": ""
+  },
+  "849100": {
+   "status": 1,
+   "name": "Alaskan Road Truckers",
+   "release": {
+    "steam_release_date": 1697640675
+   },
+   "error": ""
+  },
+  "851100": {
+   "status": 1,
+   "name": "Touhou Luna Nights",
+   "release": {
+    "steam_release_date": 1551142974,
+    "original_release_date": 0,
+    "original_steam_release_date": 1534752650
+   },
+   "error": ""
+  },
+  "851850": {
+   "status": 1,
+   "name": "DRAGON BALL Z: KAKAROT",
+   "release": {
+    "steam_release_date": 1579215600
+   },
+   "error": ""
+  },
+  "860510": {
+   "status": 1,
+   "name": "Little Nightmares II",
+   "release": {
+    "steam_release_date": 1612998000
+   },
+   "error": ""
+  },
+  "867210": {
+   "status": 1,
+   "name": "Songs of Conquest",
+   "release": {
+    "steam_release_date": 1716217521,
+    "original_steam_release_date": 1652198286
+   },
+   "error": ""
+  },
+  "870780": {
+   "status": 1,
+   "name": "CONTROL Ultimate Edition",
+   "release": {
+    "steam_release_date": 1598540400
+   },
+   "error": ""
+  },
+  "871530": {
+   "status": 1,
+   "name": "Radio Commander: Vietnam '64",
+   "release": {
+    "steam_release_date": 1570719744
+   },
+   "error": ""
+  },
+  "871980": {
+   "status": 1,
+   "name": "Digimon Survive",
+   "release": {
+    "steam_release_date": 1659049200
+   },
+   "error": ""
+  },
+  "873840": {
+   "status": 1,
+   "name": "Truck & Logistics Simulator",
+   "release": {
+    "steam_release_date": 1701349357,
+    "original_steam_release_date": 1592899167
+   },
+   "error": ""
+  },
+  "881020": {
+   "status": 1,
+   "name": "Granblue Fantasy: Relink",
+   "release": {
+    "steam_release_date": 1706763579
+   },
+   "error": ""
+  },
+  "883710": {
+   "status": 1,
+   "name": "Resident Evil 2",
+   "release": {
+    "steam_release_date": 1548392400
+   },
+   "error": ""
+  },
+  "899770": {
+   "status": 1,
+   "name": "Last Epoch",
+   "release": {
+    "steam_release_date": 1708534855,
+    "original_steam_release_date": 1556656260
+   },
+   "error": ""
+  },
+  "907760": {
+   "status": 1,
+   "name": "ARIDA: Backland's Awakening",
+   "release": {
+    "steam_release_date": 1565920020,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "920210": {
+   "status": 1,
+   "name": "LEGO® Star Wars™: The Skywalker Saga",
+   "release": {
+    "steam_release_date": 1649178000
+   },
+   "error": ""
+  },
+  "921570": {
+   "status": 1,
+   "name": "OCTOPATH TRAVELER™",
+   "release": {
+    "steam_release_date": 1559923200
+   },
+   "error": ""
+  },
+  "934700": {
+   "status": 1,
+   "name": "Dead Island 2",
+   "release": {
+    "steam_release_date": 1713797578
+   },
+   "error": ""
+  },
+  "945360": {
+   "status": 1,
+   "name": "Among Us",
+   "release": {
+    "steam_release_date": 1542387646
+   },
+   "error": ""
+  },
+  "949230": {
+   "status": 1,
+   "name": "Cities: Skylines II",
+   "release": {
+    "steam_release_date": 1698163140
+   },
+   "error": ""
+  },
+  "952060": {
+   "status": 1,
+   "name": "Resident Evil 3",
+   "release": {
+    "steam_release_date": 1585886220
+   },
+   "error": ""
+  },
+  "972660": {
+   "status": 1,
+   "name": "Spiritfarer®: Farewell Edition",
+   "release": {
+    "steam_release_date": 1597770081,
+    "original_release_date": 1597734000
+   },
+   "error": ""
+  },
+  "976310": {
+   "status": 1,
+   "name": "Mortal Kombat 11",
+   "release": {
+    "steam_release_date": 1556035200
+   },
+   "error": ""
+  },
+  "976730": {
+   "status": 1,
+   "name": "Halo: The Master Chief Collection",
+   "release": {
+    "steam_release_date": 1575396000
+   },
+   "error": ""
+  },
+  "979690": {
+   "status": 1,
+   "name": "The Ascent",
+   "release": {
+    "steam_release_date": 1627578000
+   },
+   "error": ""
+  },
+  "990080": {
+   "status": 1,
+   "name": "Hogwarts Legacy",
+   "release": {
+    "steam_release_date": 1676052000
+   },
+   "error": ""
+  },
+  "996580": {
+   "status": 1,
+   "name": "Spyro™ Reignited Trilogy",
+   "release": {
+    "steam_release_date": 1567530000
+   },
+   "error": ""
+  },
+  "1004640": {
+   "status": 1,
+   "name": "FINAL FANTASY TACTICS - The Ivalice Chronicles",
+   "release": {
+    "steam_release_date": 1759247896
+   },
+   "error": ""
+  },
+  "1007040": {
+   "status": 1,
+   "name": "EARTH DEFENSE FORCE 5",
+   "release": {
+    "steam_release_date": 1562828575,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "1009560": {
+   "status": 1,
+   "name": "The Tenants",
+   "release": {
+    "steam_release_date": 1666288800,
+    "original_release_date": 1616655600,
+    "original_steam_release_date": 1616695200
+   },
+   "error": ""
+  },
+  "1030300": {
+   "status": 1,
+   "name": "Hollow Knight: Silksong",
+   "release": {
+    "steam_release_date": 1756994412
+   },
+   "error": ""
+  },
+  "1040200": {
+   "status": 1,
+   "name": "Crime Scene Cleaner",
+   "release": {
+    "steam_release_date": 1723647079
+   },
+   "error": ""
+  },
+  "1058830": {
+   "status": 1,
+   "name": "Spin Rhythm XD",
+   "release": {
+    "steam_release_date": 1678806412,
+    "original_steam_release_date": 1571752646
+   },
+   "error": ""
+  },
+  "1062520": {
+   "status": 1,
+   "name": "Dinkum",
+   "release": {
+    "steam_release_date": 1745373658
+   },
+   "error": ""
+  },
+  "1086940": {
+   "status": 1,
+   "name": "Baldur's Gate 3",
+   "release": {
+    "steam_release_date": 1691074826
+   },
+   "error": ""
+  },
+  "1089090": {
+   "status": 1,
+   "name": "ONE PIECE: PIRATE WARRIORS 4",
+   "release": {
+    "steam_release_date": 1694707140
+   },
+   "error": ""
+  },
+  "1091500": {
+   "status": 1,
+   "name": "Cyberpunk 2077",
+   "release": {
+    "steam_release_date": 1607558400,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "1092790": {
+   "status": 1,
+   "name": "Inscryption",
+   "release": {
+    "steam_release_date": 1634655900,
+    "mac_release_date": 1655924400,
+    "linux_release_date": 1655924400
+   },
+   "error": ""
+  },
+  "1094390": {
+   "status": 1,
+   "name": "Waltz of the Wizard",
+   "release": {
+    "steam_release_date": 1562767086,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "1110910": {
+   "status": 1,
+   "name": "Mortal Shell",
+   "release": {
+    "steam_release_date": 1629302400
+   },
+   "error": ""
+  },
+  "1113560": {
+   "status": 1,
+   "name": "NieR Replicant™ ver.1.22474487139...",
+   "release": {
+    "steam_release_date": 1619193600
+   },
+   "error": ""
+  },
+  "1127500": {
+   "status": 1,
+   "name": "Mini Motorways",
+   "release": {
+    "steam_release_date": 1626792759
+   },
+   "error": ""
+  },
+  "1128920": {
+   "status": 1,
+   "name": "EVERSPACE™ 2",
+   "release": {
+    "steam_release_date": 1680799770,
+    "original_steam_release_date": 1610992939
+   },
+   "error": ""
+  },
+  "1135690": {
+   "status": 1,
+   "name": "Unpacking",
+   "release": {
+    "steam_release_date": 1635836340
+   },
+   "error": ""
+  },
+  "1135810": {
+   "status": 1,
+   "name": "Vault of the Void",
+   "release": {
+    "steam_release_date": 1664902840,
+    "original_release_date": 0,
+    "original_steam_release_date": 1605922658
+   },
+   "error": ""
+  },
+  "1139900": {
+   "status": 1,
+   "name": "Ghostrunner",
+   "release": {
+    "steam_release_date": 1603814400
+   },
+   "error": ""
+  },
+  "1144200": {
+   "status": 1,
+   "name": "Ready or Not",
+   "release": {
+    "steam_release_date": 1702490460,
+    "original_steam_release_date": 1639784820
+   },
+   "error": ""
+  },
+  "1144400": {
+   "status": 1,
+   "name": "Senren＊Banka",
+   "release": {
+    "steam_release_date": 1581670877
+   },
+   "error": ""
+  },
+  "1145360": {
+   "status": 1,
+   "name": "Hades",
+   "release": {
+    "steam_release_date": 1600353507,
+    "original_steam_release_date": 1575997560
+   },
+   "error": ""
+  },
+  "1147560": {
+   "status": 1,
+   "name": "Skul: The Hero Slayer",
+   "release": {
+    "steam_release_date": 1611185717,
+    "original_release_date": 0,
+    "original_steam_release_date": 1582072347
+   },
+   "error": ""
+  },
+  "1149620": {
+   "status": 1,
+   "name": "Gas Station Simulator",
+   "release": {
+    "steam_release_date": 1631725118,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "1150690": {
+   "status": 1,
+   "name": "OMORI",
+   "release": {
+    "steam_release_date": 1608883234,
+    "original_release_date": 1608883200
+   },
+   "error": ""
+  },
+  "1154030": {
+   "status": 1,
+   "name": "Titan Quest II",
+   "release": {
+    "steam_release_date": 1754074735,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "1158310": {
+   "status": 1,
+   "name": "Crusader Kings III",
+   "release": {
+    "steam_release_date": 1598976000
+   },
+   "error": ""
+  },
+  "1163550": {
+   "status": 1,
+   "name": "Captain Tsubasa: Rise of New Champions",
+   "release": {
+    "steam_release_date": 1601330400
+   },
+   "error": ""
+  },
+  "1167630": {
+   "status": 1,
+   "name": "Teardown",
+   "release": {
+    "steam_release_date": 1650545381,
+    "original_steam_release_date": 1603976478
+   },
+   "error": ""
+  },
+  "1172620": {
+   "status": 1,
+   "name": "Sea of Thieves: 2026 Edition",
+   "release": {
+    "steam_release_date": 1591178700,
+    "original_release_date": 1591167600
+   },
+   "error": ""
+  },
+  "1172710": {
+   "status": 1,
+   "name": "Dune: Awakening",
+   "release": {
+    "steam_release_date": 1749564063
+   },
+   "error": ""
+  },
+  "1173770": {
+   "status": 1,
+   "name": "FINAL FANTASY",
+   "release": {
+    "steam_release_date": 1627491360
+   },
+   "error": ""
+  },
+  "1174180": {
+   "status": 1,
+   "name": "Red Dead Redemption 2",
+   "release": {
+    "steam_release_date": 1575565200
+   },
+   "error": ""
+  },
+  "1177980": {
+   "status": 1,
+   "name": "Little Kitty, Big City",
+   "release": {
+    "steam_release_date": 1715270262
+   },
+   "error": ""
+  },
+  "1178790": {
+   "status": 1,
+   "name": "Shiren the Wanderer: The Tower of Fortune and the Dice of Fate",
+   "release": {
+    "steam_release_date": 1606949637
+   },
+   "error": ""
+  },
+  "1184370": {
+   "status": 1,
+   "name": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
+   "release": {
+    "steam_release_date": 1630598400
+   },
+   "error": ""
+  },
+  "1190970": {
+   "status": 1,
+   "name": "House Flipper 2",
+   "release": {
+    "steam_release_date": 1702558427
+   },
+   "error": ""
+  },
+  "1196590": {
+   "status": 1,
+   "name": "Resident Evil Village",
+   "release": {
+    "steam_release_date": 1620360000
+   },
+   "error": ""
+  },
+  "1206610": {
+   "status": 1,
+   "name": "Rubber Bandits",
+   "release": {
+    "steam_release_date": 1638449748
+   },
+   "error": ""
+  },
+  "1211370": {
+   "status": 1,
+   "name": "Goonya Fighter",
+   "release": {
+    "steam_release_date": 1636686184
+   },
+   "error": ""
+  },
+  "1213700": {
+   "status": 1,
+   "name": "Spirit of the North",
+   "release": {
+    "steam_release_date": 1588871006
+   },
+   "error": ""
+  },
+  "1217060": {
+   "status": 1,
+   "name": "Gunfire Reborn",
+   "release": {
+    "steam_release_date": 1637202540
+   },
+   "error": ""
+  },
+  "1222140": {
+   "status": 1,
+   "name": "Detroit: Become Human",
+   "release": {
+    "steam_release_date": 1592475475
+   },
+   "error": ""
+  },
+  "1222690": {
+   "status": 1,
+   "name": "Dragon Age™ Inquisition",
+   "release": {
+    "steam_release_date": 1591282591,
+    "original_release_date": 1416297600
+   },
+   "error": ""
+  },
+  "1222700": {
+   "status": 1,
+   "name": "A Way Out",
+   "release": {
+    "steam_release_date": 1592506559,
+    "original_release_date": 1521788400
+   },
+   "error": ""
+  },
+  "1229380": {
+   "status": 1,
+   "name": "Everhood",
+   "release": {
+    "steam_release_date": 1614870027,
+    "original_release_date": 1614844800
+   },
+   "error": ""
+  },
+  "1232580": {
+   "status": 1,
+   "name": "Knock on the Coffin Lid",
+   "release": {
+    "steam_release_date": 1723114838,
+    "original_steam_release_date": 1586336480
+   },
+   "error": ""
+  },
+  "1235140": {
+   "status": 1,
+   "name": "Yakuza: Like a Dragon",
+   "release": {
+    "steam_release_date": 1605038400
+   },
+   "error": ""
+  },
+  "1237320": {
+   "status": 1,
+   "name": "Sonic Frontiers",
+   "release": {
+    "steam_release_date": 1667883780
+   },
+   "error": ""
+  },
+  "1244090": {
+   "status": 1,
+   "name": "Sea of Stars: Sunset Edition",
+   "release": {
+    "steam_release_date": 1693279980
+   },
+   "error": ""
+  },
+  "1244460": {
+   "status": 1,
+   "name": "Jurassic World Evolution 2",
+   "release": {
+    "steam_release_date": 1636466460
+   },
+   "error": ""
+  },
+  "1245560": {
+   "status": 1,
+   "name": "Roots of Pacha",
+   "release": {
+    "steam_release_date": 1682441589
+   },
+   "error": ""
+  },
+  "1245620": {
+   "status": 1,
+   "name": "ELDEN RING",
+   "release": {
+    "steam_release_date": 1645744078
+   },
+   "error": ""
+  },
+  "1248130": {
+   "status": 1,
+   "name": "Farming Simulator 22",
+   "release": {
+    "steam_release_date": 1637567369
+   },
+   "error": ""
+  },
+  "1271700": {
+   "status": 1,
+   "name": "HOT WHEELS UNLEASHED™",
+   "release": {
+    "steam_release_date": 1633014000
+   },
+   "error": ""
+  },
+  "1277400": {
+   "status": 1,
+   "name": "Monster Hunter Stories 2: Wings of Ruin",
+   "release": {
+    "steam_release_date": 1625803200
+   },
+   "error": ""
+  },
+  "1282100": {
+   "status": 1,
+   "name": "REMNANT II®",
+   "release": {
+    "steam_release_date": 1690300800
+   },
+   "error": ""
+  },
+  "1282730": {
+   "status": 1,
+   "name": "Loop Hero",
+   "release": {
+    "steam_release_date": 1614880560
+   },
+   "error": ""
+  },
+  "1288320": {
+   "status": 1,
+   "name": "Way of the Hunter",
+   "release": {
+    "steam_release_date": 1660669013
+   },
+   "error": ""
+  },
+  "1307550": {
+   "status": 1,
+   "name": "Craftopia",
+   "release": {
+    "steam_release_date": 1599220804,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "1313140": {
+   "status": 1,
+   "name": "Cult of the Lamb",
+   "release": {
+    "steam_release_date": 1660233486
+   },
+   "error": ""
+  },
+  "1318690": {
+   "status": 1,
+   "name": "shapez",
+   "release": {
+    "steam_release_date": 1591524840
+   },
+   "error": ""
+  },
+  "1325200": {
+   "status": 1,
+   "name": "Nioh 2 – The Complete Edition",
+   "release": {
+    "steam_release_date": 1612512000
+   },
+   "error": ""
+  },
+  "1328840": {
+   "status": 1,
+   "name": "Lost in Play",
+   "release": {
+    "steam_release_date": 1660147199
+   },
+   "error": ""
+  },
+  "1333910": {
+   "status": 1,
+   "name": "Sizeable",
+   "release": {
+    "steam_release_date": 1616151639
+   },
+   "error": ""
+  },
+  "1335790": {
+   "status": 1,
+   "name": "Operation: Tango",
+   "release": {
+    "steam_release_date": 1622545072
+   },
+   "error": ""
+  },
+  "1336490": {
+   "status": 1,
+   "name": "Against the Storm",
+   "release": {
+    "steam_release_date": 1702050764,
+    "original_steam_release_date": 1667293057
+   },
+   "error": ""
+  },
+  "1336980": {
+   "status": 1,
+   "name": "NOBUNAGA'S AMBITION: Awakening",
+   "release": {
+    "steam_release_date": 1658358000
+   },
+   "error": ""
+  },
+  "1341200": {
+   "status": 1,
+   "name": "DYNASTY WARRIORS 9 Empires",
+   "release": {
+    "steam_release_date": 1640221200
+   },
+   "error": ""
+  },
+  "1356280": {
+   "status": 1,
+   "name": "Kitaria Fables",
+   "release": {
+    "steam_release_date": 1630564714
+   },
+   "error": ""
+  },
+  "1356670": {
+   "status": 1,
+   "name": "Sakuna: Of Rice and Ruin",
+   "release": {
+    "steam_release_date": 1605031076
+   },
+   "error": ""
+  },
+  "1361510": {
+   "status": 1,
+   "name": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
+   "release": {
+    "steam_release_date": 1655384280
+   },
+   "error": ""
+  },
+  "1363080": {
+   "status": 1,
+   "name": "Manor Lords",
+   "release": {
+    "steam_release_date": 1714136367,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "1364780": {
+   "status": 1,
+   "name": "Street Fighter™ 6",
+   "release": {
+    "steam_release_date": 1685678400
+   },
+   "error": ""
+  },
+  "1369630": {
+   "status": 1,
+   "name": "ENDER LILIES: Quietus of the Knights",
+   "release": {
+    "steam_release_date": 1624283825,
+    "original_release_date": 0,
+    "original_steam_release_date": 1611215894
+   },
+   "error": ""
+  },
+  "1371980": {
+   "status": 1,
+   "name": "No Rest for the Wicked",
+   "release": {
+    "steam_release_date": 1713456041,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "1372280": {
+   "status": 1,
+   "name": "MELTY BLOOD: TYPE LUMINA",
+   "release": {
+    "steam_release_date": 1632981992
+   },
+   "error": ""
+  },
+  "1382330": {
+   "status": 1,
+   "name": "Persona® 5 Strikers",
+   "release": {
+    "steam_release_date": 1614056220
+   },
+   "error": ""
+  },
+  "1384160": {
+   "status": 1,
+   "name": "GUILTY GEAR -STRIVE-",
+   "release": {
+    "steam_release_date": 1623394800
+   },
+   "error": ""
+  },
+  "1388880": {
+   "status": 1,
+   "name": "Doki Doki Literature Club Plus!",
+   "release": {
+    "steam_release_date": 1625071326
+   },
+   "error": ""
+  },
+  "1392960": {
+   "status": 1,
+   "name": "STORY OF SEASONS: Pioneers of Olive Town",
+   "release": {
+    "steam_release_date": 1631725012
+   },
+   "error": ""
+  },
+  "1413480": {
+   "status": 1,
+   "name": "Shin Megami Tensei III Nocturne HD Remaster",
+   "release": {
+    "steam_release_date": 1621562400
+   },
+   "error": ""
+  },
+  "1423600": {
+   "status": 1,
+   "name": "BLUE REFLECTION: Second Light",
+   "release": {
+    "steam_release_date": 1636419600
+   },
+   "error": ""
+  },
+  "1426210": {
+   "status": 1,
+   "name": "It Takes Two",
+   "release": {
+    "steam_release_date": 1616731207
+   },
+   "error": ""
+  },
+  "1431300": {
+   "status": 1,
+   "name": "SAND: Raiders of Sophie",
+   "release": {
+    "steam_release_date": 1782150653,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "1433140": {
+   "status": 1,
+   "name": "The Texas Chain Saw Massacre",
+   "release": {
+    "steam_release_date": 1692365454
+   },
+   "error": ""
+  },
+  "1435790": {
+   "status": 1,
+   "name": "Escape Simulator",
+   "release": {
+    "steam_release_date": 1634651197
+   },
+   "error": ""
+  },
+  "1446650": {
+   "status": 1,
+   "name": "BRAVELY DEFAULT II",
+   "release": {
+    "steam_release_date": 1630602000
+   },
+   "error": ""
+  },
+  "1446780": {
+   "status": 1,
+   "name": "MONSTER HUNTER RISE",
+   "release": {
+    "steam_release_date": 1642006800
+   },
+   "error": ""
+  },
+  "1448440": {
+   "status": 1,
+   "name": "Wo Long: Fallen Dynasty",
+   "release": {
+    "steam_release_date": 1677830400
+   },
+   "error": ""
+  },
+  "1451190": {
+   "status": 1,
+   "name": "Undisputed",
+   "release": {
+    "steam_release_date": 1728401324,
+    "original_steam_release_date": 1675180800
+   },
+   "error": ""
+  },
+  "1451940": {
+   "status": 1,
+   "name": "NEEDY STREAMER OVERLOAD",
+   "release": {
+    "steam_release_date": 1642755055
+   },
+   "error": ""
+  },
+  "1456650": {
+   "status": 1,
+   "name": "Pascal's Wager: Definitive Edition",
+   "release": {
+    "steam_release_date": 1615535040,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "1458140": {
+   "status": 1,
+   "name": "Pacific Drive",
+   "release": {
+    "steam_release_date": 1708588765
+   },
+   "error": ""
+  },
+  "1466060": {
+   "status": 1,
+   "name": "Tainted Grail: The Fall of Avalon",
+   "release": {
+    "steam_release_date": 1748012455,
+    "original_steam_release_date": 1680191557
+   },
+   "error": ""
+  },
+  "1474930": {
+   "status": 1,
+   "name": "Heavy Cargo - The Truck Simulator",
+   "release": {
+    "steam_release_date": 1728475263
+   },
+   "error": ""
+  },
+  "1478500": {
+   "status": 1,
+   "name": "Big Walk",
+   "release": {
+    "steam_release_date": 1785848172
+   },
+   "error": ""
+  },
+  "1490890": {
+   "status": 1,
+   "name": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles",
+   "release": {
+    "steam_release_date": 1634313600
+   },
+   "error": ""
+  },
+  "1494470": {
+   "status": 1,
+   "name": "BUSTAFELLOWS",
+   "release": {
+    "steam_release_date": 1627632793
+   },
+   "error": ""
+  },
+  "1501750": {
+   "status": 1,
+   "name": "Lords of the Fallen",
+   "release": {
+    "steam_release_date": 1697202293
+   },
+   "error": ""
+  },
+  "1509960": {
+   "status": 1,
+   "name": "PICO PARK",
+   "release": {
+    "steam_release_date": 1620382418
+   },
+   "error": ""
+  },
+  "1515210": {
+   "status": 1,
+   "name": "The Past Within",
+   "release": {
+    "steam_release_date": 1667390498
+   },
+   "error": ""
+  },
+  "1527950": {
+   "status": 1,
+   "name": "Wartales",
+   "release": {
+    "steam_release_date": 1681306892,
+    "original_steam_release_date": 1638370800
+   },
+   "error": ""
+  },
+  "1530160": {
+   "status": 1,
+   "name": "Digimon World: Next Order",
+   "release": {
+    "steam_release_date": 1677020340
+   },
+   "error": ""
+  },
+  "1547890": {
+   "status": 1,
+   "name": "Let's Build a Zoo",
+   "release": {
+    "steam_release_date": 1636123990
+   },
+   "error": ""
+  },
+  "1562430": {
+   "status": 1,
+   "name": "DREDGE",
+   "release": {
+    "steam_release_date": 1680192098
+   },
+   "error": ""
+  },
+  "1573280": {
+   "status": 1,
+   "name": "WW2 Rebuilder",
+   "release": {
+    "steam_release_date": 1673878009
+   },
+   "error": ""
+  },
+  "1574580": {
+   "status": 1,
+   "name": "Strange Horticulture",
+   "release": {
+    "steam_release_date": 1642773585
+   },
+   "error": ""
+  },
+  "1580780": {
+   "status": 1,
+   "name": "NINJA GAIDEN Σ [NINJA GAIDEN: Master Collection]",
+   "release": {
+    "steam_release_date": 1623286800
+   },
+   "error": ""
+  },
+  "1588550": {
+   "status": 1,
+   "name": "Cairn",
+   "release": {
+    "steam_release_date": 1769705689
+   },
+   "error": ""
+  },
+  "1589120": {
+   "status": 1,
+   "name": "Above Snakes",
+   "release": {
+    "steam_release_date": 1685023125
+   },
+   "error": ""
+  },
+  "1591530": {
+   "status": 1,
+   "name": "SAMURAI WARRIORS 5",
+   "release": {
+    "steam_release_date": 1627347600
+   },
+   "error": ""
+  },
+  "1593500": {
+   "status": 1,
+   "name": "God of War",
+   "release": {
+    "steam_release_date": 1642175940
+   },
+   "error": ""
+  },
+  "1599600": {
+   "status": 1,
+   "name": "PlateUp!",
+   "release": {
+    "steam_release_date": 1659621694
+   },
+   "error": ""
+  },
+  "1601570": {
+   "status": 1,
+   "name": "The Alters",
+   "release": {
+    "steam_release_date": 1749816029
+   },
+   "error": ""
+  },
+  "1601580": {
+   "status": 1,
+   "name": "Frostpunk 2",
+   "release": {
+    "steam_release_date": 1726851665
+   },
+   "error": ""
+  },
+  "1604030": {
+   "status": 1,
+   "name": "V Rising",
+   "release": {
+    "steam_release_date": 1715166032,
+    "original_steam_release_date": 1652796257
+   },
+   "error": ""
+  },
+  "1605220": {
+   "status": 1,
+   "name": "Dune: Spice Wars",
+   "release": {
+    "steam_release_date": 1694700102,
+    "original_steam_release_date": 1650980036
+   },
+   "error": ""
+  },
+  "1607680": {
+   "status": 1,
+   "name": "Bread & Fred",
+   "release": {
+    "steam_release_date": 1684850464
+   },
+   "error": ""
+  },
+  "1621310": {
+   "status": 1,
+   "name": "Atelier Sophie 2: The Alchemist of the Mysterious Dream",
+   "release": {
+    "steam_release_date": 1645750800
+   },
+   "error": ""
+  },
+  "1621690": {
+   "status": 1,
+   "name": "Core Keeper",
+   "release": {
+    "steam_release_date": 1724749928,
+    "original_steam_release_date": 1646729198
+   },
+   "error": ""
+  },
+  "1622350": {
+   "status": 1,
+   "name": "Copycat",
+   "release": {
+    "steam_release_date": 1726765237
+   },
+   "error": ""
+  },
+  "1627720": {
+   "status": 1,
+   "name": "Lies of P",
+   "release": {
+    "steam_release_date": 1695048142
+   },
+   "error": ""
+  },
+  "1629520": {
+   "status": 1,
+   "name": "A Little to the Left",
+   "release": {
+    "steam_release_date": 1667919755
+   },
+   "error": ""
+  },
+  "1637320": {
+   "status": 1,
+   "name": "Dome Keeper",
+   "release": {
+    "steam_release_date": 1664296279,
+    "original_release_date": 1664262000
+   },
+   "error": ""
+  },
+  "1651560": {
+   "status": 1,
+   "name": "Fabledom",
+   "release": {
+    "steam_release_date": 1715605143,
+    "original_steam_release_date": 1681393757
+   },
+   "error": ""
+  },
+  "1657630": {
+   "status": 1,
+   "name": "Slime Rancher 2",
+   "release": {
+    "steam_release_date": 1758646822,
+    "original_steam_release_date": 1663866009
+   },
+   "error": ""
+  },
+  "1659600": {
+   "status": 1,
+   "name": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
+   "release": {
+    "steam_release_date": 1661879160
+   },
+   "error": ""
+  },
+  "1669000": {
+   "status": 1,
+   "name": "Age of Wonders 4",
+   "release": {
+    "steam_release_date": 1683043231
+   },
+   "error": ""
+  },
+  "1669980": {
+   "status": 1,
+   "name": "Volcano Princess",
+   "release": {
+    "steam_release_date": 1682049259
+   },
+   "error": ""
+  },
+  "1675830": {
+   "status": 1,
+   "name": "1000xRESIST",
+   "release": {
+    "steam_release_date": 1715267588
+   },
+   "error": ""
+  },
+  "1687950": {
+   "status": 1,
+   "name": "Persona 5 Royal",
+   "release": {
+    "steam_release_date": 1666324804
+   },
+   "error": ""
+  },
+  "1708850": {
+   "status": 1,
+   "name": "Drug Dealer Simulator 2",
+   "release": {
+    "steam_release_date": 1718893274
+   },
+   "error": ""
+  },
+  "1746030": {
+   "status": 1,
+   "name": "Murders on the Yangtze River",
+   "release": {
+    "steam_release_date": 1706684400
+   },
+   "error": ""
+  },
+  "1771300": {
+   "status": 1,
+   "name": "Kingdom Come: Deliverance II",
+   "release": {
+    "steam_release_date": 1738683276
+   },
+   "error": ""
+  },
+  "1778820": {
+   "status": 1,
+   "name": "TEKKEN 8",
+   "release": {
+    "steam_release_date": 1706223600
+   },
+   "error": ""
+  },
+  "1801110": {
+   "status": 1,
+   "name": "BOKURA",
+   "release": {
+    "steam_release_date": 1691593389,
+    "original_steam_release_date": 1676299627
+   },
+   "error": ""
+  },
+  "1808500": {
+   "status": 1,
+   "name": "ARC Raiders",
+   "release": {
+    "steam_release_date": 1761816609
+   },
+   "error": ""
+  },
+  "1809540": {
+   "status": 1,
+   "name": "Nine Sols",
+   "release": {
+    "steam_release_date": 1716965608
+   },
+   "error": ""
+  },
+  "1812450": {
+   "status": 1,
+   "name": "Bellwright",
+   "release": {
+    "steam_release_date": 1713873625,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "1817070": {
+   "status": 1,
+   "name": "Marvel’s Spider-Man Remastered",
+   "release": {
+    "steam_release_date": 1660316340
+   },
+   "error": ""
+  },
+  "1819180": {
+   "status": 1,
+   "name": "Oxide Room 104",
+   "release": {
+    "steam_release_date": 1655416397
+   },
+   "error": ""
+  },
+  "1824220": {
+   "status": 1,
+   "name": "Chivalry 2",
+   "release": {
+    "steam_release_date": 1655042153
+   },
+   "error": ""
+  },
+  "1843110": {
+   "status": 1,
+   "name": "Makis Adventure",
+   "release": {
+    "steam_release_date": 1674054309
+   },
+   "error": ""
+  },
+  "1849900": {
+   "status": 1,
+   "name": "Among Us 3D: VR",
+   "release": {
+    "steam_release_date": 1668103200
+   },
+   "error": ""
+  },
+  "1850510": {
+   "status": 1,
+   "name": "TRIANGLE STRATEGY",
+   "release": {
+    "steam_release_date": 1665680444
+   },
+   "error": ""
+  },
+  "1868140": {
+   "status": 1,
+   "name": "DAVE THE DIVER",
+   "release": {
+    "steam_release_date": 1687942854,
+    "original_steam_release_date": 1666853984
+   },
+   "error": ""
+  },
+  "1874880": {
+   "status": 1,
+   "name": "Arma Reforger",
+   "release": {
+    "steam_release_date": 1700136000
+   },
+   "error": ""
+  },
+  "1875830": {
+   "status": 1,
+   "name": "Shin Megami Tensei V: Vengeance",
+   "release": {
+    "steam_release_date": 1718334000
+   },
+   "error": ""
+  },
+  "1887840": {
+   "status": 1,
+   "name": "Another Crab's Treasure",
+   "release": {
+    "steam_release_date": 1714060476
+   },
+   "error": ""
+  },
+  "1888160": {
+   "status": 1,
+   "name": "ARMORED CORE™ VI FIRES OF RUBICON™",
+   "release": {
+    "steam_release_date": 1692914439
+   },
+   "error": ""
+  },
+  "1888930": {
+   "status": 1,
+   "name": "The Last of Us™ Part I",
+   "release": {
+    "steam_release_date": 1680015509
+   },
+   "error": ""
+  },
+  "1902690": {
+   "status": 1,
+   "name": "Fate/Samurai Remnant",
+   "release": {
+    "steam_release_date": 1695949200
+   },
+   "error": ""
+  },
+  "1903340": {
+   "status": 1,
+   "name": "Clair Obscur: Expedition 33",
+   "release": {
+    "steam_release_date": 1745478027
+   },
+   "error": ""
+  },
+  "1904480": {
+   "status": 1,
+   "name": "Absolum",
+   "release": {
+    "steam_release_date": 1760014326
+   },
+   "error": ""
+  },
+  "1940340": {
+   "status": 1,
+   "name": "Darkest Dungeon® II",
+   "release": {
+    "steam_release_date": 1683560828
+   },
+   "error": ""
+  },
+  "1942280": {
+   "status": 1,
+   "name": "Brotato",
+   "release": {
+    "steam_release_date": 1687514379,
+    "original_steam_release_date": 1664297723
+   },
+   "error": ""
+  },
+  "1952250": {
+   "status": 1,
+   "name": "SAMURAI MAIDEN",
+   "release": {
+    "steam_release_date": 1670486400
+   },
+   "error": ""
+  },
+  "1958220": {
+   "status": 1,
+   "name": "WitchSpring R",
+   "release": {
+    "steam_release_date": 1695693383
+   },
+   "error": ""
+  },
+  "1962700": {
+   "status": 1,
+   "name": "Subnautica 2",
+   "release": {
+    "steam_release_date": 1778770800,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "1970580": {
+   "status": 1,
+   "name": "Backpack Hero",
+   "release": {
+    "steam_release_date": 1699984682,
+    "original_steam_release_date": 1660579134
+   },
+   "error": ""
+  },
+  "1971650": {
+   "status": 1,
+   "name": "OCTOPATH TRAVELER II",
+   "release": {
+    "steam_release_date": 1677257938
+   },
+   "error": ""
+  },
+  "1971870": {
+   "status": 1,
+   "name": "Mortal Kombat 1",
+   "release": {
+    "steam_release_date": 1695142740
+   },
+   "error": ""
+  },
+  "1984270": {
+   "status": 1,
+   "name": "Digimon Story Time Stranger",
+   "release": {
+    "steam_release_date": 1759442400
+   },
+   "error": ""
+  },
+  "1985820": {
+   "status": 1,
+   "name": "Call of Duty®: Vanguard",
+   "release": {
+    "steam_release_date": 1678294770
+   },
+   "error": ""
+  },
+  "1996010": {
+   "status": 1,
+   "name": "Crow Country",
+   "release": {
+    "steam_release_date": 1715266844
+   },
+   "error": ""
+  },
+  "2001120": {
+   "status": 1,
+   "name": "Split Fiction",
+   "release": {
+    "steam_release_date": 1741277100
+   },
+   "error": ""
+  },
+  "2022670": {
+   "status": 1,
+   "name": "SONIC SUPERSTARS",
+   "release": {
+    "steam_release_date": 1697515200
+   },
+   "error": ""
+  },
+  "2050650": {
+   "status": 1,
+   "name": "Resident Evil 4",
+   "release": {
+    "steam_release_date": 1679616000
+   },
+   "error": ""
+  },
+  "2052410": {
+   "status": 1,
+   "name": "WITCH ON THE HOLY NIGHT",
+   "release": {
+    "steam_release_date": 1702540842
+   },
+   "error": ""
+  },
+  "2054970": {
+   "status": 1,
+   "name": "Dragon's Dogma 2",
+   "release": {
+    "steam_release_date": 1711065840
+   },
+   "error": ""
+  },
+  "2062430": {
+   "status": 1,
+   "name": "BALL x PIT",
+   "release": {
+    "steam_release_date": 1760543329
+   },
+   "error": ""
+  },
+  "2066020": {
+   "status": 1,
+   "name": "Soulstone Survivors",
+   "release": {
+    "steam_release_date": 1750179552,
+    "original_steam_release_date": 1667822365
+   },
+   "error": ""
+  },
+  "2072450": {
+   "status": 1,
+   "name": "Like a Dragon: Infinite Wealth",
+   "release": {
+    "steam_release_date": 1706194800
+   },
+   "error": ""
+  },
+  "2081400": {
+   "status": 1,
+   "name": "Gal Guardians: Demon Purge",
+   "release": {
+    "steam_release_date": 1677139224
+   },
+   "error": ""
+  },
+  "2089600": {
+   "status": 1,
+   "name": "Urban Myth Dissolution Center",
+   "release": {
+    "steam_release_date": 1739372507
+   },
+   "error": ""
+  },
+  "2101960": {
+   "status": 1,
+   "name": "Cronos: The New Dawn",
+   "release": {
+    "steam_release_date": 1757080603
+   },
+   "error": ""
+  },
+  "2104890": {
+   "status": 1,
+   "name": "RoadCraft",
+   "release": {
+    "steam_release_date": 1747752675
+   },
+   "error": ""
+  },
+  "2111190": {
+   "status": 1,
+   "name": "MULLET MADJACK",
+   "release": {
+    "steam_release_date": 1715782329
+   },
+   "error": ""
+  },
+  "2130460": {
+   "status": 1,
+   "name": "FATAL FRAME / PROJECT ZERO: Mask of the Lunar Eclipse",
+   "release": {
+    "steam_release_date": 1678323600
+   },
+   "error": ""
+  },
+  "2133760": {
+   "status": 1,
+   "name": "Tiny Bookshop",
+   "release": {
+    "steam_release_date": 1754584164
+   },
+   "error": ""
+  },
+  "2138090": {
+   "status": 1,
+   "name": "Atelier Marie Remake: The Alchemist of Salburg",
+   "release": {
+    "steam_release_date": 1689210000
+   },
+   "error": ""
+  },
+  "2138330": {
+   "status": 1,
+   "name": "Cyberpunk 2077: Phantom Liberty",
+   "release": {
+    "steam_release_date": 1695683076
+   },
+   "error": ""
+  },
+  "2138710": {
+   "status": 1,
+   "name": "Sifu",
+   "release": {
+    "steam_release_date": 1680011092
+   },
+   "error": ""
+  },
+  "2138720": {
+   "status": 1,
+   "name": "REMATCH",
+   "release": {
+    "steam_release_date": 1750327103
+   },
+   "error": ""
+  },
+  "2161700": {
+   "status": 1,
+   "name": "Persona 3 Reload",
+   "release": {
+    "steam_release_date": 1706850044
+   },
+   "error": ""
+  },
+  "2178480": {
+   "status": 1,
+   "name": "Shiren the Wanderer: The Mystery Dungeon of Serpentcoil Island",
+   "release": {
+    "steam_release_date": 1733929224
+   },
+   "error": ""
+  },
+  "2186680": {
+   "status": 1,
+   "name": "Warhammer 40,000: Rogue Trader",
+   "release": {
+    "steam_release_date": 1701964560
+   },
+   "error": ""
+  },
+  "2195410": {
+   "status": 1,
+   "name": "Songs of Silence",
+   "release": {
+    "steam_release_date": 1731520875,
+    "original_steam_release_date": 1717508131
+   },
+   "error": ""
+  },
+  "2201320": {
+   "status": 1,
+   "name": "Date Everything!",
+   "release": {
+    "steam_release_date": 1750175956
+   },
+   "error": ""
+  },
+  "2205850": {
+   "status": 1,
+   "name": "Dwarves: Glory, Death and Loot",
+   "release": {
+    "steam_release_date": 1769090389,
+    "original_steam_release_date": 1692255519
+   },
+   "error": ""
+  },
+  "2209900": {
+   "status": 1,
+   "name": "Moonlight Peaks",
+   "release": {
+    "steam_release_date": 1783396655
+   },
+   "error": ""
+  },
+  "2246340": {
+   "status": 1,
+   "name": "Monster Hunter Wilds",
+   "release": {
+    "steam_release_date": 1740718895
+   },
+   "error": ""
+  },
+  "2273430": {
+   "status": 1,
+   "name": "BlazBlue Entropy Effect",
+   "release": {
+    "steam_release_date": 1707933600
+   },
+   "error": ""
+  },
+  "2291060": {
+   "status": 1,
+   "name": "EARTH DEFENSE FORCE 6",
+   "release": {
+    "steam_release_date": 1721890800
+   },
+   "error": ""
+  },
+  "2375550": {
+   "status": 1,
+   "name": "Like a Dragon Gaiden: The Man Who Erased His Name",
+   "release": {
+    "steam_release_date": 1699455600
+   },
+   "error": ""
+  },
+  "2379780": {
+   "status": 1,
+   "name": "Balatro",
+   "release": {
+    "steam_release_date": 1708440403
+   },
+   "error": ""
+  },
+  "2384580": {
+   "status": 1,
+   "name": "DYNASTY WARRIORS: ORIGINS",
+   "release": {
+    "steam_release_date": 1737075600
+   },
+   "error": ""
+  },
+  "2396980": {
+   "status": 1,
+   "name": "Fate/stay night REMASTERED",
+   "release": {
+    "steam_release_date": 1723042709
+   },
+   "error": ""
+  },
+  "2399420": {
+   "status": 1,
+   "name": "Le Mans Ultimate",
+   "release": {
+    "steam_release_date": 1753174844,
+    "original_steam_release_date": 1708430367
+   },
+   "error": ""
+  },
+  "2399830": {
+   "status": 1,
+   "name": "ARK: Survival Ascended",
+   "release": {
+    "steam_release_date": 1698296845,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "2401410": {
+   "status": 1,
+   "name": "Cabernet",
+   "release": {
+    "steam_release_date": 1740070418
+   },
+   "error": ""
+  },
+  "2404880": {
+   "status": 1,
+   "name": "Car Dealer Simulator",
+   "release": {
+    "steam_release_date": 1748537256
+   },
+   "error": ""
+  },
+  "2416450": {
+   "status": 1,
+   "name": "MOUSE: P.I. For Hire",
+   "release": {
+    "steam_release_date": 1776351016
+   },
+   "error": ""
+  },
+  "2417610": {
+   "status": 1,
+   "name": "METAL GEAR SOLID Δ: SNAKE EATER",
+   "release": {
+    "steam_release_date": 1756386023
+   },
+   "error": ""
+  },
+  "2428980": {
+   "status": 1,
+   "name": "Bye Sweet Carole",
+   "release": {
+    "steam_release_date": 1760025246
+   },
+   "error": ""
+  },
+  "2455640": {
+   "status": 1,
+   "name": "Romancing SaGa 2: Revenge of the Seven",
+   "release": {
+    "steam_release_date": 1729785576
+   },
+   "error": ""
+  },
+  "2456740": {
+   "status": 1,
+   "name": "inZOI",
+   "release": {
+    "steam_release_date": 1743120004,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "2464280": {
+   "status": 1,
+   "name": "Tormented Souls 2",
+   "release": {
+    "steam_release_date": 1761231561
+   },
+   "error": ""
+  },
+  "2475420": {
+   "status": 1,
+   "name": "Parking Tycoon: Business Simulator",
+   "release": {
+    "steam_release_date": 1699022746
+   },
+   "error": ""
+  },
+  "2475490": {
+   "status": 1,
+   "name": "Mouthwashing",
+   "release": {
+    "steam_release_date": 1727369986
+   },
+   "error": ""
+  },
+  "2486820": {
+   "status": 1,
+   "name": "Sonic Racing: CrossWorlds",
+   "release": {
+    "steam_release_date": 1758816058
+   },
+   "error": ""
+  },
+  "2495100": {
+   "status": 1,
+   "name": "Hello Kitty Island Adventure",
+   "release": {
+    "steam_release_date": 1738224044
+   },
+   "error": ""
+  },
+  "2508780": {
+   "status": 1,
+   "name": "STORY OF SEASONS: Grand Bazaar",
+   "release": {
+    "steam_release_date": 1756313460
+   },
+   "error": ""
+  },
+  "2513280": {
+   "status": 1,
+   "name": "SONIC X SHADOW GENERATIONS",
+   "release": {
+    "steam_release_date": 1729828630
+   },
+   "error": ""
+  },
+  "2515020": {
+   "status": 1,
+   "name": "FINAL FANTASY XVI",
+   "release": {
+    "steam_release_date": 1726581577
+   },
+   "error": ""
+  },
+  "2524850": {
+   "status": 1,
+   "name": "Denshattack!",
+   "release": {
+    "steam_release_date": 1784127086
+   },
+   "error": ""
+  },
+  "2589500": {
+   "status": 1,
+   "name": "Whisper of the House",
+   "release": {
+    "steam_release_date": 1756281423
+   },
+   "error": ""
+  },
+  "2592160": {
+   "status": 1,
+   "name": "Dispatch",
+   "release": {
+    "steam_release_date": 1761141600
+   },
+   "error": ""
+  },
+  "2593370": {
+   "status": 1,
+   "name": "The Hungry Lamb: Traveling in the Late Ming Dynasty",
+   "release": {
+    "steam_release_date": 1713844680
+   },
+   "error": ""
+  },
+  "2622380": {
+   "status": 1,
+   "name": "ELDEN RING NIGHTREIGN",
+   "release": {
+    "steam_release_date": 1748555952
+   },
+   "error": ""
+  },
+  "2634890": {
+   "status": 1,
+   "name": "MARVEL vs. CAPCOM Fighting Collection: Arcade Classics",
+   "release": {
+    "steam_release_date": 1726113756
+   },
+   "error": ""
+  },
+  "2638890": {
+   "status": 1,
+   "name": "Onimusha: Way of the Sword",
+   "release": {
+    "steam_release_date": 1788494534
+   },
+   "error": ""
+  },
+  "2644470": {
+   "status": 1,
+   "name": "PICO PARK 2",
+   "release": {
+    "steam_release_date": 1726124435
+   },
+   "error": ""
+  },
+  "2653790": {
+   "status": 1,
+   "name": "The Exit 8",
+   "release": {
+    "steam_release_date": 1701255646
+   },
+   "error": ""
+  },
+  "2658450": {
+   "status": 1,
+   "name": "LOLLIPOP CHAINSAW RePOP",
+   "release": {
+    "steam_release_date": 1726114314
+   },
+   "error": ""
+  },
+  "2689120": {
+   "status": 1,
+   "name": "Gladio Mori",
+   "release": {
+    "steam_release_date": 1789556319,
+    "original_steam_release_date": 1732622288,
+    "release_from_early_access_date": 1789542000,
+    "release_from_early_access_style": 1
+   },
+   "error": ""
+  },
+  "2699820": {
+   "status": 1,
+   "name": "Shin chan: Shiro and the Coal Town",
+   "release": {
+    "steam_release_date": 1729671165
+   },
+   "error": ""
+  },
+  "2701660": {
+   "status": 1,
+   "name": "DRAGON QUEST III HD-2D Remake",
+   "release": {
+    "steam_release_date": 1731603430
+   },
+   "error": ""
+  },
+  "2737070": {
+   "status": 1,
+   "name": "Crime Simulator",
+   "release": {
+    "steam_release_date": 1750171420
+   },
+   "error": ""
+  },
+  "2751000": {
+   "status": 1,
+   "name": "Prince of Persia The Lost Crown",
+   "release": {
+    "steam_release_date": 1723136365
+   },
+   "error": ""
+  },
+  "2753900": {
+   "status": 1,
+   "name": "The King is Watching",
+   "release": {
+    "steam_release_date": 1753091458
+   },
+   "error": ""
+  },
+  "2799860": {
+   "status": 1,
+   "name": "INAZUMA ELEVEN: Victory Road",
+   "release": {
+    "steam_release_date": 1763046011
+   },
+   "error": ""
+  },
+  "2835570": {
+   "status": 1,
+   "name": "Buckshot Roulette",
+   "release": {
+    "steam_release_date": 1712250013
+   },
+   "error": ""
+  },
+  "2864560": {
+   "status": 1,
+   "name": "Rune Factory: Guardians of Azuma",
+   "release": {
+    "steam_release_date": 1749095465
+   },
+   "error": ""
+  },
+  "2878980": {
+   "status": 1,
+   "name": "NBA 2K25",
+   "release": {
+    "steam_release_date": 1725422523
+   },
+   "error": ""
+  },
+  "2933080": {
+   "status": 1,
+   "name": "Crime Boss: Rockay City",
+   "release": {
+    "steam_release_date": 1718721960
+   },
+   "error": ""
+  },
+  "2947440": {
+   "status": 1,
+   "name": "SILENT HILL f",
+   "release": {
+    "steam_release_date": 1758772832
+   },
+   "error": ""
+  },
+  "2963880": {
+   "status": 1,
+   "name": "Murky Divers",
+   "release": {
+    "steam_release_date": 1734025856,
+    "original_steam_release_date": 1718812979
+   },
+   "error": ""
+  },
+  "2993780": {
+   "status": 1,
+   "name": "FANTASY LIFE i: The Girl Who Steals Time",
+   "release": {
+    "steam_release_date": 1747839591
+   },
+   "error": ""
+  },
+  "2996040": {
+   "status": 1,
+   "name": "Teenage Mutant Ninja Turtles: Splintered Fate",
+   "release": {
+    "steam_release_date": 1730908982
+   },
+   "error": ""
+  },
+  "3025290": {
+   "status": 1,
+   "name": "UNDERWARD",
+   "release": {
+    "steam_release_date": 1738741542
+   },
+   "error": ""
+  },
+  "3030980": {
+   "status": 1,
+   "name": "5omeday",
+   "release": {
+    "steam_release_date": 1769612451
+   },
+   "error": ""
+  },
+  "3101040": {
+   "status": 1,
+   "name": "Magical Girl Witch Trials",
+   "release": {
+    "steam_release_date": 1752834333
+   },
+   "error": ""
+  },
+  "3123410": {
+   "status": 1,
+   "name": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
+   "release": {
+    "steam_release_date": 1742518800
+   },
+   "error": ""
+  },
+  "3180070": {
+   "status": 1,
+   "name": "No, I'm not a Human",
+   "release": {
+    "steam_release_date": 1757955595
+   },
+   "error": ""
+  },
+  "3244220": {
+   "status": 1,
+   "name": "A Game About Digging A Hole™",
+   "release": {
+    "steam_release_date": 1738929661
+   },
+   "error": ""
+  },
+  "3265700": {
+   "status": 1,
+   "name": "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
+   "release": {
+    "steam_release_date": 1776782680
+   },
+   "error": ""
+  },
+  "3293010": {
+   "status": 1,
+   "name": "Easy Delivery Co.",
+   "release": {
+    "steam_release_date": 1758203730
+   },
+   "error": ""
+  },
+  "3308870": {
+   "status": 1,
+   "name": "and Roger",
+   "release": {
+    "steam_release_date": 1753282828
+   },
+   "error": ""
+  },
+  "3314790": {
+   "status": 1,
+   "name": "CloverPit",
+   "release": {
+    "steam_release_date": 1758902426
+   },
+   "error": ""
+  },
+  "3321460": {
+   "status": 1,
+   "name": "Crimson Desert Enhanced",
+   "release": {
+    "steam_release_date": 1773957036
+   },
+   "error": ""
+  },
+  "3344930": {
+   "status": 1,
+   "name": "Darker: Chapter 1",
+   "release": {
+    "steam_release_date": 1779647584
+   },
+   "error": ""
+  },
+  "3404260": {
+   "status": 1,
+   "name": "Dead as Disco",
+   "release": {
+    "steam_release_date": 1777993437,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "3419520": {
+   "status": 1,
+   "name": "Quarantine Zone: The Last Check",
+   "release": {
+    "steam_release_date": 1768233463
+   },
+   "error": ""
+  },
+  "3438850": {
+   "status": 1,
+   "name": "Sledding Game",
+   "release": {
+    "steam_release_date": 1777568428,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "3472040": {
+   "status": 1,
+   "name": "NBA 2K26",
+   "release": {
+    "steam_release_date": 1757044839
+   },
+   "error": ""
+  },
+  "3489700": {
+   "status": 1,
+   "name": "Stellar Blade™",
+   "release": {
+    "steam_release_date": 1749678927
+   },
+   "error": ""
+  },
+  "3576350": {
+   "status": 1,
+   "name": "Sex, Secrets & Used Tech",
+   "release": {
+    "steam_release_date": 1782348923
+   },
+   "error": ""
+  },
+  "3631290": {
+   "status": 1,
+   "name": "Slots & Daggers",
+   "release": {
+    "steam_release_date": 1761321824
+   },
+   "error": ""
+  },
+  "3643170": {
+   "status": 1,
+   "name": "Roadside Research",
+   "release": {
+    "steam_release_date": 1770908124,
+    "is_early_access": true
+   },
+   "error": ""
+  },
+  "3669870": {
+   "status": 1,
+   "name": "CONTROL Resonant",
+   "release": {
+    "steam_release_date": 1790258475
+   },
+   "error": ""
+  },
+  "3711590": {
+   "status": 1,
+   "name": "Train45",
+   "release": {
+    "steam_release_date": 1782439302
+   },
+   "error": ""
+  },
+  "3751260": {
+   "status": 1,
+   "name": "The Blood of Dawnwalker",
+   "release": {
+    "steam_release_date": 1788386400
+   },
+   "error": ""
+  },
+  "3751950": {
+   "status": 1,
+   "name": "Assassin's Creed Black Flag Resynced",
+   "release": {
+    "steam_release_date": 1783605420
+   },
+   "error": ""
+  },
+  "3768760": {
+   "status": 1,
+   "name": "007 First Light",
+   "release": {
+    "steam_release_date": 1779804000
+   },
+   "error": ""
+  },
+  "3837340": {
+   "status": 1,
+   "name": "FINAL FANTASY VII",
+   "release": {
+    "steam_release_date": 1374681600,
+    "original_release_date": 0
+   },
+   "error": ""
+  },
+  "3929970": {
+   "status": 1,
+   "name": "Cave Crave VR",
+   "release": {
+    "steam_release_date": 1765562423
+   },
+   "error": ""
+  },
+  "3932350": {
+   "status": 1,
+   "name": "SUMMER -14 Days Vacation-",
+   "release": {
+    "steam_release_date": 1765939719
+   },
+   "error": ""
+  },
+  "3934270": {
+   "status": 1,
+   "name": "How Many Dudes?",
+   "release": {
+    "steam_release_date": 1785423294
+   },
+   "error": ""
+  },
+  "3949040": {
+   "status": 1,
+   "name": "RV There Yet?",
+   "release": {
+    "steam_release_date": 1761050178
+   },
+   "error": ""
+  },
+  "4069520": {
+   "status": 1,
+   "name": "Super Battle Golf",
+   "release": {
+    "steam_release_date": 1771516222
+   },
+   "error": ""
+  },
+  "4090250": {
+   "status": 1,
+   "name": "The Married Woman Nextdoor - Creampie SEX Beside Her Husband",
+   "release": {
+    "steam_release_date": 1771552785
+   },
+   "error": ""
+  },
+  "4115450": {
+   "status": 1,
+   "name": "Phantom Blade Zero",
+   "release": {
+    "steam_release_date": 1793238343
+   },
+   "error": ""
+  }
+ },
+ "pages": {
+  "529340": {
+   "url": "https://store.steampowered.com/app/529340/?l=english&cc=US",
+   "store_release": "2022-10-25",
+   "store_early_access": "",
+   "error": ""
+  },
+  "619820": {
+   "url": "https://store.steampowered.com/app/619820/?l=english&cc=US",
+   "store_release": "2025-01-14",
+   "store_early_access": "",
+   "error": ""
+  },
+  "671860": {
+   "url": "https://store.steampowered.com/app/671860/?l=english&cc=US",
+   "store_release": "2023-06-15",
+   "store_early_access": "2023-06-15",
+   "error": ""
+  },
+  "1118520": {
+   "url": "https://store.steampowered.com/app/1118520/?l=english&cc=US",
+   "store_release": "2026-05-25",
+   "store_early_access": "2026-05-25",
+   "error": ""
+  },
+  "1173400": {
+   "url": "https://store.steampowered.com/app/1173400/?l=english&cc=US",
+   "store_release": "2020-12-21",
+   "store_early_access": "",
+   "error": ""
+  },
+  "1422440": {
+   "url": "https://store.steampowered.com/app/1422440/?l=english&cc=US",
+   "store_release": "2025-03-20",
+   "store_early_access": "2024-07-22",
+   "error": ""
+  },
+  "1534980": {
+   "url": "https://store.steampowered.com/app/1534980/?l=english&cc=US",
+   "store_release": "2024-08-19",
+   "store_early_access": "2021-03-01",
+   "error": ""
+  },
+  "1592280": {
+   "url": "https://store.steampowered.com/app/1592280/?l=english&cc=US",
+   "store_release": "2024-05-31",
+   "store_early_access": "2024-05-31",
+   "error": ""
+  },
+  "1611600": {
+   "url": "https://store.steampowered.com/app/1611600/?l=english&cc=US",
+   "store_release": "2024-05-23",
+   "store_early_access": "2022-01-20",
+   "error": ""
+  },
+  "1631270": {
+   "url": "https://store.steampowered.com/app/1631270/?l=english&cc=US",
+   "store_release": "2026-01-06",
+   "store_early_access": "2026-01-06",
+   "error": ""
+  },
+  "1867240": {
+   "url": "https://store.steampowered.com/app/1867240/?l=english&cc=US",
+   "store_release": "2026-09-10",
+   "store_early_access": "2026-09-10",
+   "error": ""
+  },
+  "1963610": {
+   "url": "https://store.steampowered.com/app/1963610/?l=english&cc=US",
+   "store_release": "2026-04-07",
+   "store_early_access": "2026-04-07",
+   "error": ""
+  },
+  "2119830": {
+   "url": "https://store.steampowered.com/app/2119830/?l=english&cc=US",
+   "store_release": "2025-10-23",
+   "store_early_access": "",
+   "error": ""
+  },
+  "2132850": {
+   "url": "https://store.steampowered.com/app/2132850/?l=english&cc=US",
+   "store_release": "2024-05-09",
+   "store_early_access": "",
+   "error": ""
+  },
+  "2162800": {
+   "url": "https://store.steampowered.com/app/2162800/?l=english&cc=US",
+   "store_release": "2026-04-23",
+   "store_early_access": "2024-08-15",
+   "error": ""
+  },
+  "2225960": {
+   "url": "https://store.steampowered.com/app/2225960/?l=english&cc=US",
+   "store_release": "2025-11-27",
+   "store_early_access": "2025-07-15",
+   "error": ""
+  },
+  "2400160": {
+   "url": "https://store.steampowered.com/app/2400160/?l=english&cc=US",
+   "store_release": "2024-10-09",
+   "store_early_access": "2024-10-09",
+   "error": ""
+  },
+  "2432860": {
+   "url": "https://store.steampowered.com/app/2432860/?l=english&cc=US",
+   "store_release": "2026-02-05",
+   "store_early_access": "2026-02-05",
+   "error": ""
+  },
+  "2504090": {
+   "url": "https://store.steampowered.com/app/2504090/?l=english&cc=US",
+   "store_release": "2025-06-12",
+   "store_early_access": "2025-06-12",
+   "error": ""
+  },
+  "2532550": {
+   "url": "https://store.steampowered.com/app/2532550/?l=english&cc=US",
+   "store_release": "2023-09-27",
+   "store_early_access": "",
+   "error": ""
+  },
+  "2646460": {
+   "url": "https://store.steampowered.com/app/2646460/?l=english&cc=US",
+   "store_release": "2026-04-09",
+   "store_early_access": "2024-05-30",
+   "error": ""
+  },
+  "2692990": {
+   "url": "https://store.steampowered.com/app/2692990/?l=english&cc=US",
+   "store_release": "2025-12-03",
+   "store_early_access": "",
+   "error": ""
+  },
+  "2698420": {
+   "url": "https://store.steampowered.com/app/2698420/?l=english&cc=US",
+   "store_release": "2026-04-09",
+   "store_early_access": "",
+   "error": ""
+  },
+  "2784470": {
+   "url": "https://store.steampowered.com/app/2784470/?l=english&cc=US",
+   "store_release": "2026-11-12",
+   "store_early_access": "2025-05-23",
+   "error": ""
+  },
+  "2868840": {
+   "url": "https://store.steampowered.com/app/2868840/?l=english&cc=US",
+   "store_release": "2026-03-05",
+   "store_early_access": "2026-03-05",
+   "error": ""
+  },
+  "2880730": {
+   "url": "https://store.steampowered.com/app/2880730/?l=english&cc=US",
+   "store_release": "2026-08-12",
+   "store_early_access": "2025-01-23",
+   "error": ""
+  },
+  "2904040": {
+   "url": "https://store.steampowered.com/app/2904040/?l=english&cc=US",
+   "store_release": "2026-05-28",
+   "store_early_access": "",
+   "error": ""
+  },
+  "2914150": {
+   "url": "https://store.steampowered.com/app/2914150/?l=english&cc=US",
+   "store_release": "2026-04-23",
+   "store_early_access": "",
+   "error": ""
+  },
+  "2956680": {
+   "url": "https://store.steampowered.com/app/2956680/?l=english&cc=US",
+   "store_release": "2026-01-21",
+   "store_early_access": "2026-01-21",
+   "error": ""
+  },
+  "3024040": {
+   "url": "https://store.steampowered.com/app/3024040/?l=english&cc=US",
+   "store_release": "2025-07-15",
+   "store_early_access": "",
+   "error": ""
+  },
+  "3028310": {
+   "url": "https://store.steampowered.com/app/3028310/?l=english&cc=US",
+   "store_release": "2025-03-25",
+   "store_early_access": "",
+   "error": ""
+  },
+  "3041230": {
+   "url": "https://store.steampowered.com/app/3041230/?l=english&cc=US",
+   "store_release": "2026-04-14",
+   "store_early_access": "2026-04-14",
+   "error": ""
+  },
+  "3105440": {
+   "url": "https://store.steampowered.com/app/3105440/?l=english&cc=US",
+   "store_release": "2026-04-30",
+   "store_early_access": "2026-04-30",
+   "error": ""
+  },
+  "3124540": {
+   "url": "https://store.steampowered.com/app/3124540/?l=english&cc=US",
+   "store_release": "2026-04-28",
+   "store_early_access": "2026-04-28",
+   "error": ""
+  },
+  "3167020": {
+   "url": "https://store.steampowered.com/app/3167020/?l=english&cc=US",
+   "store_release": "2025-10-16",
+   "store_early_access": "",
+   "error": ""
+  },
+  "3398110": {
+   "url": "https://store.steampowered.com/app/3398110/?l=english&cc=US",
+   "store_release": "2026-03-05",
+   "store_early_access": "",
+   "error": ""
+  },
+  "3405340": {
+   "url": "https://store.steampowered.com/app/3405340/?l=english&cc=US",
+   "store_release": "2025-09-18",
+   "store_early_access": "",
+   "error": ""
+  },
+  "3456800": {
+   "url": "https://store.steampowered.com/app/3456800/?l=english&cc=US",
+   "store_release": "2025-08-18",
+   "store_early_access": "",
+   "error": ""
+  },
+  "3552140": {
+   "url": "https://store.steampowered.com/app/3552140/?l=english&cc=US",
+   "store_release": "2026-03-17",
+   "store_early_access": "",
+   "error": ""
+  },
+  "3556750": {
+   "url": "https://store.steampowered.com/app/3556750/?l=english&cc=US",
+   "store_release": "2025-08-14",
+   "store_early_access": "",
+   "error": ""
+  },
+  "3628950": {
+   "url": "https://store.steampowered.com/app/3628950/?l=english&cc=US",
+   "store_release": "2026-06-24",
+   "store_early_access": "",
+   "error": ""
+  },
+  "3726250": {
+   "url": "https://store.steampowered.com/app/3726250/?l=english&cc=US",
+   "store_release": "2026-06-02",
+   "store_early_access": "2025-10-29",
+   "error": ""
+  },
+  "3829310": {
+   "url": "https://store.steampowered.com/app/3829310/?l=english&cc=US",
+   "store_release": "2026-09-15",
+   "store_early_access": "2026-09-15",
+   "error": ""
+  },
+  "3834090": {
+   "url": "https://store.steampowered.com/app/3834090/?l=english&cc=US",
+   "store_release": "2026-02-03",
+   "store_early_access": "",
+   "error": ""
+  },
+  "3892270": {
+   "url": "https://store.steampowered.com/app/3892270/?l=english&cc=US",
+   "store_release": "2026-05-01",
+   "store_early_access": "",
+   "error": ""
+  },
+  "3910610": {
+   "url": "https://store.steampowered.com/app/3910610/?l=english&cc=US",
+   "store_release": "2026-01-18",
+   "store_early_access": "",
+   "error": ""
+  },
+  "3979870": {
+   "url": "https://store.steampowered.com/app/3979870/?l=english&cc=US",
+   "store_release": "2026-03-06",
+   "store_early_access": "",
+   "error": ""
+  },
+  "3985950": {
+   "url": "https://store.steampowered.com/app/3985950/?l=english&cc=US",
+   "store_release": "2026-09-15",
+   "store_early_access": "2026-01-25",
+   "error": ""
+  },
+  "4001890": {
+   "url": "https://store.steampowered.com/app/4001890/?l=english&cc=US",
+   "store_release": "2026-08-20",
+   "store_early_access": "",
+   "error": ""
+  },
+  "4121170": {
+   "url": "https://store.steampowered.com/app/4121170/?l=english&cc=US",
+   "store_release": "2026-06-10",
+   "store_early_access": "",
+   "error": ""
+  },
+  "4148240": {
+   "url": "https://store.steampowered.com/app/4148240/?l=english&cc=US",
+   "store_release": "2026-06-08",
+   "store_early_access": "",
+   "error": ""
+  },
+  "4174310": {
+   "url": "https://store.steampowered.com/app/4174310/?l=english&cc=US",
+   "store_release": "2026-05-21",
+   "store_early_access": "",
+   "error": ""
+  },
+  "4259360": {
+   "url": "https://store.steampowered.com/app/4259360/?l=english&cc=US",
+   "store_release": "2026-11-17",
+   "store_early_access": "",
+   "error": ""
+  },
+  "4272270": {
+   "url": "https://store.steampowered.com/app/4272270/?l=english&cc=US",
+   "store_release": "2026-07-17",
+   "store_early_access": "",
+   "error": ""
+  },
+  "4304900": {
+   "url": "https://store.steampowered.com/app/4304900/?l=english&cc=US",
+   "store_release": "2026-10-19",
+   "store_early_access": "",
+   "error": ""
+  },
+  "4348910": {
+   "url": "https://store.steampowered.com/app/4348910/?l=english&cc=US",
+   "store_release": "2026-10-28",
+   "store_early_access": "",
+   "error": ""
+  },
+  "4358310": {
+   "url": "https://store.steampowered.com/app/4358310/?l=english&cc=US",
+   "store_release": "2026-07-23",
+   "store_early_access": "",
+   "error": ""
+  },
+  "4409870": {
+   "url": "https://store.steampowered.com/app/4409870/?l=english&cc=US",
+   "store_release": "2026-06-03",
+   "store_early_access": "",
+   "error": ""
+  },
+  "4486870": {
+   "url": "https://store.steampowered.com/app/4486870/?l=english&cc=US",
+   "store_release": "2026-08-24",
+   "store_early_access": "",
+   "error": ""
+  },
+  "4573090": {
+   "url": "https://store.steampowered.com/app/4573090/?l=english&cc=US",
+   "store_release": "2026-09-14",
+   "store_early_access": "",
+   "error": ""
+  },
+  "4609770": {
+   "url": "https://store.steampowered.com/app/4609770/?l=english&cc=US",
+   "store_release": "2026-09-01",
+   "store_early_access": "2026-09-01",
+   "error": ""
+  },
+  "4656000": {
+   "url": "https://store.steampowered.com/app/4656000/?l=english&cc=US",
+   "store_release": "2026-09-02",
+   "store_early_access": "",
+   "error": ""
+  },
+  "4680930": {
+   "url": "https://store.steampowered.com/app/4680930/?l=english&cc=US",
+   "store_release": "2026-06-23",
+   "store_early_access": "",
+   "error": ""
+  },
+  "4704690": {
+   "url": "https://store.steampowered.com/app/4704690/?l=english&cc=US",
+   "store_release": "2026-06-09",
+   "store_early_access": "",
+   "error": ""
+  },
+  "4834070": {
+   "url": "https://store.steampowered.com/app/4834070/?l=english&cc=US",
+   "store_release": "2026-06-26",
+   "store_early_access": "",
+   "error": ""
+  },
+  "287700": {
+   "url": "https://store.steampowered.com/app/287700/?l=english&cc=US",
+   "store_release": "2015-09-01",
+   "store_early_access": "",
+   "error": ""
+  },
+  "3438850": {
+   "url": "https://store.steampowered.com/app/3438850/?l=english&cc=US",
+   "store_release": "2026-04-30",
+   "store_early_access": "2026-04-30",
+   "error": ""
+  },
+  "3932350": {
+   "url": "https://store.steampowered.com/app/3932350/?l=english&cc=US",
+   "store_release": "2025-12-16",
+   "store_early_access": "",
+   "error": ""
+  }
+ },
+ "reviews": {
+  "529340": {
+   "week": {
+    "indexed": 8602,
+    "positive": 5694,
+    "negative": 2908,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "619820": {
+   "week": {
+    "indexed": 1435,
+    "positive": 1286,
+    "negative": 149,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "671860": {
+   "week": {
+    "indexed": 13917,
+    "positive": 11946,
+    "negative": 1971,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "1118520": {
+   "week": {
+    "indexed": 10899,
+    "positive": 9815,
+    "negative": 1084,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "1173400": {
+   "week": {
+    "indexed": 256,
+    "positive": 228,
+    "negative": 28,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "1422440": {
+   "week": {
+    "indexed": 986,
+    "positive": 936,
+    "negative": 50,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "1534980": {
+   "week": {
+    "indexed": 4,
+    "positive": 4,
+    "negative": 0,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "1592280": {
+   "week": {
+    "indexed": 989,
+    "positive": 917,
+    "negative": 72,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "1611600": {
+   "week": {
+    "indexed": 1412,
+    "positive": 1137,
+    "negative": 275,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "1631270": {
+   "week": {
+    "indexed": 4026,
+    "positive": 3268,
+    "negative": 758,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "1867240": {
+   "week": {
+    "indexed": 55880,
+    "positive": 43337,
+    "negative": 12543,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "1963610": {
+   "week": {
+    "indexed": 3777,
+    "positive": 3112,
+    "negative": 665,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "2119830": {
+   "week": {
+    "indexed": 3582,
+    "positive": 3044,
+    "negative": 538,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "2132850": {
+   "week": {
+    "indexed": 2190,
+    "positive": 2153,
+    "negative": 37,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "2162800": {
+   "week": {
+    "indexed": 3802,
+    "positive": 3762,
+    "negative": 40,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "2225960": {
+   "week": {
+    "indexed": 168,
+    "positive": 157,
+    "negative": 11,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "2400160": {
+   "week": {
+    "indexed": 234,
+    "positive": 215,
+    "negative": 19,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "2432860": {
+   "week": {
+    "indexed": 4508,
+    "positive": 4015,
+    "negative": 493,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "2504090": {
+   "week": {
+    "indexed": 423,
+    "positive": 387,
+    "negative": 36,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "2532550": {
+   "week": {
+    "indexed": 4858,
+    "positive": 4749,
+    "negative": 109,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "2646460": {
+   "week": {
+    "indexed": 2847,
+    "positive": 2308,
+    "negative": 539,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "2692990": {
+   "week": {
+    "indexed": 1017,
+    "positive": 582,
+    "negative": 435,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "2698420": {
+   "week": {
+    "indexed": 455,
+    "positive": 355,
+    "negative": 100,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "2784470": {
+   "week": {
+    "indexed": 3134,
+    "positive": 2936,
+    "negative": 198,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "2868840": {
+   "week": {
+    "indexed": 36662,
+    "positive": 32731,
+    "negative": 3931,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "2880730": {
+   "week": {
+    "indexed": 165,
+    "positive": 151,
+    "negative": 14,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "2904040": {
+   "week": {
+    "indexed": 1365,
+    "positive": 1261,
+    "negative": 104,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "2914150": {
+   "week": {
+    "indexed": 1645,
+    "positive": 1462,
+    "negative": 183,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "2956680": {
+   "week": {
+    "indexed": 1224,
+    "positive": 949,
+    "negative": 275,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "3024040": {
+   "week": {
+    "indexed": 2619,
+    "positive": 2418,
+    "negative": 201,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "3028310": {
+   "week": {
+    "indexed": 752,
+    "positive": 683,
+    "negative": 69,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "3041230": {
+   "week": {
+    "indexed": 15548,
+    "positive": 13665,
+    "negative": 1883,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "3105440": {
+   "week": {
+    "indexed": 8741,
+    "positive": 7846,
+    "negative": 895,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "3124540": {
+   "week": {
+    "indexed": 14747,
+    "positive": 14253,
+    "negative": 494,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "3167020": {
+   "week": {
+    "indexed": 11722,
+    "positive": 11023,
+    "negative": 699,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "3398110": {
+   "week": {
+    "indexed": 608,
+    "positive": 517,
+    "negative": 91,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "3405340": {
+   "week": {
+    "indexed": 4685,
+    "positive": 4409,
+    "negative": 276,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "3456800": {
+   "week": {
+    "indexed": 92,
+    "positive": 87,
+    "negative": 5,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "3552140": {
+   "week": {
+    "indexed": 1947,
+    "positive": 1859,
+    "negative": 88,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "3556750": {
+   "week": {
+    "indexed": 4398,
+    "positive": 3530,
+    "negative": 868,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "3628950": {
+   "week": {
+    "indexed": 437,
+    "positive": 390,
+    "negative": 47,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "3726250": {
+   "week": {
+    "indexed": 22,
+    "positive": 22,
+    "negative": 0,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "3829310": {
+   "week": {
+    "indexed": 68,
+    "positive": 61,
+    "negative": 7,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "3834090": {
+   "week": {
+    "indexed": 2154,
+    "positive": 1738,
+    "negative": 416,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "3892270": {
+   "week": {
+    "indexed": 3092,
+    "positive": 2752,
+    "negative": 340,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "3910610": {
+   "week": {
+    "indexed": 118,
+    "positive": 113,
+    "negative": 5,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "3979870": {
+   "week": {
+    "indexed": 80,
+    "positive": 74,
+    "negative": 6,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "3985950": {
+   "week": {
+    "indexed": 998,
+    "positive": 734,
+    "negative": 264,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "4001890": {
+   "week": {
+    "indexed": 22806,
+    "positive": 21603,
+    "negative": 1203,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "4121170": {
+   "week": {
+    "indexed": 2753,
+    "positive": 2073,
+    "negative": 680,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "4148240": {
+   "week": {
+    "indexed": 4938,
+    "positive": 3980,
+    "negative": 958,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "4174310": {
+   "week": {
+    "indexed": 105,
+    "positive": 101,
+    "negative": 4,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "4259360": {
+   "week": {
+    "indexed": 723,
+    "positive": 722,
+    "negative": 1,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "4272270": {
+   "week": {
+    "indexed": 29,
+    "positive": 25,
+    "negative": 4,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "4304900": {
+   "week": {
+    "indexed": 525,
+    "positive": 507,
+    "negative": 18,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "4348910": {
+   "week": {
+    "indexed": 7987,
+    "positive": 7743,
+    "negative": 244,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "4358310": {
+   "week": {
+    "indexed": 55,
+    "positive": 51,
+    "negative": 4,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "4409870": {
+   "week": {
+    "indexed": 262,
+    "positive": 238,
+    "negative": 24,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "4486870": {
+   "week": {
+    "indexed": 378,
+    "positive": 347,
+    "negative": 31,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "4573090": {
+   "week": {
+    "indexed": 243,
+    "positive": 212,
+    "negative": 31,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "4609770": {
+   "week": {
+    "indexed": 179,
+    "positive": 105,
+    "negative": 74,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "4656000": {
+   "week": {
+    "indexed": 1466,
+    "positive": 1420,
+    "negative": 46,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "4680930": {
+   "week": {
+    "indexed": 132,
+    "positive": 120,
+    "negative": 12,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "4704690": {
+   "week": {
+    "indexed": 6021,
+    "positive": 4953,
+    "negative": 1068,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "4834070": {
+   "week": {
+    "indexed": 237,
+    "positive": 227,
+    "negative": 10,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "287700": {
+   "week": {
+    "indexed": 4512,
+    "positive": 4255,
+    "negative": 257,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "3438850": {
+   "week": {
+    "indexed": 1481,
+    "positive": 1445,
+    "negative": 36,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  },
+  "3932350": {
+   "week": {
+    "indexed": 63,
+    "positive": 61,
+    "negative": 2,
+    "error": ""
+   },
+   "before": {
+    "indexed": 0,
+    "positive": 0,
+    "negative": 0,
+    "error": ""
+   }
+  }
+ }
+}

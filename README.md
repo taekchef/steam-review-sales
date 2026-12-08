@@ -4,7 +4,7 @@
 
 经济金融机器学习期末小组项目，首轮实验完成于 2026 年 12 月 8 日。
 
-本轮预测一款游戏从发售第 8 天到第 60 天的**累计新增销量估计**。在按发售时间留出的 14 款游戏上，只看首周评论数的平均对数误差为 0.530，再加好评率为 0.532。再加差评玩家的发评时长和评论痛点，误差升到 0.948，仅 5 款游戏比“评论数和好评率”预测得更准。公开销量估算本身参考评论分数和游玩时长，对实际购买行为的检验仍需发行商数据。[销量估算方法](https://gamalytic.com/about)
+本轮预测一款游戏从发售第 8 天到第 60 天的**累计新增销量估计**。在按发售时间留出的 14 款游戏上，只看首周评论数的平均对数误差为 0.5298，再加好评率为 0.5319。再加差评玩家的发评时长和评论痛点，误差升到 0.9475，仅 5 款游戏比“评论数和好评率”预测得更准。公开销量估算本身参考评论分数和游玩时长，对实际购买行为的检验仍需发行商数据。[销量估算方法](https://gamalytic.com/about)
 
 ## 首轮结果
 
@@ -12,14 +12,14 @@
 
 | 首周可用信息 | 平均对数误差 | 绝对误差中位数 |
 | --- | ---: | ---: |
-| 只看好评率 | 0.854 | 36,257 份 |
-| 只看评论数 | 0.530 | 22,134 份 |
-| 评论数和好评率 | 0.532 | 35,031 份 |
-| 评论数、好评率，再加发差评时的游玩时长 | 0.925 | 89,905 份 |
-| 评论数、好评率，再加差评提及的技术和内容问题 | 0.715 | 38,607 份 |
-| 评论数、好评率、游玩时长和两类痛点 | 0.948 | 50,215 份 |
+| 只看好评率 | 0.8535 | 36,257 份 |
+| 只看评论数 | 0.5298 | 22,134 份 |
+| 评论数和好评率 | 0.5319 | 35,031 份 |
+| 评论数、好评率，再加发差评时的游玩时长 | 0.9248 | 89,905 份 |
+| 评论数、好评率，再加差评提及的技术和内容问题 | 0.7152 | 38,607 份 |
+| 评论数、好评率、游玩时长和两类痛点 | 0.9475 | 50,215 份 |
 
-信息合并后，平均对数误差增加了 0.416。按测试游戏成对重抽样，增加量的 95% 区间为 0.089 至 0.746。只用评论接口记录完全相符的游戏重跑，剩 10 款测试游戏，增加量为 0.234，区间为 −0.020 至 0.493。区间仅描述这批测试游戏之间的差异，训练数据和销量估算的不确定性另计。逐款预测、全部指标和另一组固定训练样本的结果均已保留。[逐款预测](results/predictions.csv) · [模型比较](results/comparison.csv)
+信息合并后，平均对数误差增加了 0.4155。按测试游戏成对重抽样，增加量的 95% 区间为 0.089 至 0.746。只用评论接口记录完全相符的游戏重跑，剩 10 款测试游戏，增加量为 0.234，区间为 −0.020 至 0.493。区间仅描述这批测试游戏之间的差异，训练数据和销量估算的不确定性另计。逐款预测、全部指标和另一组固定训练样本的结果均已保留。[逐款预测](results/predictions.csv) · [模型比较](results/comparison.csv)
 
 ## 数据从哪里来
 
@@ -38,11 +38,46 @@
 
 ## 发行商披露核对到了哪一步
 
-《Drug Dealer Simulator 2》在样本内。发行商 Movie Games 于 2024 年 6 月 28 日披露累计售出超过 83,500 份，8 月 19 日披露超过 150,000 份。两次披露分别在发售第 9 天和第 61 天，同日的第三方累计估计分别为 65,241 和 118,849 份。公告给出的是门槛，也没有完整拆分销售渠道与退款。需要取得第 7 天和第 60 天的同口径累计份数，才能计算研究窗口内的实际销量。目前有这两份外部对照，精确匹配两个端点的实售样本仍为 0 款。[发行商第 24/2024 号公告](https://www.parkiet.com/komunikaty-espi/art40728711-movie-games-spolka-akcyjna-popremierowe-dane-dotyczace-sprzedazy-gry-drug-dealer-simulator-2) · [发行商半年报第 9 节](https://financialfilings.com/filings/movie-games-sa/interim-quarterly-report/2024/6079333/) · [逐日对照](results/publisher_check.csv)
+原有 38 款游戏中，已录入 4 款的 6 条开发商或发行商披露。有些公告在统计窗口结束后才发布，核对表同时保留公告日、用于比较的日期和各自对应的第三方估计。按项目的 UTC 日历、Steam 渠道和统一退款口径，现有披露能精确核定第 8–60 天份数的仍为 0/38。[披露原文索引](data/publisher_disclosures.csv) · [与历史估计逐条对照](results/publisher_check.csv)
+
+| 原样本游戏 | 公开份数与能回答的问题 |
+| --- | --- |
+| 饿殍：明末千里行 | 制作人公布首周售出 97,905 份，6 月 21 日即发售第 60 天宣布累计突破 400,000 份。若两次披露采用相同口径，首周以后至第二次公告已增加超过 **302,095 份**。项目对第 8–60 天的估计是 306,855 份，超过这个下限。真实值与估计之间的误差仍未知，渠道拆分、退款及每日关账时刻也未披露。[首周致谢信](https://www.taptap.cn/moment/534408084823477617) · [第 60 天公告](https://www.taptap.cn/moment/553230416635495305) |
+| 幻兽帕鲁 | 开发商在 1 月 25 日表示，Steam 版不到六个整天已超过 800 万份。按项目日历，1 月 25 日是第 7 天，存档的估计为 6,492,790 份。这个案例可检验首周估计的量级。[开发商原帖](https://x.com/Palworld_EN/status/1750350702000607389) · [同期报道](https://www.gematsu.com/2024/01/palworld-early-access-steam-sales-top-eight-million-in-less-than-six-days) |
+| Abiotic Factor | 发行商母公司披露头 8 天超过 250,000 份。项目首周在第 7 天结束，半年报又把两款游戏的份数合并披露。[发行商母公司的公告](https://trufin.com/news/105/2024-05-13/trading-update) · [半年报](https://www.trufin.com/resources/file/59) |
+| Drug Dealer Simulator 2 | Movie Games 在第 9 天和第 61 天分别披露超过 83,500 份和超过 150,000 份。两个数都是下限，不能相减得到期间销量。[第 9 天公告](https://www.parkiet.com/komunikaty-espi/art40728711-movie-games-spolka-akcyjna-popremierowe-dane-dotyczace-sprzedazy-gry-drug-dealer-simulator-2) · [半年报第 9 节](https://financialfilings.com/filings/movie-games-sa/interim-quarterly-report/2024/6079333/) |
+
+另将 The Game Census 的 627 个披露条目按 Steam 游戏编号与样本相交，命中 9/38 款，其中没有一条索引日期恰逢该游戏的第 7 或第 60 天。索引里的日期和渠道仍要回到原文核验。交集取自 2026 年 12 月 8 日的 CC BY 4.0 数据版本。[9 条匹配线索](data/census_disclosure_matches.csv) · [The Game Census 的数据与许可](https://thegamecensus.com/data)
+
+### 配上首周评论的外部实售案例
+
+第 8–60 天的逐日图读数、下限和区间已汇总，份数口径、边界是否含等号及原文均可逐行查看。[游戏级销量核验表](data/public_sales_windows.csv)
+
+**The Merchant’s Eden** 在 2026 年 8 月 12 日发售，Steam 编号为 3829280。开发者公布了 107 天的 Steam 逐日净售出柱状图。在图中使用的日历上，首周 **779 份**，第 60 天累计 **1,340 份**，因此 **8 月 19 日至 10 月 10 日净售出 561 份**。原图注明净份数，未说明按哪个时区切日。这是从开发者公开实售图还原的整数，尚无交易源表可逐笔复核。[开发者复盘](https://www.reddit.com/r/IndieDev/comments/1y6spkf/my_first_steam_game_35_months_in_1500_copies_41/) · [原始销售图](https://i.redd.it/vps68g96l54i1.png) · [发售日期](https://store.steampowered.com/app/3829280/The_Merchants_Eden/) · [逐日份数](data/merchant_eden_daily_sales.csv)
+
+原图纵轴每 50 份相隔 116 像素。复算脚本沿每根柱子的全宽读取高度，再用多数像素列核对，避开第 40 天遮住柱顶的注释。107 天合计 **1,429 份**，与图中约 1,430 份相符，两次促销高点的 **72 份、36 份**也与开发者文字相符。[读图及评论复算脚本](Code/public_sales.py)
+
+按同一 Steam 编号查询 UTC 发售首周，取回 31 条仍可见且标记为 Steam 购买的全语言评论。30 条的最后编辑时间也在首周内，其中 23 条推荐（76.7%）。按原项目的三种语言筛出 6 条可用差评，发评时游玩时长的中位数为 151.5 分钟，技术问题、内容问题词表各命中 1 条。这个好评率由今天仍可追溯的评论重建，不等同于当时商店展示值。[首周评论的匿名字段](data/public_sales_week1_reviews.csv) · [Steam 评论筛选说明](https://partner.steamgames.com/doc/webapi/IUserReviewsService)
+
+**Extortion** 的开发者分开公布了累计售出和退回份数。售出一栏在首周、首月和前六个月分别是 103、136、216 份。由于第 60 天落在首月与第六个月之间，按开发者的统计期，第 8–60 天的**退款前销量在 33 至 113 份之间**。相同游戏编号在 UTC 首周可配到 3 条后来未编辑的购买好评。它提供退款前销量的区间，单独用于核验。[开发者实售表](https://blog.dysnomia.studio/blog/en/2021-08-28-post-mortem-extortion/) · [Steam 商店](https://store.steampowered.com/app/1299430/Extortion/)
+
+**Loan Shark** 在 2025 年 8 月 8 日上架。根据开发者 95 天的逐日净销量图和图内披露的全期合计，第 8–60 天净售 **16,987–19,198 份**。这是图片精度允许的范围。正文所说的首周份数与图上前七根柱子不一致，计算沿用图中日历，日结时区待确认。144 条首周购买评论中，137 条的最后编辑也在首周，其中 120 条推荐。按三种研究语言保留 13 条可分析差评，发评时长中位数 49 分钟。三个外部案例均单列，首轮 38 款训练与测试数据保持其原始口径。[开发者复盘](https://studioortica.substack.com/p/one-year-and-a-half-of-studio-ortica) · [图像校准与评论口径](expansion/loan-shark/loan_shark_notes.md)
+
+《Only Way is Down》的开发者另外公开了 Tableau 工作簿。核对其中两张内嵌数据表后，销售表和愿望单表各只有一行，销售行日期为 2026 年 1 月 1 日，无法覆盖 2025 年的发售窗口。[开发者说明](https://www.reddit.com/r/IndieDev/comments/1qngizv/solo_dev_post_mortem_of_first_commercial_release/) · [公开工作簿](https://drive.google.com/drive/folders/1T6vcbyBYfNlFeCe9ZhW8mi3k-5hghvMC)
+
+## 扩大取样后，哪些数据确实拿得到
+
+| 核查范围 | 实际结果 | 后续用途 |
+| --- | --- | --- |
+| 销量披露索引 | 627 个独立游戏编号，9 款与原 38 款重合，618 款为新增候选。627 款均查到 Steam 接口回包，626 款取得可初筛的发售日期。 | 逐款回到开发者、发行商或财报原文，记录统计日期、渠道与退款处理。 |
+| 首周购买评价 | 根据披露日期和平台字段，预先选出 68 款新增游戏，68/68 查到首周购买评价，当前索引共 298,185 条。 | 取回逐条数据，再检查首周后的编辑、语言、发评时长与正文。 |
+| 较早的实售披露 | 核对抢先体验等首发日后，68 款中有 59 款的披露仍在前 60 天。4 条表面命中第 7 或第 60 天的记录，经核查均不足以给出完整的同口径窗口销量。 | 优先沿 59 条线索补另一端或逐日数据，并保留不合格的原因。 |
+
+开发者复盘是另一条来源。《Loan Shark》的区间已记入销量核验表，另外六款游戏逐条记下了还缺的数字或口径。索引候选、买家评价数和有精确实售标签的游戏数要分开统计。公开披露者可能偏向高销量或愿意复盘的工作室。下一轮记录发行年份、价格、类型和评论量，比较可核验与未核验游戏的构成。[扩样清单与取样规则](expansion/candidate-frame/README.md) · [68 款购买评价核查](expansion/candidate-frame/priority_firstweek_review_counts.csv) · [开发者复盘清单](expansion/developer_sources.csv)
 
 ## 小组现在可以分头做什么
 
-1. **销量核验。** 表中已填好 38 款游戏的 Steam 编号和目标日期。优先查两天同一范围的 Steam 本体累计售出份数，记录是否扣退款、是否包括激活码或其他平台，以及证据出处。先从已有披露的 Movie Games 开始。Steamworks 的发行商财务接口列有净售出份数，访问范围取决于发行商权限。[实售核对工作表](data/发行商实售核对.csv) · [Steam 财务字段说明](https://partner.steamgames.com/doc/webapi/IPartnerFinancialsService)
+1. **销量核验。** 从已公开逐日销量或两期累计份数的开发者入手，用 Steam 编号接回首周评论。核对表列有原 38 款的目标日期，另行记录新找到的游戏，覆盖不同销量规模。取数时核对退款、激活码、其他平台和日界线。Steamworks 发行商财务接口的报告日期使用太平洋时间。[实售核对工作表](data/发行商实售核对.csv) · [Steam 财务字段说明](https://partner.steamgames.com/doc/webapi/IPartnerFinancialsService)
 2. **差评双人编码。** 工作表有 44 条 5 月以前游戏的差评，隐藏销量和词典判断。两人各留一份副本，独立判断“技术问题”和“内容问题”，填 1、0 或“无法判断”，最后对照分歧。技术问题指玩家抱怨运行、联机或稳定性，内容问题指玩家抱怨内容匮乏、乏味或重复。按游戏从词典命中与未命中的评论中各抽一条，适合找漏判和误判。估计总体错误率需要另做概率抽样。[双人编码工作表](data/差评双人编码.csv)
 3. **下一轮验证。** 数据核验得到实售的新游戏后，保留本轮词表、模型和误差指标，用另一发行时期并覆盖中低销量的样本再检验。能否预测第三方销量估计与能否预测实售份数，分别报告。
 
@@ -55,11 +90,23 @@ python3 -m pip install -r requirements.txt
 python3 Code/analyze.py
 ```
 
-本机项目另存了原始历史压缩包、商店发售日期快照和 38 份压缩评论明细。下面两步从这些快照重建入选游戏、提取变量并重算结果。
+两份外部案例原图已放入研究包，可直接离线复算。给第一条命令加 `--fetch` 可重新查询 The Merchant’s Eden 和 Extortion 的首周评论。重新查询时，公开评论可能因编辑或删除发生变化。
+
+```sh
+python3 Code/public_sales.py
+python3 expansion/loan-shark/read_loan_shark.py
+python3 expansion/candidate-frame/expand_candidates.py
+```
+
+云端研究包包含历史压缩包、商店发售日期快照和 38 份压缩评论明细。下面两步从这些快照重建入选游戏、提取变量并重算结果。
 
 ```sh
 python3 Code/sample.py
 python3 Code/analyze.py --rebuild-panel
 ```
 
-在缺少原始材料的新目录，可先运行 `python3 Code/sample.py --fetch` 和 `python3 Code/reviews.py`，再运行上面的重建步骤。重新取回的公开评论可能随编辑或删除而变化。原始评论未保留玩家账号字段。手工填写的两张工作表在重复运行时会保留，原始评论和工作表只存放在本机。研究使用的公开数据版本、代码、汇总表与首轮结果记录在本地 Git 仓库。
+在缺少原始材料的新目录，可先运行 `python3 Code/sample.py --fetch` 和 `python3 Code/reviews.py`，再运行上面的重建步骤。重新取回的公开评论可能随编辑或删除而变化。原始评论未保留玩家账号字段。两张手工工作表在重复运行时会保留，也随研究包提供。研究包内的 `history.bundle` 保存了此版研究的 Git 历史，可用 `git clone history.bundle research-history` 查看。
+
+## 在云端接着做
+
+打开 Space 的待办页可勾选任务、认领分工、记入新证据。网站展示发布当日的研究进度，后续变动以 Space 清单为准。[Space 首页](https://chatgpt.com/space/page_6afbf7ea261c8191b139eaf56991b991) · [研究进度与待办](https://chatgpt.com/space/page_886ce75dc2d481918f77490eb5042a4c) · [研究数据与复算](https://chatgpt.com/space/page_8e29366e94e08191973bec56cf6491a6)

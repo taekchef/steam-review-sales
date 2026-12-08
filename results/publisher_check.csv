@@ -1,3 +1,7 @@
-﻿app_id,report_date,qualifier,cumulative_disclosed_units,scope,evidence,name,release_day,release_day_number,same_day_archive_estimate
-1708850,2024-06-28,greater_than,83500,发行商披露游戏累计份数，提到 Steam 首发，未详列各渠道和退款,https://www.parkiet.com/komunikaty-espi/art40728711-movie-games-spolka-akcyjna-popremierowe-dane-dotyczace-sprzedazy-gry-drug-dealer-simulator-2,Drug Dealer Simulator 2,2024-06-20,9,65241.0
-1708850,2024-08-19,greater_than,150000,发行商披露游戏累计份数，未详列各渠道和退款,https://financialfilings.com/filings/movie-games-sa/interim-quarterly-report/2024/6079333/,Drug Dealer Simulator 2,2024-06-20,61,118849.0
+﻿app_id,report_date,comparison_date,qualifier,cumulative_disclosed_units,scope,evidence,name,release_day,release_day_number,same_day_archive_estimate,comparison_day_number,comparison_date_archive_estimate
+427410,2024-05-13,2024-05-09,greater_than,250000,发行商母公司披露开售头八天突破 25 万份。比较日按抢先体验首发日推算，公告未分别列出激活码与退款,https://trufin.com/news/105/2024-05-13/trading-update,Abiotic Factor,2024-05-02,12,211684.0,8,184537.0
+1708850,2024-06-28,2024-06-28,greater_than,83500,发行商披露游戏累计份数，提到 Steam 首发，未详列各渠道和退款,https://www.parkiet.com/komunikaty-espi/art40728711-movie-games-spolka-akcyjna-popremierowe-dane-dotyczace-sprzedazy-gry-drug-dealer-simulator-2,Drug Dealer Simulator 2,2024-06-20,9,65241.0,9,65241.0
+1708850,2024-08-19,2024-08-19,greater_than,150000,发行商披露游戏累计份数，未详列各渠道和退款,https://financialfilings.com/filings/movie-games-sa/interim-quarterly-report/2024/6079333/,Drug Dealer Simulator 2,2024-06-20,61,118849.0,61,118849.0
+2593370,2024-04-30,2024-04-29,reported_first_week_exact,97905,制作人披露首周售出份数。比较日按项目首发日推算，公告未列关账时刻、激活码及退款范围,https://www.taptap.cn/moment/534408084823477617,The Hungry Lamb: Traveling in the Late Ming Dynasty,2024-04-23,8,71495.0,7,62114.0
+2593370,2024-06-21,2024-06-21,greater_than,400000,制作人于发售第 60 天宣布累计突破 40 万份，公告未列关账时刻、激活码及退款范围,https://www.taptap.cn/moment/553230416635495305,The Hungry Lamb: Traveling in the Late Ming Dynasty,2024-04-23,60,368969.0,60,368969.0
+1623730,2024-01-25,2024-01-25,greater_than,8000000,开发商称 Steam 版不到六个整天已破 800 万份，公告日为最迟对照日，退款处理未披露,https://x.com/Palworld_EN/status/1750350702000607389,Palworld,2024-01-19,7,6492790.0,7,6492790.0

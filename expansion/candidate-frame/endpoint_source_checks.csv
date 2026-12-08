@@ -1,0 +1,5 @@
+app_id,name,indexed_milestone_day,source_window_or_date,source_units,scope,what_can_be_used,source_url
+3124540,Far Far West,7,2026-05-04 公告回顾首个周末,>500000,母公司明确写 Steam 销量；退款和日结时刻未披露,首周内的累计销量下限；第 60 天仍缺独立数值,https://storage.mfn.se/138607cc-374a-4910-a2fe-0ac0d8463e83/far-far-west-delivers-strong-initial-sales-on-steam-with-over-500-000-units-sold-the-first-days-after-launch.pdf
+3438850,Sledding Game,7,2026-05-05 UTC 发文，开发者写发售五天达成,100000 milestone,公告写游戏售出份数未列平台拆分或退款,披露的统计期是首五天；需要核查 Steam 范围和后续端点,https://store.steampowered.com/news/app/3438850/view/701015907648929793
+3932350,SUMMER -14 Days Vacation-,7,2025-12-22 05:57 UTC 公告；Steam 后台记载 12 月 17 日 UTC 上线，按此日历公告落在第 6 天,10000 milestone,公告给出达到的门槛，未列渠道拆分及退款,可核验发售初期销量量级；公告时间早于第 7 天结束,https://store.steampowered.com/news/app/3932350/view/521985143331620354
+287700,METAL GEAR SOLID V: THE PHANTOM PAIN,60,2015-10-30 报道财报披露,5000000 shipped including downloads,跨平台出货且含下载，未单列 Steam 实际购买,留作渠道排除示例,https://www.gematsu.com/2015/10/metal-gear-solid-v-phantom-pain-shipments-top-five-million

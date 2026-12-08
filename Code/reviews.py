@@ -36,8 +36,8 @@ def query(session, args):
             time.sleep(2 ** attempt)
 
 
-def fetch_interval(session, appid, start, end):
-    args = dict(appid=appid, filter=1, review_type=2, purchase_type=0, languages=LANGUAGES,
+def fetch_interval(session, appid, start, end, *, review_type=2, languages=LANGUAGES):
+    args = dict(appid=appid, filter=1, review_type=review_type, purchase_type=0, languages=languages,
                 date_range_start=start, date_range_end=end, num_per_page=100)
     records = {}
     cursors = set()

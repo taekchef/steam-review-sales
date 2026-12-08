@@ -1,0 +1,18 @@
+{
+  "app_id": 3751730,
+  "release_day": "2025-08-08",
+  "start_unix_utc": 1754611200,
+  "end_unix_utc": 1755215999,
+  "queried_utc": "2026-12-08T13:31:05.234331+00:00",
+  "api_total": 144,
+  "returned": 144,
+  "all_positive": 126,
+  "safe": 137,
+  "safe_positive": 120,
+  "safe_negative": 17,
+  "negative_three_languages_with_minutes": 13,
+  "median_minutes": 49,
+  "available_negative_three_language_text": 13,
+  "tech_n": 1,
+  "content_n": 3
+}
