@@ -4,7 +4,7 @@
 
 ## 1. 交付范围
 
-完整研究报告、答辩演示文稿和数据结果已经由同一组冻结输出生成。研究保留三种不同的目标：原38款日度第三方估计试点、完整历史帧的条件销量估计区间、发行商实际披露的第31—60日Steam毛收入。它们不拼成一列，不冒充独立第8—60日实际净售份数。
+完整研究报告、答辩演示文稿和数据结果已经由同一组冻结输出生成。研究分别保留原38款日度第三方估计试点、完整历史帧的条件销量估计区间、发行商实际披露的第31—60日Steam毛收入，以及三款第8—60日独立披露净售外部案例。它们不拼成同一训练目标。三款外部案例含来源图表和日期不确定性，只逐款评价，不报告平均增益。
 
 轻量复算包保留建模所需冻结输入和代码，适合重跑模型。完整证据包额外保留公共来源档案、API响应、发行商PDF、日期证据及原始行引用，适合追溯。所有路径保留项目结构，解压后应在同时包含 `completion_work` 与 `fullscale_work` 的根目录运行命令。
 
@@ -13,10 +13,14 @@
 Python版本与依赖记录在 `analysis/requirements.txt` 以及交付环境清单。核心计算使用NumPy、pandas、SciPy、scikit-learn；Parquet读写需要pyarrow，图形使用Matplotlib。
 
 ```bash
+export OPENBLAS_NUM_THREADS=1
+export OMP_NUM_THREADS=1
+export MKL_NUM_THREADS=1
 python completion_work/analysis/run_interval_research.py
 python completion_work/analysis/run_actual_income_exploration.py
 python completion_work/analysis/run_actual_income_current_snapshot.py --reviews completion_work/reviews/actual_supplement --extra-targets completion_work/qa/911_operator_actual_income_addition.csv
 python completion_work/analysis/run_provider_sensitivity.py
+python completion_work/analysis/run_external_net_cases.py
 python completion_work/analysis/render_results.py
 python completion_work/build_project_registry.py
 python completion_work/build_deliverables.py
@@ -29,13 +33,13 @@ python completion_work/render_report_pdf.py completion_work/deliverables/steam_r
 
 ## 3. 进一步来源核查
 
-完整证据包中的 `targets/verify_target_provenance.py` 可以把目标的端点引用逐项对回原月度CSV和官方JSON。评论目录内的独立审计脚本从缓存响应重算汇总、负评完整性和稳定文本，不只对生成表自检。`qa/` 保留独立公式、时间切分与最终结果审查。
+完整证据包中的 `targets/scripts/verify_target_provenance.py` 可以把目标的端点引用逐项对回原月度CSV和官方JSON。评论目录内的独立审计脚本从缓存响应重算汇总、负评完整性和稳定文本，不只对生成表自检。`qa/` 保留独立公式、时间切分与最终结果审查。
 
 本轮200款已有评论缓存仍引用 `fullscale_work/launch/` 下的原响应。这些原响应包含在完整证据包中，不能只移动新目录后宣称来源已经自包含。轻量包不承担全部原始回执复核，但必须能从冻结特征输入复算模型。
 
 ## 4. 授权日度历史接入
 
-`targets/scripts/collect_authorized_gamalytic_history.py` 默认只生成或检查队列，不执行受限历史批量请求。完整成熟付费队列共有112,945款，11,452款已具有条件区间的游戏优先，不以5,000条截断。
+`targets/scripts/collect_authorized_gamalytic_history.py` 默认只生成或检查队列，不执行受限历史批量请求。按已有日期与正价格形成的暂定成熟队列共有112,945款，尚未逐款确认首发付费与游戏类型；11,452款已具有条件区间的游戏优先，不以5,000条截断。
 
 只有在已经拥有合法授权和对应历史范围后，才按该脚本帮助使用 `GAMALYTIC_API_KEY` 环境变量运行。凭据不得写入代码、数据包、提交历史或对话记录。401或403必须停止；重试、分页与缓存并不解决权限不足。若已有后台CSV或历史导出，可以在本地接入并验证端点、平台、币种、退款与DLC范围，而不必购买任何服务。
 
@@ -53,4 +57,4 @@ Markdown是可编辑的完整报告，PDF是带可选取文本及链接的阅读
 
 报告正文超过6000汉字；完整字数和页数在报告生成回执中。答辩页附讲稿提示和来源。数据、代码、结果和AI辅助记录一同交付。当前版本控制记录只记录本轮实际产生的提交，不伪造更早协作历史。
 
-本项目的成员姓名、真实分工、人工复核、组内互评、正式提交日期和课程平台提交，需要团队依据实际情况完成。本次没有向教师或团队成员发送消息，也没有声称已经完成课程外部提交。已完成的公开数据实验不自动勾选原5,000款精确独立实售目标。
+本项目的成员姓名、真实分工、人工复核、组内互评、正式提交日期和课程平台提交，需要团队依据实际情况完成。本次没有向教师或团队成员发送消息，也没有声称已经完成课程外部提交。已完成的公开数据实验不自动勾选原5,000款同窗口日度估计标签目标，也不代替另建100—300款独立实售的要求。

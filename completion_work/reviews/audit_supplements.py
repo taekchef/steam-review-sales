@@ -13,7 +13,7 @@ def check_directory(name):
     if set(counts)!={key(r) for r in queue} or set(features)!={key(r) for r in queue}:errors.append('Output keys differ from fixed queue')
     for q in queue:
         k=key(q);appid,start,end=k;window_id=q.get('window_id') or str(appid);file=out/'game_state'/f'{window_id}.json'
-        state=json.loads(file.read_text());c=state['counts'];f=state['summary'];rv=state['reviews'];times=[];eligible=0;valid=0;local_ids=set()
+        state=json.loads(file.read_text());c=state['counts'];f=state['summary'];rv=state['reviews'];times=[];eligible=0;valid=0;nonempty_texts=blank_texts=0;local_ids=set()
         def check(ok,message):
             if not ok:errors.append({'window_id':window_id,'check':message})
         check(key(c)==k and key(f)==k,'state counts/features window keys')
@@ -37,12 +37,18 @@ def check_directory(name):
             timed=isinstance(play,int) and not isinstance(play,bool) and play>=0
             check(review['eligible_trilingual_unmodified']==good,'stable trilingual negative mask')
             check(review['eligible_trilingual_unmodified_with_playtime']==(good and timed),'playtime mask')
+            nonempty=isinstance(review.get('review_text'),str) and bool(review['review_text'].strip())
+            check(review['eligible_nonempty_pain_text']==(good and nonempty),'pain text availability mask')
+            nonempty_texts+=good and nonempty;blank_texts+=good and not nonempty
             valid+=window and negative and purchase;eligible+=good
             if good and timed:times.append(play)
         check(f['negative_reviews_retrieved_unique']==len(rv),'negative returned count')
         check(f['negative_reviews_valid_window_purchase_sentiment']==valid,'valid negative count')
         check(f['trilingual_negative_reviews_not_modified_after_week1']==eligible,'eligible text count')
         check(f['eligible_negative_reviews_with_playtime']==len(times),'valid playtime count')
+        check(f['eligible_nonempty_pain_texts']==nonempty_texts and f['eligible_pain_text_missing_or_blank']==blank_texts,'pain text availability counts')
+        above_week=sum(r['eligible_trilingual_unmodified_with_playtime'] and r['author_playtime_at_review_minutes']>10080 for r in rv)
+        check(f['eligible_playtime_records_above_7_calendar_days']==above_week,'playtime above-week diagnostic count')
         check(f['negative_playtime_at_review_median_minutes']==(statistics.median(times) if times else None),'median')
         check(f['negative_under_2h_fraction']==(sum(t<120 for t in times)/len(times) if times else None),'fraction under120')
         if f['negative_retrieval_complete'] is True:
@@ -65,6 +71,6 @@ def check_directory(name):
     (out/'independent_recompute_qa.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
     return result
 if __name__=='__main__':
-    result=[check_directory(name) for name in ['actual_supplement','provider_supplement']]
+    result=[check_directory(name) for name in ['actual_supplement','provider_supplement','external_net_supplement']]
     print(json.dumps(result,ensure_ascii=False,indent=2))
     if any(not x['pass'] for x in result):raise SystemExit(1)

@@ -47,6 +47,24 @@ def parse_scalar(value):
         except (ValueError,TypeError):return value
 def typed(row):return {k:parse_scalar(v) for k,v in row.items()}
 
+def add_pain_text_availability(state):
+    """Keep blank text out of pain denominators without discarding playtime."""
+    available=missing=above_week=0
+    for review in state['reviews']:
+        text=review.get('review_text');nonempty=isinstance(text,str) and bool(text.strip())
+        review['review_text_nonempty']=nonempty
+        review['eligible_nonempty_pain_text']=bool(review['eligible_trilingual_unmodified'] and nonempty and not review['duplicate_payload_conflict'])
+        available+=review['eligible_nonempty_pain_text']
+        missing+=bool(review['eligible_trilingual_unmodified'] and not nonempty)
+        play=review.get('author_playtime_at_review_minutes')
+        review['playtime_at_review_above_7_calendar_days']=play>10080 if isinstance(play,int) and not isinstance(play,bool) and play>=0 else None
+        above_week+=bool(review['eligible_trilingual_unmodified_with_playtime'] and review['playtime_at_review_above_7_calendar_days'])
+    state['summary']['eligible_nonempty_pain_texts']=available
+    state['summary']['eligible_pain_text_missing_or_blank']=missing
+    state['summary']['eligible_playtime_records_above_7_calendar_days']=above_week
+    state['summary']['playtime_above_week_is_diagnostic_not_exclusion']=True
+    return state
+
 class Throttle:
     def __init__(self,rate):
         self.interval=1/rate;self.lock=threading.Lock();self.next_start=0.;self.blocked_until=0.

@@ -4,7 +4,7 @@
 Nine windows are reused from the main collection. Seven additional games remain
 in this separate directory and are not added to the 15,161 historical frame.
 """
-import argparse,concurrent.futures,datetime as dt,json,shutil
+import argparse,concurrent.futures,datetime as dt,json,shutil,subprocess,sys
 from pathlib import Path
 import collect_full_reviews as core
 
@@ -34,7 +34,8 @@ def prepare():
                  'official_calendar_source_url':verified[appid]['url'],'official_calendar_source_web_ref':verified[appid]['web_ref']}
         row.update({'window_start':start,'window_end':start+604799,'analysis_frame':'actual_income_current_snapshot' if appid!='503560' else 'actual_911_exploratory',
                     'counts_protocol_note':'current surviving all-language firstweek Steam-purchase index plus stable English/Simplified/Traditional Chinese negative text and playtime',
-                    'first_paid_date_universally_verified':False,'earlier_paid_alpha_scope_uncertain':appid=='503560'})
+                    'first_paid_date_universally_verified':False,
+                    'earlier_paid_alpha_scope_uncertain':appid=='503560' or str(source.get('earlier_external_paid_access_known')).lower()=='true'})
         result.append(row)
     core.atomic_csv(path,result);shutil.copyfile(SOURCE,OUT/'income15_legacy_source_snapshot.csv');shutil.copyfile(BASE/'actual_store_date_verification.json',OUT/'official_calendar_verification.json')
     core.atomic_json(OUT/'collection_plan.json',{'created_at_utc':core.now(),'records':len(result),'income_records':15,'exploratory_911_records':1,
@@ -65,7 +66,7 @@ def main():
             for f in concurrent.futures.as_completed(futures):f.result()
     counts=[];features=[];corpus=[];pages=[]
     for row in rows:
-        path=OUT/'game_state'/f"{row['app_id']}.json";state=json.loads(path.read_text())
+        path=OUT/'game_state'/f"{row['app_id']}.json";state=core.add_pain_text_availability(json.loads(path.read_text()))
         common={k:row[k] for k in ['analysis_frame','counts_protocol_note','launch_timestamp_is_midnight_proxy','reuse_main_current_window','earlier_paid_alpha_scope_uncertain']}
         state['counts'].update(common);state['summary'].update(common)
         if str(row['launch_timestamp_is_midnight_proxy']).lower()=='true':
@@ -77,13 +78,20 @@ def main():
     core.atomic_csv(OUT/'firstweek_counts.csv',counts);core.atomic_csv(OUT/'negative_game_features.csv',features);core.atomic_csv(OUT/'pagination_receipts.csv',pages)
     with (OUT/'negative_reviews_all_languages.jsonl').open('w',encoding='utf-8') as f:
         for r in corpus:f.write(json.dumps(r,ensure_ascii=False)+'\n')
-    summary={'completed_at_utc':core.now(),'records':len(rows),'distinct_appids':len({r['app_id'] for r in rows}),
+    summary={'completed_at_utc':core.now(),'queue_finished':True,'records':len(rows),'distinct_appids':len({r['app_id'] for r in rows}),
              'count_success':sum(r['window_query_success'] is True for r in counts),'negative_records':len(corpus),
              'complete_negative_games':sum(r['negative_retrieval_complete'] is True for r in features),
              'partial_negative_games':sum(r['negative_retrieval_complete'] is False for r in features),
              'stable_trilingual_negative_records':sum(r['eligible_trilingual_unmodified'] for r in corpus),
+             'eligible_nonempty_pain_texts':sum(r['eligible_nonempty_pain_text'] for r in corpus),
+             'eligible_pain_text_missing_or_blank':sum(r['eligible_trilingual_unmodified'] and not r['review_text_nonempty'] for r in corpus),
              'playtime_available_games':sum(r['negative_playtime_at_review_median_minutes'] is not None for r in features),
              'input_protocol':'current_all_firstweek_counts_plus_stable_trilingual_negative_features',
              'no_main_history_frame_count_change':True,'strict_original_training_ready':False,**throttle.summary()}
     core.atomic_json(OUT/'completion.json',summary);print(json.dumps(summary,indent=2))
+    if args.execute and not args.export_only:
+        core.atomic_json(OUT/'initial_network_execution_stats.json',throttle.summary())
+        subprocess.run([sys.executable,str(BASE/'verify_index_gaps.py'),'--execute','--directory','actual_supplement'],cwd=ROOT,check=True)
+        subprocess.run([sys.executable,str(__file__),'--export-only'],cwd=ROOT,check=True)
+        subprocess.run([sys.executable,str(BASE/'collect_external_net_supplement.py'),'--execute'],cwd=ROOT,check=True)
 if __name__=='__main__':main()

@@ -4,12 +4,12 @@ from pathlib import Path
 import shutil,json,hashlib
 HERE=Path(__file__).resolve().parent
 DEST=HERE/'.version-control'
-PATTERNS=['*.py','*.md','analysis/*.py','analysis/*.md','analysis/requirements.txt','reviews/*.py','reviews/*.md','targets/scripts/*.py','targets/*.py','targets/*.md','qa/*.md','presentation_build/*.mjs','presentation_build/*.py','registry/*.md']
+PATTERNS=['**/*.py','**/*.mjs','**/*.md','analysis/requirements.txt']
 def main():
     DEST.mkdir(exist_ok=True)
     files=set()
     for pattern in PATTERNS:files.update(p for p in HERE.glob(pattern) if p.is_file())
-    files={p for p in files if p.name not in ['prototype.mjs','report_template.md']}
+    files={p for p in files if p.name not in ['prototype.mjs','report_template.md'] and not any(part.startswith('.') or part in {'__pycache__','node_modules','checkpoints','packages'} or part.startswith(('debug_','pain_debug')) for part in p.relative_to(HERE).parts)}
     report=HERE/'deliverables/steam_research_full_report_20261209.md'
     if report.exists():files.add(report)
     receipts=[]

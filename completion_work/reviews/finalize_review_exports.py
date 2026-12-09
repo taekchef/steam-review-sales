@@ -20,7 +20,7 @@ def main():
         for appid in sorted(q):
             path=OUT/'game_state'/f'{appid}.json'
             if not path.exists():raise RuntimeError(f'Queue incomplete: missing state {appid}')
-            state=json.loads(path.read_text());c=dict(state['counts']);f=dict(state['summary']);r=q[appid]
+            state=core.add_pain_text_availability(json.loads(path.read_text()));c=dict(state['counts']);f=dict(state['summary']);r=q[appid]
             for key in ['name','canonical_launch_basis','canonical_launch_utc_date','canonical_launch_year','official_app_type_code','official_price_status_current']:
                 c[key]=r.get(key)
             c['canonical_launch_predates_reviews_beta']=c['canonical_launch_utc_date']<REVIEW_BETA_DATE
@@ -39,6 +39,8 @@ def main():
             elif c['window_total_negative']==0:classification='positive_reviews_but_no_negatives'
             elif f['negative_retrieval_complete'] is False:classification='negative_retrieval_partial'
             elif f['trilingual_negative_reviews_not_modified_after_week1']==0:classification='complete_negative_retrieval_but_no_stable_trilingual_text'
+            elif f['eligible_nonempty_pain_texts']==0 and f['eligible_negative_reviews_with_playtime']>0:classification='playtime_available_but_all_eligible_text_blank'
+            elif f['eligible_nonempty_pain_texts']==0:classification='stable_rows_but_no_nonempty_text_or_playtime'
             elif f['eligible_negative_reviews_with_playtime']==0:classification='eligible_negative_text_but_no_playtime'
             else:classification='complete_negative_retrieval_with_stable_text_and_playtime'
             classes[classification]+=1
@@ -50,6 +52,9 @@ def main():
                 stream.write(json.dumps(review,ensure_ascii=False)+'\n');language_counts[review['language']]+=1
                 review_counts['returned_records']+=1;review_counts['valid_current_negative_window_purchase']+=int(review['in_requested_created_window'] and review['is_negative_explicit'] and review['is_steam_purchase_explicit'])
                 review_counts['stable_trilingual_text']+=int(review['eligible_trilingual_unmodified']);review_counts['stable_trilingual_with_playtime']+=int(review['eligible_trilingual_unmodified_with_playtime'])
+                review_counts['eligible_nonempty_pain_texts']+=int(review['eligible_nonempty_pain_text'])
+                review_counts['eligible_pain_text_missing_or_blank']+=int(review['eligible_trilingual_unmodified'] and not review['review_text_nonempty'])
+                review_counts['eligible_playtime_records_above_7_calendar_days']+=int(review['eligible_trilingual_unmodified_with_playtime'] and review['playtime_at_review_above_7_calendar_days'])
                 review_counts['playtime_missing_in_eligible_text']+=int(review['eligible_trilingual_unmodified'] and review['playtime_at_review_missing'])
                 review_counts['modified_after_window_or_invalid_updated_time']+=int(not review['not_modified_after_week1_end'])
     tmp.replace(OUT/'negative_reviews_all_languages.jsonl')
@@ -90,7 +95,11 @@ def main():
              'negative_retrieval_complete_games':sum(f['negative_retrieval_complete'] is True for f in features),
              'negative_retrieval_partial_games':sum(f['negative_retrieval_complete'] is False and (f['negative_index_count_from_summary'] or 0)>0 for f in features),
              'playtime_available_games':sum(f['negative_playtime_at_review_median_minutes'] is not None for f in features),
+             'nonempty_pain_text_available_games':sum(f['eligible_nonempty_pain_texts']>0 for f in features),
+             'complete_nonempty_pain_text_available_games':sum(f['eligible_nonempty_pain_texts']>0 and f['negative_retrieval_complete'] is True for f in features),
              'complete_playtime_available_games':sum(f['negative_playtime_at_review_median_minutes'] is not None and f['negative_retrieval_complete'] is True for f in features),
+             'games_with_eligible_playtime_above_7_calendar_days':sum(f['eligible_playtime_records_above_7_calendar_days']>0 for f in features),
+             'high_playtime_rule_is_diagnostic_not_a_filter':True,
              'mutually_exclusive_game_status':dict(classes),'review_counts':dict(review_counts),'review_languages':dict(language_counts),
              'all_new_raw_receipts':len(rawpaths),'all_new_network_attempts_in_saved_receipts':attempts,'raw_receipt_final_http_statuses':dict(rawstatus),
              'parquet_library_version':pa.__version__,'strict_original_training_ready':0,'failed_values_imputed_zero':False,

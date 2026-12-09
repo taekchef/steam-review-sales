@@ -18,6 +18,8 @@ UTC 首发日算第 1 天，窗口为 `[floor(launch_ts/86400)*86400, +604799]`�
 
 每款的时长中位数和不足 120 分钟比例按实际有时长的合格负评计算。没有负评、没有合格语言/未后改正文、时长字段缺失、分页不完整分别标记，不把这些情形填为 0。原来两款索引与正文不一致的冻结异常保持可追溯。
 
+稳定三语负评与可供痛点分类的非空正文分开计数。空串和纯空白正文保留其时长，但不进入痛点分母，不编码为“没有痛点”。发评时长超过整整 7 天（10,080 分钟）另作日期/早期访问诊断，数值不截断，也不据此自动排除游戏。它可能提示遗漏 EA 起点、提前访问或时长统计问题，须由外部日期证据判断。
+
 ## 文件
 
 - `collection_plan.json`、`fixed_queue.csv`：固定来源、顺序、哈希与窗口。
@@ -32,6 +34,9 @@ UTC 首发日算第 1 天，窗口为 `[floor(launch_ts/86400)*86400, +604799]`�
 - `completion.json`：当前进程结束的快照，只有 `queue_finished=true` 说明全队列结束。
 - `audit_full_reviews.py`：不调用采集器、不请求网络的独立计算核验。
 - `final_data_summary.json`、`coverage_by_launch_year.csv`、`mutually_exclusive_game_status.csv`：全量结束后的最终验收与互斥状态计数。
+- `actual_supplement/`：15 款实际收入与 911 争议敏感性案例，复用 9 个主窗口，另取 7 个窗口，不改变历史主帧。
+- `external_net_supplement/`：原 1 个净售点值与 2 个净售区间案例的当前评论输入，只供冻结模型逐例预测，不进入训练。
+- `provider_supplement/`：58 款游戏的 88 个 provider 日期假设窗口，逐层用 window_id 与 appid/起止秒区分，不把多窗口当多个独立游戏。
 
 `strict_original_training_ready` 始终为 false；仅采齐评论，不代表获得了原题的独立实售或精确 day7/day60 销量。条件区间模型另接目标模块，痛点编码另接分析模块。
 

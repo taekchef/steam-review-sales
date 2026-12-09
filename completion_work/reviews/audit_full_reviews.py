@@ -8,6 +8,9 @@ import argparse,collections,csv,datetime as dt,hashlib,json,statistics
 from pathlib import Path
 OUT=Path(__file__).resolve().parent
 ROOT=OUT.parent.parent
+COMMON_REVIEW_FIELDS=['app_id','recommendationid','language','review_text','timestamp_created','timestamp_updated','author_playtime_at_review_minutes','voted_up','steam_purchase','window_protocol_id','window_start','window_end','eligible_trilingual_unmodified','eligible_trilingual_unmodified_with_playtime']
+def review_digest_piece(row):
+    return (json.dumps({k:row.get(k) for k in COMMON_REVIEW_FIELDS},ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n').encode()
 
 def rows(path):
     with path.open(encoding='utf-8-sig') as f:return list(csv.DictReader(f))
@@ -16,7 +19,7 @@ def main():
     ap=argparse.ArgumentParser();ap.add_argument('--allow-partial',action='store_true');args=ap.parse_args()
     queue_path=OUT/'final_queue.csv' if (OUT/'final_queue.csv').exists() else OUT/'fixed_queue.csv'
     queue=rows(queue_path);q={int(r['app_id']):r for r in queue};errors=[];counts=collections.Counter();examples=collections.defaultdict(list)
-    statefiles=sorted((OUT/'game_state').glob('*.json'));seen=set();reviewids=set();duplicate_global=0;receipt_paths=set()
+    statefiles=sorted((OUT/'game_state').glob('*.json'),key=lambda p:int(p.stem));seen=set();reviewids=set();duplicate_global=0;receipt_paths=set();state_corpus_hash=hashlib.sha256()
     for path in statefiles:
         s=json.loads(path.read_text());c=s['counts'];f=s['summary'];rv=s['reviews'];appid=int(c['app_id'])
         def check(condition,label):
@@ -46,6 +49,7 @@ def main():
             if p.get('receipt_file'):receipt_paths.add(p['receipt_file'])
         seen_local=set();valid=[];eligible=[];times=[]
         for r in rv:
+            state_corpus_hash.update(review_digest_piece(r))
             rid=str(r['recommendationid']);key=(appid,rid)
             check(rid not in seen_local,'no_duplicate_review_id_within_game');seen_local.add(rid)
             if key in reviewids:duplicate_global+=1
@@ -102,6 +106,20 @@ def main():
             for k in ['negative_retrieval_complete','negative_reviews_retrieved_unique','eligible_negative_reviews_with_playtime','negative_playtime_at_review_median_minutes','negative_under_2h_fraction']:
                 expected='' if state['summary'].get(k) is None else str(state['summary'][k])
                 if csvfeatures[appid].get(k)!=expected:errors.append({'app_id':appid,'check':'csv_feature_matches_state','field':k})
+            nonempty=sum(r['eligible_trilingual_unmodified'] and isinstance(r.get('review_text'),str) and bool(r['review_text'].strip()) and not r['duplicate_payload_conflict'] for r in state['reviews'])
+            empty=sum(r['eligible_trilingual_unmodified'] and (not isinstance(r.get('review_text'),str) or not r['review_text'].strip()) for r in state['reviews'])
+            if int(csvfeatures[appid].get('eligible_nonempty_pain_texts','-1'))!=nonempty or int(csvfeatures[appid].get('eligible_pain_text_missing_or_blank','-1'))!=empty:
+                errors.append({'app_id':appid,'check':'pain_text_availability_counts'})
+            above_week=sum(r['eligible_trilingual_unmodified_with_playtime'] and r['author_playtime_at_review_minutes']>10080 for r in state['reviews'])
+            if int(csvfeatures[appid].get('eligible_playtime_records_above_7_calendar_days','-1'))!=above_week:errors.append({'app_id':appid,'check':'playtime_above_week_diagnostic_count'})
+        exported_hash=hashlib.sha256();exported_records=0
+        with (OUT/'negative_reviews_all_languages.jsonl').open(encoding='utf-8') as stream:
+            for line in stream:
+                r=json.loads(line);exported_records+=1;exported_hash.update(review_digest_piece(r))
+                text=r.get('review_text');nonempty=isinstance(text,str) and bool(text.strip())
+                expected=bool(r['eligible_trilingual_unmodified'] and nonempty and not r['duplicate_payload_conflict'])
+                if r.get('eligible_nonempty_pain_text')!=expected:errors.append({'app_id':r['app_id'],'check':'exported_nonempty_text_mask'})
+        if exported_records!=counts['returned_negative_records'] or exported_hash.hexdigest()!=state_corpus_hash.hexdigest():errors.append({'check':'exported_corpus_exact_common_fields_match_game_states'})
     missing_receipts=[p for p in receipt_paths if not (ROOT/p).exists()]
     if missing_receipts:errors.append({'check':'receipt_files_exist','missing':missing_receipts[:20]})
     summary={'audit_version':'independent_review_recompute_v1','created_at_utc':dt.datetime.now(dt.timezone.utc).isoformat(),

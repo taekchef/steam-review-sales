@@ -99,6 +99,26 @@ def bootstrap_mean(values,n_boot=2000,seed=20261209):
         samples.extend(values[indices].mean(axis=1))
     return [float(x) for x in np.quantile(samples,[.025,.975])]
 
+def cluster_bootstrap_mean(values,clusters,n_boot=2000,seed=20261209):
+    """Resample whole clusters and retain the game-weighted mean per draw.
+
+    A draw contains the original number of clusters, sampled with replacement.
+    Unequal cluster sizes are retained; averaging cluster means would target a
+    different estimand. No model is refitted in this uncertainty diagnostic.
+    """
+    values=np.asarray(values,float);clusters=np.asarray(clusters)
+    if len(values)!=len(clusters) or not np.isfinite(values).all():
+        raise ValueError('Invalid cluster bootstrap inputs')
+    groups,inverse=np.unique(clusters,return_inverse=True);ng=len(groups)
+    if ng<2:return [None,None]
+    totals=np.bincount(inverse,weights=values,minlength=ng)
+    counts=np.bincount(inverse,minlength=ng)
+    rng=np.random.default_rng(seed);samples=[]
+    for start in range(0,n_boot,100):
+        chosen=rng.integers(0,ng,size=(min(100,n_boot-start),ng))
+        samples.extend(totals[chosen].sum(axis=1)/counts[chosen].sum(axis=1))
+    return [float(x) for x in np.quantile(samples,[.025,.975])]
+
 def disjoint_pair_concordance(pred,lower,upper):
     pred=np.asarray(pred);lower=np.asarray(lower);upper=np.asarray(upper)
     comparable=0;correct=0;ties=0

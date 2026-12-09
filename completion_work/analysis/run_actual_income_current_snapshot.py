@@ -7,7 +7,8 @@ import numpy as np
 import pandas as pd
 from sklearn.linear_model import Ridge
 from interval_model import Preprocess,bootstrap_mean
-from pain_features import code_corpus,VERSION
+from pain_corpus import code_corpus,VERSION
+from input_checks import make_window_lookup,verify_table_windows
 
 HERE=Path(__file__).resolve().parent;ROOT=HERE.parents[1]
 BASE=['log_reviews','approval'];TIME=['log_median_minutes','short_share'];PAIN=['pain_tech_share','pain_content_share']
@@ -27,10 +28,11 @@ def main():
     if a.extra_targets:
         extra=pd.read_csv(a.extra_targets);extra_ids=set(extra.app_id)-set(target.app_id);target=pd.concat([target,extra[extra.app_id.isin(extra_ids)]],ignore_index=True)
     counts=pd.read_csv(a.reviews/'firstweek_counts.csv');ng=pd.read_csv(a.reviews/'negative_game_features.csv');corpus=a.reviews/'negative_reviews_all_languages.jsonl'
-    code_corpus(corpus,a.output/'pain')
+    lookup=make_window_lookup(counts);verify_table_windows(ng,lookup)
+    code_corpus(corpus,a.output/'pain',window_lookup=lookup)
     pain=pd.read_csv(a.output/'pain/pain_game_features.csv')
     cc=['app_id','window_start','window_end','window_protocol_id','window_query_success','window_total_reviews','window_total_positive','window_total_negative']
-    nc=['app_id','negative_retrieval_complete','trilingual_negative_reviews_not_modified_after_week1','eligible_negative_reviews_with_playtime','negative_playtime_at_review_median_minutes','negative_under_2h_fraction']
+    nc=['app_id','negative_retrieval_complete','trilingual_negative_reviews_not_modified_after_week1','eligible_nonempty_pain_texts','eligible_pain_text_missing_or_blank','eligible_negative_reviews_with_playtime','negative_playtime_at_review_median_minutes','negative_under_2h_fraction']
     if 'negative_summary_index_consistent'in ng:nc.append('negative_summary_index_consistent')
     data=target.merge(counts[cc],on='app_id',how='left',validate='one_to_one').merge(ng[nc],on='app_id',how='left',validate='one_to_one').merge(pain,on='app_id',how='left',validate='one_to_one')
     data['analysis_launch_anchor_date']=data.first_paid_release_date
@@ -42,7 +44,7 @@ def main():
     data['same_calendar_window']=(data.window_start==data.expected_window_start)&(data.window_end==data.expected_window_start+604799)
     data['same_window_protocol']=data.window_protocol_id.eq('steam_utc_launch_date_calendar_day1_to_day7_v1')
     data['count_equation_valid']=data.window_total_reviews==data.window_total_positive+data.window_total_negative
-    data['pain_encoding_complete']=data.pain_text_n.fillna(0)==data.trilingual_negative_reviews_not_modified_after_week1
+    data['pain_encoding_complete']=(data.pain_text_n.fillna(0)==data.eligible_nonempty_pain_texts)&(data.pain_stable_eligible_n.fillna(0)==data.trilingual_negative_reviews_not_modified_after_week1)
     complete=truth(data.negative_retrieval_complete)|(data.window_total_negative==0)
     if 'negative_summary_index_consistent'in data:complete=complete&(truth(data.negative_summary_index_consistent)|(data.window_total_negative==0))
     data['current_features_complete']=truth(data.window_query_success)&data.count_equation_valid&data.same_calendar_window&data.same_window_protocol&data.pain_encoding_complete&complete
@@ -53,6 +55,9 @@ def main():
     data['actual_source_published_by_forecast']=data.source_publication_date<=data.forecast_time
     data['old_fixed9']=data.app_id.isin(fixed9);data['old_fixed11']=data.app_id.isin(fixed11);data['old_fixed12']=data.app_id.isin(fixed12);data['added_scope_uncertain_game']=data.app_id.isin(extra_ids)
     data['target_source_version_conflict']=truth(data['source_version_conflict']) if 'source_version_conflict' in data else False
+    # The frozen 15-row source already excludes Thief Simulator for its
+    # 2,466k versus 2,457k R60 conflict; retain that known conflict as well.
+    data.loc[data.app_id.eq(704850),'target_source_version_conflict']=True
     data['new_feature_protocol']='current_all_surviving_firstweek_purchase_count_and_approval_with_stable_trilingual_negative_v3_features'
     data['original_net_sales_experiment']=False
     data.to_csv(a.output/'current_snapshot_joined_field_status.csv',index=False)

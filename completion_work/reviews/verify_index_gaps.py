@@ -14,7 +14,8 @@ ROOT=OUT.parent.parent
 BACKUP=OUT/'game_state_before_gap_verification'
 
 def verify(path,throttle,queue):
-    state=json.loads(path.read_text());counts=state['counts'];summary=state['summary'];appid=int(counts['app_id']);r=dict(queue[appid])
+    state=json.loads(path.read_text());counts=state['counts'];summary=state['summary'];appid=int(counts['app_id'])
+    r=dict(queue[(appid,int(counts['window_start']),int(counts['window_end']))])
     r.update({'app_id':appid,'launch_ts':int(r['launch_ts']),'window_start':int(counts['window_start']),'window_end':int(counts['window_end'])})
     unique={};pages=[];indices=[];cursor=None;seen=set();page=0;stop=None;duplicate_conflict=False
     while True:
@@ -41,7 +42,8 @@ def verify(path,throttle,queue):
     all_index=indices[0] if indices and len(set(indices))==1 else None
     valid_all_neg=[x for x in unique.values() if x['is_negative_explicit'] and x['is_steam_purchase_explicit'] and x['in_requested_created_window']]
     all_payload_valid=all(x['in_requested_created_window'] and x['is_steam_purchase_explicit'] and isinstance(x['voted_up'],bool) for x in unique.values())
-    verification={'app_id':appid,'initial_negative_index':summary['negative_index_count_during_fetch'],
+    verification={'app_id':appid,'window_id':counts.get('window_id'),'window_start':counts['window_start'],'window_end':counts['window_end'],
+                  'initial_negative_index':summary['negative_index_count_during_fetch'],
                   'initial_negative_returned':summary['negative_reviews_retrieved_unique'],'all_sentiment_index':all_index,
                   'all_sentiment_unique_returned':len(unique),'all_sentiment_valid_negatives':len(valid_all_neg),
                   'new_negative_ids_recovered':additions,'all_records_valid_window_purchase':all_payload_valid,
@@ -62,16 +64,21 @@ def verify(path,throttle,queue):
     state['summary']['gap_verification_performed']=True;state['summary']['gap_verification_new_ids']=len(additions)
     state['summary']['gap_verification_all_index_complete']=verification['all_sentiment_complete']
     core.atomic_json(path,state)
-    core.atomic_json(OUT/'gap_verification'/f'{appid}.json',{'summary':verification,'pages':pages,
+    core.atomic_json(OUT/'gap_verification'/f'{path.stem}.json',{'summary':verification,'pages':pages,
                      'returned_review_ids':list(unique),'returned_negative_review_ids':[r['recommendationid'] for r in valid_all_neg]})
     print(json.dumps(verification),flush=True);return verification
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--execute',action='store_true');args=p.parse_args()
+    global OUT,BACKUP
+    p=argparse.ArgumentParser();p.add_argument('--execute',action='store_true');p.add_argument('--directory',choices=['primary','actual_supplement','provider_supplement','external_net_supplement'],default='primary');args=p.parse_args()
+    if args.directory!='primary':
+        OUT=OUT/args.directory;BACKUP=OUT/'game_state_before_gap_verification';core.OUT=OUT;core.RAW=OUT/'raw';core.STATES=OUT/'game_state'
     completion=json.loads((OUT/'completion.json').read_text())
     if not completion['queue_finished']:raise RuntimeError('Wait for the full queue before supplementary network requests.')
     queuepath=OUT/'final_queue.csv' if (OUT/'final_queue.csv').exists() else OUT/'fixed_queue.csv'
-    queue={int(r['app_id']):r for r in core.read_csv(queuepath)}
+    queue_rows=core.read_csv(queuepath)
+    queue={(int(r['app_id']),int(r['window_start']),int(r['window_end'])):r for r in queue_rows}
+    if args.directory=='provider_supplement':core.PROTOCOL='provider_firstReleaseDate_utc_calendar_day1_to_day7_v1'
     gaps=[];sentiment=[];prior_verifications=[]
     for path in sorted(core.STATES.glob('*.json')):
         s=json.loads(path.read_text());f=s['summary']
@@ -79,7 +86,7 @@ def main():
         expected=f.get('negative_index_count_during_fetch')
         if expected is not None and expected>f['negative_reviews_retrieved_unique']:
             prior=ROOT/'fullscale_work/launch/negative_features_v1'/f"fallback_all_reviews_{s['counts']['app_id']}.json"
-            if prior.exists():
+            if args.directory=='primary' and prior.exists():
                 old=json.loads(prior.read_text())
                 if old['negative_filter_initial_index']==expected and old['all_review_index']==s['counts']['window_total_reviews']:
                     prior_verifications.append({'app_id':s['counts']['app_id'],'prior_verification_file':str(prior.relative_to(ROOT)),
@@ -88,8 +95,12 @@ def main():
                                                 'additional_negative_ids':old['additional_negative_ids']})
                     continue
             if 'all_sentiment_gap_verification' not in s:gaps.append(path)
-        else:sentiment.append({'app_id':s['counts']['app_id'],'reason':'explicit_nonnegative_or_other_payload_conflict','not_explicit_negative':f['not_explicit_negative_reviews']})
-    plan={'created_at_utc':core.now(),'gap_games':[int(p.stem) for p in gaps],'directly_evidenced_sentiment_conflicts':sentiment,
+        else:sentiment.append({'app_id':s['counts']['app_id'],'window_id':s['counts'].get('window_id'),
+                              'window_start':s['counts']['window_start'],'window_end':s['counts']['window_end'],
+                              'reason':'explicit_nonnegative_or_other_payload_conflict' if s['counts']['window_query_success'] else 'unresolved_firstweek_summary',
+                              'not_explicit_negative':f['not_explicit_negative_reviews']})
+    gap_appids=sorted({int(json.loads(path.read_text())['counts']['app_id']) for path in gaps})
+    plan={'created_at_utc':core.now(),'gap_games':gap_appids,'gap_window_state_keys':[path.stem for path in gaps],'directly_evidenced_sentiment_conflicts':sentiment,
           'prior_verifications_reused':prior_verifications,'maximum_global_requests_per_second':4,'workers':8,'no_missing_review_fabrication':True}
     core.atomic_json(OUT/'gap_verification_plan.json',plan)
     if not args.execute:print(json.dumps(plan,indent=2));return
@@ -97,7 +108,7 @@ def main():
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
         futures=[pool.submit(verify,p,throttle,queue) for p in gaps]
         for future in concurrent.futures.as_completed(futures):outputs.append(future.result())
-    core.atomic_json(OUT/'gap_verification_summary.json',{'completed_at_utc':core.now(),'games_checked':len(outputs),
+    core.atomic_json(OUT/'gap_verification_summary.json',{'completed_at_utc':core.now(),'games_checked':len({x['app_id'] for x in outputs}),'windows_checked':len(outputs),
         'new_negative_ids_recovered':sum(len(x['new_negative_ids_recovered']) for x in outputs),'results':outputs,
         'prior_verifications_reused':prior_verifications,'direct_sentiment_conflicts_not_requeried':sentiment,**throttle.summary()})
 

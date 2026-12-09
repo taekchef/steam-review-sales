@@ -4,7 +4,7 @@
 Different windows of one app are repeated measurements, never independent games.
 The official-calendar main frame is not changed by these additional scenarios.
 """
-import argparse,concurrent.futures,json,shutil
+import argparse,concurrent.futures,json,shutil,subprocess,sys
 from pathlib import Path
 import collect_full_reviews as core
 
@@ -50,7 +50,7 @@ def main():
     counts=[];features=[];pages=[];returned=stable=0
     with (OUT/'negative_reviews_all_languages.jsonl').open('w',encoding='utf-8') as stream:
         for row in rows:
-            file=OUT/'game_state'/f"{row['window_id']}.json";state=json.loads(file.read_text())
+            file=OUT/'game_state'/f"{row['window_id']}.json";state=core.add_pain_text_availability(json.loads(file.read_text()))
             common={k:row[k] for k in ['window_id','anchor_date_utc','date_scenario_labels','provider_precision_anchor_center',
                     'provider_precision_anchor_earliest','provider_precision_anchor_latest','provider_printed_quantum_ms',
                     'provider_anchor_numeric_source','provider_anchor_source_precision','provider_rounding_guard_assumption',
@@ -65,12 +65,18 @@ def main():
             for r in state['pages']:r['window_id']=row['window_id']
             core.atomic_json(file,state);counts.append(state['counts']);features.append(state['summary']);pages.extend(state['pages'])
     core.atomic_csv(OUT/'firstweek_counts.csv',counts);core.atomic_csv(OUT/'negative_game_features.csv',features);core.atomic_csv(OUT/'pagination_receipts.csv',pages)
-    summary={'completed_at_utc':core.now(),'windows':len(rows),'distinct_games':len({r['app_id'] for r in rows}),
+    summary={'completed_at_utc':core.now(),'queue_finished':True,'windows':len(rows),'distinct_games':len({r['app_id'] for r in rows}),
              'successful_count_windows':sum(r['window_query_success'] is True for r in counts),'explicit_zero_windows':sum(r['window_query_success'] is True and r['window_total_reviews']==0 for r in counts),
              'negative_records_including_repeated_reviews_across_windows':returned,'stable_trilingual_records_including_repeated_windows':stable,
              'complete_negative_windows':sum(r['negative_retrieval_complete'] is True for r in features),'partial_negative_windows':sum(r['negative_retrieval_complete'] is False for r in features),
              'playtime_available_windows':sum(r['negative_playtime_at_review_median_minutes'] is not None for r in features),
+             'eligible_nonempty_pain_texts_including_repeated_windows':sum(r['eligible_nonempty_pain_texts'] for r in features),
+             'eligible_pain_text_missing_or_blank_including_repeated_windows':sum(r['eligible_pain_text_missing_or_blank'] for r in features),
              'merge_key':['app_id','window_start','window_end'],'never_count_windows_as_games':True,
              'original_official_frame_unchanged':True,'strict_original_training_ready':False,**throttle.summary()}
     core.atomic_json(OUT/'completion.json',summary);print(json.dumps(summary,indent=2))
+    if args.execute and not args.export_only:
+        core.atomic_json(OUT/'initial_network_execution_stats.json',throttle.summary())
+        subprocess.run([sys.executable,str(BASE/'verify_index_gaps.py'),'--execute','--directory','provider_supplement'],cwd=ROOT,check=True)
+        subprocess.run([sys.executable,str(__file__),'--export-only'],cwd=ROOT,check=True)
 if __name__=='__main__':main()
