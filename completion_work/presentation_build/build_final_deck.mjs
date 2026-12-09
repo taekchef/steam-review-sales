@@ -6,7 +6,7 @@ const root=path.resolve('completion_work');
 const data=JSON.parse(await fs.readFile(path.join(root,'deliverables/verified_research_summary.json'),'utf8'));
 if(!data.collection.queue_finished||!data.collection.final_export)throw Error('Final completed data are required');
 const d=makeDeck(),p=data.pain,m=data.metrics,c=data.comparisons,e=data.main_experiment,q=data.cohort;
-const num=x=>Number(x).toLocaleString('en-US');const f=(x,n=3)=>Number(x).toFixed(n);
+const num=x=>Number(x).toLocaleString('en-US');const f=(x,n=3)=>{const v=Number(x);if(n===3&&Math.abs(v)>0&&Math.abs(v)<.01)n=Math.min(6,Math.max(n,Math.ceil(-Math.log10(Math.abs(v)))+2));return v.toFixed(n);};
 const ci=a=>'['+a.map(x=>f(x)).join(', ')+']';
 const tableSlides=[],chartSlides=[],chartSources={};let charts=0;
 const noteSource=(slide,cues,sources)=>{slide.speakerNotes.text=notes({cues,sources});};
@@ -25,14 +25,15 @@ noteSource(s,['我们检验新增评论行为和文本特征是否带来样本�
 
 // 2 Findings overview
 const delta=c.full.interval_nll_difference;const stable=c.full.month_cluster_bootstrap95[1]<0||c.full.month_cluster_bootstrap95[0]>0;
-const headline=stable?(delta<0?'新增特征改善了条件区间预测':'新增特征未改善条件区间预测'):'新增特征的区间预测增益仍不稳定';
+const relativeNllChange=Math.abs(delta)/m.baseline.test_interval_nll;
+const headline=stable?(delta<0?(relativeNllChange<.01?'新增特征的条件区间拟合改善很小':'新增特征改善了条件区间拟合'):'新增特征未改善条件区间预测'):'新增特征的区间预测增益仍不稳定';
 s=add(headline,'结论以相同测试游戏、相同日期窗口和相同目标口径为条件','数据：全量模型与实际收入结果汇总');
-addtable(s,[['研究证据','已完成结果'],['完整历史主研究',`${num(q.main_complete_or_no_negative_games)} 款；${num(e.test_n)} 款时间外测试`],['区间模型比较',`全特征减基准 NLL ${f(delta)}；月块95%区间 ${ci(c.full.month_cluster_bootstrap95)}`],['独立实际证据',`${data.actual_main.baseline.matched_complete_games} 款收入滚动预测；另检验 3 款净售案例`],['结论边界','条件估计、毛收入、净售案例分别解释']],[290,846],{h:355,size:18});
+addtable(s,[['研究证据','已完成结果'],['完整历史主研究',`${num(q.main_complete_or_no_negative_games)} 款；${num(e.test_n)} 款时间外测试`],['区间模型比较',`全特征减基准 NLL ${f(delta)}；月块95%区间 ${ci(c.full.month_cluster_bootstrap95)}`],['独立实际证据',`${data.actual_main.baseline.matched_complete_games} 款收入合格游戏、${data.actual_main.baseline.test_games} 次预测；另检验 3 款净售案例`],['结论边界','条件估计、毛收入、净售案例分别解释']],[290,846],{h:355,size:18});
 noteSource(s,[data.main_claim,data.income_claim,'这里先汇报研究做到了什么，再讨论为什么这些结果仍受目标测量限制。'],['analysis/outputs/main_all_widths_complete/model_metrics.csv','analysis/outputs/main_all_widths_complete/paired_comparisons.json','analysis/actual_income_current_snapshot/summary.json']);
 
 // 3 Population coverage
 s=add('候选全部保留，可研究样本单独验收','5,000 没有成为停止采集的上限；目录数量也没有被算作训练行','数据：142,633 行总注册表与最终样本审计');
-addtable(s,[['层级','游戏数','用途'],['全源候选','142,633','保留身份、来源与继续取数入口'],['暂定成熟正价队列','112,945','首发付费与游戏类型仍待逐款核实'],['公开月度历史帧','15,161','其中 15,001 款含数值历史'],['官方元数据日首周查询',num(data.collection.completed_games),'汇总、负评分页和完整性检查'],['条件区间候选','11,452','历史正价、游戏类型及端点条件'],['主模型集合',num(q.main_complete_or_no_negative_games),'同窗口、负评完整及制度可比']],[360,180,596],{h:397,size:17});
+addtable(s,[['层级','去重编号','用途'],['全源候选','142,633','保留身份、来源与继续取数入口'],['暂定成熟正价队列','112,945','首发付费与游戏类型仍待逐款核实'],['公开月度历史帧','15,161','其中 15,001 个编号含数值历史'],['官方元数据日首周查询',num(data.collection.completed_games),'汇总、负评分页和完整性检查'],['条件区间候选','11,452','历史正价、游戏类型及端点条件'],['主模型集合',num(q.main_complete_or_no_negative_games),'评论与目标日期一致，负评完整']],[360,180,596],{h:397,size:17});
 noteSource(s,['大部分候选没有已经取得的同口径销售目标。完整保留它们是为了继续扩展，不能当成模型已经使用。','主集合的具体排除原因和每个游戏的状态都可以从全量注册表查到。'],['registry/all_142633_candidates_with_final_status.parquet','targets/target_summary.json','analysis/outputs/cohort_summary.json']);
 
 // 4 Targets
@@ -46,8 +47,8 @@ s=add('首周结束预测后续，选定发行日作为第 1 天','主辅助情�
 box(s,'Feature window',72,269,132.5,69,C.blue);box(s,'Outcome window',204.5,269,1003.5,69,C.light);
 text(s,'Feature window label','1—7 日',86,284,118,41,21,C.white,true);
 text(s,'Outcome window label','8—60 日：目标销售增量',502,283,630,42,22,C.ink,true);
-text(s,'Day anchor','发售日',72,225,185,34,16,C.muted);text(s,'Forecast anchor','首周末冻结预测',210,225,360,34,16,C.blue,true);
-text(s,'Feature explanation','首周可用信号\n评论数、好评率\n负评发评时长、投诉内容',74,392,500,160,21,C.ink);
+text(s,'Day anchor','所选发售日',72,225,185,34,16,C.muted);text(s,'Forecast anchor','建模预测时点',210,225,360,34,16,C.blue,true);
+text(s,'Feature explanation','回溯取得的首周创建记录\n评论数、好评率\n负评发评时长、投诉内容',74,392,500,160,21,C.ink);
 text(s,'Timing caution','日期审计\n修正 29 款未来 EA 退出日期误筛\n发行锚变动时重建评论及目标窗口',659,392,548,160,21,C.ink);
 noteSource(s,['时间条按7天与53天的相对长度绘制。','发评时长是发表评价当时的记录分钟数，不用今天累计的总时长。','修正未来计划退出EA被误认成已退出的问题，并没有把未知首次日期强行确认。'],['targets/ea_false_positive_corrections.csv','https://partner.steamgames.com/doc/webapi/IUserReviewsService']);
 
@@ -61,7 +62,7 @@ noteSource(s,['左侧记录严格早于目标日零点，右侧不早于次日�
 
 // 7 Features and missingness
 s=add('新增信息保留分母，缺失与零分开处理','原始表不补零；模型填补、标准化与缺失指示只在训练集合拟合','数据：最终主模型字段状态');
-addtable(s,[['特征组','定义','主集合可用游戏'],['基准','log(1+购买评论数)、好评率',num(q.main_complete_or_no_negative_games)],['时长','稳定差评的发评分钟数中位数、低于120分钟比例',num(q.main_playtime_defined)],['痛点','非空稳定三语正文中的技术、内容规则命中比例',num(q.main_pain_defined)],['小分母检查','至少3条非空稳定三语差评的敏感性集合',num(q.main_pain_text_at_least3)]],[200,720,216],{h:355,size:17});
+addtable(s,[['特征组','定义','可定义游戏数'],['基准','log(1+购买评论数)／好评率',`${num(q.main_complete_or_no_negative_games)}／${num(q.main_complete_or_no_negative_games-q.main_zero_reviews)}`],['时长','稳定差评的发评分钟数中位数、低于120分钟比例',num(q.main_playtime_defined)],['痛点','非空稳定三语正文中的技术、内容规则命中比例',num(q.main_pain_defined)],['小分母检查','至少3条非空稳定三语差评的敏感性集合',num(q.main_pain_text_at_least3)]],[200,720,216],{h:355,size:17});
 text(s,'Missing-state note',`其中 ${num(q.main_zero_reviews)} 款零评论，${num(q.main_zero_negative)} 款零负评；这些状态不会被解释成零分钟。`,75,605,1120,37,17,C.muted);
 noteSource(s,['首周零评论意味着好评率未定义。零负评意味着负评时长与痛点比例未定义，不能等同于零。','基准使用当前存活、创建于首周的全语言汇总；时长和正文另要求首周后未编辑及三种研究语言。空白正文不计入痛点分母，有效时长仍可保留。','时长不代表真实退款，120分钟只是事前定义的可解释特征。'],['analysis/outputs/cohort_summary.json','analysis/outputs/all_history_joined_field_status.csv']);
 
@@ -153,5 +154,7 @@ noteSource(s,['结尾回到研究问题：信息是否有用需要由公平的�
 
 const finalPath=path.join(root,'deliverables/steam_research_defense_20261209.pptx');
 const result=await saveDeck(d,{workspaceDir:root,finalPath,stem:'final-deck',tableSlides,chartSlides,chartSources});
-await fs.writeFile(path.join(root,'deliverables/presentation_receipt.json'),JSON.stringify({slides:d.p.slides.items.length,charts:chartSlides,tables:tableSlides,finalPath,sha256:result.finalSha256,bytes:result.byteCount,validation:result.receiptPath},null,2));
+const validation=path.join(root,'qa/presentation_validation.json');await fs.copyFile(result.receiptPath,validation);
+await fs.copyFile(path.join(result.staging,'render_provenance.json'),path.join(root,'qa/presentation_render_provenance.json'));
+await fs.writeFile(path.join(root,'deliverables/presentation_receipt.json'),JSON.stringify({slides:d.p.slides.items.length,charts:chartSlides,tables:tableSlides,finalPath,sha256:result.finalSha256,bytes:result.byteCount,validation,allSlidesRenderedFromFinalPptx:true,nativePowerPointOpened:false},null,2));
 console.log(JSON.stringify({slides:d.p.slides.items.length,finalPath,sha256:result.finalSha256,staging:result.staging}));

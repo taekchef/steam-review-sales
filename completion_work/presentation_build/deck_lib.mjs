@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import {execFileSync} from 'node:child_process';
-import { Presentation, PresentationFile } from '@oai/artifact-tool';
+import { Presentation, PresentationFile, FileBlob } from '@oai/artifact-tool';
 
 export const FONT='Noto Sans CJK SC';
 export const C={ink:'#142D46',blue:'#2369A8',muted:'#536779',light:'#EDF3F8',gray:'#DBE3EA',warm:'#AC5D38',white:'#FFFFFF'};
@@ -50,7 +50,11 @@ export function table(slide,values,widths,{x=72,y=225,w=1136,h=365,size=18}={}){
 }
 export function bars(slide,categories,series,{x=72,y=219,w=1136,h=391,min=0,max,numberFormat='0.00',legend=false,horizontal=false,size=15}={}){
  const tstyle={typeface:FONT,fontSize:`${size}pt`,fill:C.muted};
- return slide.charts.add('bar',{position:{left:x,top:y,width:w,height:h},categories,series,hasLegend:legend,
+ // Author chart/workbook values with a common decimal precision. This keeps
+ // their exact OOXML numeric contract stable across XLSX source-note saves;
+ // full-precision scientific results remain in the delivered CSV/JSON files.
+ const chartSeries=series.map(s=>({...s,values:s.values.map(v=>Number(Number(v).toPrecision(12)))}));
+ return slide.charts.add('bar',{position:{left:x,top:y,width:w,height:h},categories,series:chartSeries,hasLegend:legend,
    legend:legend?{position:'bottom',textStyle:tstyle}:undefined,
    barOptions:{direction:horizontal?'bar':'column',grouping:'clustered',gapWidth:90},
    xAxis:{textStyle:tstyle,line:{style:'solid',fill:C.gray,width:1},numberFormatCode:horizontal?numberFormat:undefined},
@@ -79,11 +83,14 @@ export async function saveDeck(deck,{workspaceDir,finalPath,stem='deck',tableSli
   fontPolicy:{basis:'design',families:[FONT]},verifyArtifactToolImport:true,
   receiptPath:path.join(staging,'validation.json')});
  await fs.writeFile(path.join(staging,'finalizer_result.json'),JSON.stringify(res,null,2));
- for(let i=0;i<deck.p.slides.items.length;i++){
-  const s=deck.p.slides.items[i];const name=`slide-${String(i+1).padStart(2,'0')}`;
-  const png=await deck.p.export({slide:s,format:'png',scale:1});
+ const finalDeck=await PresentationFile.importPptx(await FileBlob.load(finalPath));
+ if(finalDeck.slides.items.length!==deck.p.slides.items.length)throw Error('Final import changed slide count');
+ for(let i=0;i<finalDeck.slides.items.length;i++){
+  const s=finalDeck.slides.items[i];const name=`slide-${String(i+1).padStart(2,'0')}`;
+  const png=await finalDeck.export({slide:s,format:'png',scale:1});
   await fs.writeFile(path.join(staging,`${name}.png`),new Uint8Array(await png.arrayBuffer()));
   const layout=await s.export({format:'layout',detail:'full'});await fs.writeFile(path.join(staging,`${name}.layout.json`),await layout.text());
  }
+ await fs.writeFile(path.join(staging,'render_provenance.json'),JSON.stringify({renderedFromFinalPptx:true,finalPath,sha256:res.finalSha256,slides:finalDeck.slides.items.length,renderer:'Artifact Tool reimport of finalized PPTX; native PowerPoint not opened'},null,2));
  return {finalPath,staging,...res};
 }

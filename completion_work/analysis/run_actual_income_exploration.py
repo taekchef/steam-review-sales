@@ -57,4 +57,11 @@ def run():
     (OUT/'summary.json').write_text(json.dumps({'source_sha256':hashlib.sha256(SOURCE.read_bytes()).hexdigest(),'models':summary,'caveats':['9 main games, 11 verified-launch near-complete games, 12 broad games selected from one publisher group','12th sensitivity game Infection Free Zone has an earlier paid-alpha conflict in addition to one missing review','target is reported day31–60 gross revenue, not day8–60 net unit sales','reports rounded to whole thousands of USD','rolling labels use notional day60 maturity, actual report publication is later; retrospective simulation only','very few forecast cases are insufficient for generalization or reliable significance','no point-in-time review snapshot; stable current survivor subset','pain text not recovered for these actual-income games, not fabricated']},ensure_ascii=False,indent=2)+'\n')
     print(json.dumps(summary,ensure_ascii=False,indent=2))
 
-if __name__=='__main__':run()
+if __name__=='__main__':
+    import argparse
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--source',type=Path,default=SOURCE)
+    parser.add_argument('--output',type=Path,default=OUT)
+    arguments=parser.parse_args()
+    SOURCE=arguments.source;OUT=arguments.output
+    run()

@@ -7,7 +7,7 @@ import pandas as pd
 import numpy as np
 from pain_features import code_text,VERSION,truth
 from pain_corpus import nonempty_text,AGGREGATION_VERSION
-from input_checks import make_window_lookup,verify_table_windows,assert_matching_window
+from input_checks import make_window_lookup,verify_table_windows,assert_matching_window,require_export_ready
 from run_interval_research import fit_experiment,truthcol,json_write
 
 HERE=Path(__file__).resolve().parent;ROOT=HERE.parents[1]
@@ -17,6 +17,8 @@ def main():
     run_started=time.perf_counter()
     p=argparse.ArgumentParser();p.add_argument('--reviews',type=Path,default=ROOT/'completion_work/reviews/provider_supplement');p.add_argument('--targets',type=Path,default=ROOT/'completion_work/targets/provider_anchor_supplement');p.add_argument('--main-output',type=Path,default=HERE/'outputs');args=p.parse_args()
     output=args.main_output/'provider_added_inputs';output.mkdir(parents=True,exist_ok=True)
+    readiness=require_export_ready(args.reviews)
+    json_write(output/'collector_readiness.json',readiness)
     base=pd.read_csv(args.main_output/'interval_analysis_panel.csv')
     for col in ['launch_date','forecast_time','label_bracket_available_time']:base[col]=pd.to_datetime(base[col],utc=True)
     cuts=json.loads((args.main_output/'frozen_calendar_cuts.json').read_text())
@@ -88,6 +90,7 @@ def main():
     manifest_path=args.main_output/'run_manifest.json'
     manifest=json.loads(manifest_path.read_text());manifest['experiments']=old+added_summaries
     manifest['provider_augmentation_completed']=True
+    manifest['provider_augmentation_collector_readiness']=readiness
     manifest['provider_augmentation_execution_environment']={k:os.environ.get(k)for k in ['OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS']}
     manifest['provider_augmentation_elapsed_seconds']=time.perf_counter()-run_started
     paths=[args.reviews/'firstweek_counts.csv',args.reviews/'negative_game_features.csv',args.reviews/'negative_reviews_all_languages.jsonl',Path(__file__),HERE/'pain_corpus.py',HERE/'input_checks.py']+[args.targets/f'provider_{x}_targets_analysis.csv'for x in ['center','earliest','latest']]

@@ -21,9 +21,11 @@ python completion_work/analysis/run_actual_income_exploration.py
 python completion_work/analysis/run_actual_income_current_snapshot.py --reviews completion_work/reviews/actual_supplement --extra-targets completion_work/qa/911_operator_actual_income_addition.csv
 python completion_work/analysis/run_provider_sensitivity.py
 python completion_work/analysis/run_external_net_cases.py
+python completion_work/analysis/run_early_paid_replacement.py
 python completion_work/analysis/render_results.py
 python completion_work/build_project_registry.py
 python completion_work/build_deliverables.py
+DOCUMENTS_SKILL_DIR=/home/agent/.codex/skills/builtins/documents "$CODEX_PRIMARY_RUNTIME_PYTHON" completion_work/document_build/build_report_docx.py --render
 python completion_work/render_report_pdf.py completion_work/deliverables/steam_research_full_report_20261209.md completion_work/deliverables/steam_research_full_report_20261209.pdf
 ```
 
@@ -47,7 +49,7 @@ python completion_work/render_report_pdf.py completion_work/deliverables/steam_r
 
 ## 5. 报告与可编辑演示文稿
 
-Markdown是可编辑的完整报告，PDF是带可选取文本及链接的阅读版本。PDF构建采用PyMuPDF Story，运行环境须有该依赖。图表由结果文件产生，没有用图像生成模型生成数值图。
+Markdown是完整报告源稿，PDF是带可选取文本及链接的阅读版本，Word文档提供原生可编辑标题、正文和表格并嵌入图表。三个版本沿用同一正文、数字和编号引用。Word构建使用python-docx，渲染验证使用文档技能helper和当前环境的LibreOffice；最终PDF采用这份经过结构校验的Word的同源导出，再用PyMuPDF渲染全部页图。初版Story渲染发现跨页表头背景遮字问题，已弃用该阅读版本。相关环境与命令详见document_build/README_ZH.md。图表由结果文件产生，没有用图像生成模型生成数值图。
 
 演示文稿由 `presentation_build/build_final_deck.mjs` 和 `deck_lib.mjs` 使用 `@oai/artifact-tool` 构建。其依赖来自当前运行环境的Node运行包；若在其他电脑重建，需要安装同一工具与中文字体。已交付PPTX本身可在支持的演示软件中编辑，不需要先运行构建器。数值图为原生图表，附带嵌入数据与来源说明，表格为原生可编辑表格。
 
@@ -58,3 +60,24 @@ Markdown是可编辑的完整报告，PDF是带可选取文本及链接的阅读
 报告正文超过6000汉字；完整字数和页数在报告生成回执中。答辩页附讲稿提示和来源。数据、代码、结果和AI辅助记录一同交付。当前版本控制记录只记录本轮实际产生的提交，不伪造更早协作历史。
 
 本项目的成员姓名、真实分工、人工复核、组内互评、正式提交日期和课程平台提交，需要团队依据实际情况完成。本次没有向教师或团队成员发送消息，也没有声称已经完成课程外部提交。已完成的公开数据实验不自动勾选原5,000款同窗口日度估计标签目标，也不代替另建100—300款独立实售的要求。
+
+## 7. 文件包与最后一轮验收
+
+文件名含 `replay_core` 的包保存离线建模输入，含 `source_evidence` 的包保存历史来源与发行商证据，含 `review_evidence` 的包保存原始评论响应。每个文件都是可以独立打开的普通ZIP，不是需要拼接的分卷格式。若有同组多个编号，应全部解压到同一个项目根目录。只重跑模型时取得全部 `replay_core` 即可；重新核对原始响应时还需要全部证据包。
+
+每个包内的 `PACKAGE_PART_MANIFEST_*.json` 记录成员路径、字节数和SHA-256。包外的交付清单另记录整个ZIP的校验值。最终验证包保存完成打包之后的独立数值审查、解压副本复算与报告/幻灯片逐页渲染证据，不改动已经冻结的模型输入。
+
+本轮离线验收实际解压了交付用核心ZIP，逐文件校验后，在禁用Python互联网连接的副本里执行六组分析入口。验收比较全部情景逐游戏预测、汇总指标、配对区间、实际收入与外部净售结果；比较详情以 `qa/offline_replay_qa.json` 为准。它验证当前环境中冻结数据和模型代码的复算，不保证未来重新联网采集仍得到同一快照。
+
+`qa/final_numerical_qa.json` 记录独立的数值、样本切分和标签时间检查。PDF、Word和PPTX均保存了最终文件的全部页面渲染；PPTX还通过包结构、原生图表与表格检查，但没有声称已在微软PowerPoint桌面程序中打开测试。Word的正文、引用、链接和图表数量另有保存后结构核对。
+
+## 8. 查看真实代码版本记录
+
+交付的Git bundle是本地仓库的完整可移植历史，可以离线恢复：
+
+```bash
+git clone completion_work/deliverables/steam_research_code_history.bundle research-code-history
+git -C research-code-history log --oneline
+```
+
+提交记录从本轮真实保存代码时开始，作者明确标识为AI辅助研究。它用于追踪方法冻结、交付修正和最终实现，不表示团队在更早日期已经做过这些提交，也不替代成员实际分工记录。

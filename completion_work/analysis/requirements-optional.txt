@@ -1,0 +1,5 @@
+# Optional source/artifact rebuild dependencies; the CSV model rerun does not need these.
+pyarrow==26.0.1
+PyMuPDF==1.26.6
+openpyxl==3.1.5
+python-docx==1.2.0

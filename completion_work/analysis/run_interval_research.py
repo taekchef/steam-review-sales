@@ -16,7 +16,7 @@ import pandas as pd
 from interval_model import (Preprocess,IntervalGaussian,absolute_error_bounds,
     paired_error_difference_bounds,bootstrap_mean,cluster_bootstrap_mean,disjoint_pair_concordance)
 from pain_corpus import code_corpus,VERSION
-from input_checks import make_window_lookup,verify_table_windows
+from input_checks import make_window_lookup,verify_table_windows,require_export_ready
 
 ROOT=Path(__file__).resolve().parents[2]
 HERE=Path(__file__).resolve().parent
@@ -202,6 +202,7 @@ def main():
     progress=json.loads((args.reviews/'progress.json').read_text())
     if not args.debug_partial and not(progress.get('queue_finished') and progress.get('final_export')):
         raise SystemExit('Refusing final results: full collection/export is not complete. Use --debug-partial only for development.')
+    readiness=None if args.debug_partial else require_export_ready(args.reviews,primary=True)
     args.output.mkdir(parents=True,exist_ok=True)
     panel,main_df,cohort=build_panel(args)
     if len(main_df)<70: raise SystemExit('Not enough completed rows for temporal pipeline development')
@@ -235,7 +236,7 @@ def main():
     v2=main_df.drop(columns=['pain_tech_share','pain_content_share']).merge(old_pain[['app_id','pain_tech_share','pain_content_share']],on='app_id',how='left',validate='one_to_one')
     results.append(fit_experiment(v2,'dictionary_v2_1_sensitivity',args.output/'dictionary_v2_1_sensitivity',test_cut,val_cut))
     json_write(args.output/'all_experiment_summaries.json',results)
-    json_write(args.output/'run_manifest.json',{'full_collection_finished':progress.get('queue_finished',False),'debug_partial':args.debug_partial,'cohort':cohort,'experiments':results,'not_original_exact_target_experiment':True,'not_independent_actual_sales':True,'dictionary_annotation_split_audit':annotation_audit,'execution_environment':{'python':platform.python_version(),'numpy':np.__version__,'pandas':pd.__version__,'scipy':__import__('scipy').__version__,'OPENBLAS_NUM_THREADS':os.environ.get('OPENBLAS_NUM_THREADS'),'OMP_NUM_THREADS':os.environ.get('OMP_NUM_THREADS'),'MKL_NUM_THREADS':os.environ.get('MKL_NUM_THREADS')},'elapsed_seconds':time.perf_counter()-run_started})
+    json_write(args.output/'run_manifest.json',{'full_collection_finished':progress.get('queue_finished',False),'debug_partial':args.debug_partial,'cohort':cohort,'experiments':results,'not_original_exact_target_experiment':True,'not_independent_actual_sales':True,'dictionary_annotation_split_audit':annotation_audit,'collector_final_readiness':readiness,'execution_environment':{'python':platform.python_version(),'numpy':np.__version__,'pandas':pd.__version__,'scipy':__import__('scipy').__version__,'OPENBLAS_NUM_THREADS':os.environ.get('OPENBLAS_NUM_THREADS'),'OMP_NUM_THREADS':os.environ.get('OMP_NUM_THREADS'),'MKL_NUM_THREADS':os.environ.get('MKL_NUM_THREADS')},'elapsed_seconds':time.perf_counter()-run_started})
     print(json.dumps(results,ensure_ascii=False,indent=2))
 
 if __name__=='__main__': main()

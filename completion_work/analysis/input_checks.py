@@ -1,5 +1,19 @@
 """Independently check that every review layer names the same declared window."""
 from __future__ import annotations
+import hashlib
+import json
+from pathlib import Path
+
+
+def require_export_ready(review_directory, primary=False):
+    """A query-completion file is not the final corpus/QA readiness marker."""
+    path = Path(review_directory) / ('primary_frame_ready.json' if primary else 'final_export_ready.json')
+    if not path.is_file():
+        raise ValueError('Final export and independent collection QA are not ready: ' + str(path))
+    contents = json.loads(path.read_text())
+    if not isinstance(contents, dict) or contents.get('ready') is False:
+        raise ValueError('Review export readiness marker is not ready: ' + str(path))
+    return {'path': str(path), 'sha256': hashlib.sha256(path.read_bytes()).hexdigest(), 'contents': contents}
 
 
 def window_key(record, keys=('app_id',)):

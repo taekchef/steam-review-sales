@@ -6,6 +6,7 @@ No artifact is called final while the review or analysis completion gate is open
 """
 from __future__ import annotations
 import argparse
+import csv
 import hashlib
 import json
 import platform
@@ -30,7 +31,7 @@ def read(path):return json.loads(Path(path).read_text())
 
 def is_temporary(path):
     parts=path.parts
-    return any(x.startswith('.') or x in {'__pycache__','node_modules','deps','checkpoints','packages','report_rendered_pages'} for x in parts) or any(x.startswith(('debug_','pain_debug','performance_')) for x in parts) or path.suffix in {'.pyc','.log'} or path.name.startswith(('prototype','report_layout_test'))
+    return any(x.startswith('.') or x in {'__pycache__','node_modules','deps','checkpoints','packages','report_rendered_pages','report_visual_review_versions','docx_visual_review_versions'} for x in parts) or any(x.startswith(('debug_','pain_debug','performance_')) for x in parts) or path.suffix in {'.pyc','.log'} or path.name.startswith(('prototype','report_layout_test'))
 
 def inventory():
     groups={'replay_core':[],'source_evidence':[],'review_evidence':[]}
@@ -40,9 +41,9 @@ def inventory():
         if is_temporary(local):continue
         if local.parts[0]=='deliverables' and p.suffix=='.zip':continue
         if local.parts[0]=='presentation_build' and p.suffix=='.pptx':continue
-        if local.parts[0]=='reviews' and any(x in {'raw','game_state'} for x in local.parts):
+        if local.parts[0]=='reviews' and any(x=='raw' or x.startswith('game_state') for x in local.parts):
             group='review_evidence'
-        elif local.parts[0]=='actual_sources' or (local.parts[0]=='targets' and any(x in {'raw','actual_source_expansion','ea_playtime_diagnostic'} for x in local.parts)) or (local.parts[0]=='qa' and 'external_net_sales_sources' in local.parts):
+        elif local.parts[0]=='actual_sources' or (local.parts[0]=='targets' and any(x in {'raw','actual_source_expansion'} for x in local.parts)) or (local.parts[0]=='qa' and 'external_net_sales_sources' in local.parts):
             group='source_evidence'
         elif local.parts[0]=='deliverables' and p.name in {'DELIVERY_MANIFEST.json','DELIVERY_README_ZH.md','PACKAGE_FILE_MANIFEST.json'}:
             continue
@@ -62,16 +63,46 @@ def check_complete():
     prog=read(HERE/'reviews/progress.json')
     if not prog.get('queue_finished') or not prog.get('final_export') or prog['completed_games']!=14958:
         raise RuntimeError('All 14,958 primary-frame review windows must finish before final packaging')
-    for name in ['actual_supplement','provider_supplement','external_net_supplement']:
-        sub=read(HERE/'reviews'/name/'progress.json')
-        if not sub.get('queue_finished') or not sub.get('final_export'):
+    primary_audit=read(HERE/'reviews/independent_recompute_qa.json')
+    if not primary_audit.get('pass') or primary_audit.get('partial_run_allowed') or primary_audit.get('states_audited')!=14958 or primary_audit.get('remaining_queue')!=0:
+        raise RuntimeError('Full independent review audit must pass before packaging')
+    gap_audit=read(HERE/'reviews/gap_raw_coverage_qa.json')
+    if not gap_audit.get('pass'):
+        raise RuntimeError('Independent raw-response gap coverage audit must pass before packaging')
+    for name in ['actual_supplement','provider_supplement','external_net_supplement','verified_early_paid_supplement']:
+        sub=read(HERE/'reviews'/name/'completion.json')
+        ready=read(HERE/'reviews'/name/'final_export_ready.json')
+        if not sub.get('queue_finished') or not ready.get('full_frame_export_complete') or not ready.get('bounded_gap_verification_complete'):
             raise RuntimeError('Supplement incomplete: '+name)
+        audit=read(HERE/'reviews'/name/'independent_recompute_qa.json')
+        if not audit.get('pass'):raise RuntimeError('Independent review QA failed: '+name)
     run=read(HERE/'analysis/outputs/run_manifest.json')
     if run.get('debug_partial') or not run.get('full_collection_finished'):
         raise RuntimeError('Completed full model run required')
+    experiments=read(HERE/'analysis/outputs/all_experiment_summaries.json')
+    required_scenarios={'main_all_widths_complete','provider_added_center','provider_added_earliest','provider_added_latest','verified_early_paid_anchor_replacement'}
+    completed={x['scenario'] for x in experiments if x.get('status')=='completed'}
+    if required_scenarios-completed or any(x.get('status')!='completed' for x in experiments):
+        raise RuntimeError('Every declared analysis scenario must finish before packaging')
+    old_income=read(HERE/'analysis/actual_income/summary.json')
+    if len(old_income.get('models',[]))!=3:
+        raise RuntimeError('All three preserved actual-income analyses are required')
+    current_income=read(HERE/'analysis/actual_income_current_snapshot/summary.json')
+    income_scenarios={'current_verified_basegame_complete','fixed9_main','fixed11_near_complete','fixed12_earlier_alpha_sensitivity','fixed12_plus_911_scope_sensitivity'}
+    expected_income={(s,m) for s in income_scenarios for m in ['baseline','plus_playtime','plus_pain','full']}
+    actual_income={(x['scenario'],x['model']) for x in current_income.get('models',[])}
+    if actual_income!=expected_income:
+        raise RuntimeError('All five current actual-income cohorts and four models are required')
     if read(HERE/'analysis/external_net_sales/summary.json').get('n_cases')!=3:
         raise RuntimeError('All three external cases required')
-    for name in ['steam_research_full_report_20261209.md','steam_research_full_report_20261209.pdf','steam_research_defense_20261209.pptx','steam_research_code_history.bundle']:
+    with (HERE/'analysis/external_net_sales/case_predictions.csv').open() as f:
+        external=list(csv.DictReader(f))
+    if len(external)!=12 or any(x['fit_success'].lower()!='true' for x in external):
+        raise RuntimeError('All twelve external case models must fit successfully')
+    final_qa=read(HERE/'qa/final_numerical_qa.json')
+    if not (final_qa.get('pass') is True or final_qa.get('status')=='PASS'):
+        raise RuntimeError('Independent final numerical QA is required before packaging')
+    for name in ['steam_research_full_report_20261209.md','steam_research_full_report_20261209.pdf','steam_research_full_report_20261209.docx','steam_research_defense_20261209.pptx','steam_research_code_history.bundle']:
         if not (DEST/name).is_file():raise FileNotFoundError(name)
     if read(HERE/'registry/summary.json')['all_candidates_retained']!=142633:
         raise RuntimeError('Full candidate registry required')

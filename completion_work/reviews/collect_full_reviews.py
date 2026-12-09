@@ -8,7 +8,7 @@ The output represents surviving retrospective reviews, not a day-seven snapshot.
 """
 from __future__ import annotations
 import argparse, collections, concurrent.futures, csv, datetime as dt, email.utils
-import hashlib, json, os, shutil, statistics, sys, threading, time
+import fcntl, hashlib, json, os, shutil, statistics, sys, threading, time
 import urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
@@ -24,7 +24,11 @@ RAW=OUT/'raw'; STATES=OUT/'game_state'
 for p in (RAW,STATES):p.mkdir(parents=True,exist_ok=True)
 
 def now():return dt.datetime.now(dt.timezone.utc).isoformat()
-def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
+def sha(path):
+    digest=hashlib.sha256()
+    with path.open('rb') as stream:
+        for block in iter(lambda:stream.read(1024*1024),b''):digest.update(block)
+    return digest.hexdigest()
 def atomic_json(path,value):
     tmp=path.with_suffix(path.suffix+'.tmp');tmp.write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n');tmp.replace(path)
 def atomic_csv(path,rows):
@@ -69,6 +73,14 @@ class Throttle:
     def __init__(self,rate):
         self.interval=1/rate;self.lock=threading.Lock();self.next_start=0.;self.blocked_until=0.
         self.requests=0;self.http=collections.Counter();self.start=time.monotonic()
+        self.inflight=threading.BoundedSemaphore(16)
+        self.recovery_file=Path(__file__).resolve().parent/'rate_limit_recovery_state.json'
+        if self.recovery_file.exists():
+            saved=json.loads(self.recovery_file.read_text())
+            remaining=float(saved['not_before_unix'])-time.time()
+            if remaining>0:
+                self.blocked_until=time.monotonic()+remaining
+                self.interval=max(self.interval,float(saved['request_interval_seconds']))
     def wait(self):
         while True:
             with self.lock:
@@ -78,7 +90,11 @@ class Throttle:
     def backoff(self,seconds,status):
         with self.lock:
             self.blocked_until=max(self.blocked_until,time.monotonic()+seconds)
-            if status==429:self.interval=min(2.,self.interval*1.5)
+            if status==429:
+                self.interval=min(2.,self.interval*1.5)
+                atomic_json(self.recovery_file,{'recorded_at_utc':now(),'not_before_unix':time.time()+max(0.,self.blocked_until-time.monotonic()),
+                            'request_interval_seconds':self.interval,'status':429,
+                            'applies_across_sequential_collection_processes':True})
     def status(self,status):
         with self.lock:self.http[str(status)]+=1
     def summary(self):
@@ -100,7 +116,7 @@ def fetch(query,throttle,refresh=False):
     url=ENDPOINT+'?'+urllib.parse.urlencode({'input_json':qtext})
     receipt={'query':query,'query_sha256':qhash,'url':url,'http_status':None,'response':None,'attempts':[]}
     for attempt in range(1,4):
-        throttle.wait();stamp=now();receipt['fetched_at_utc']=stamp
+        throttle.inflight.acquire();throttle.wait();stamp=now();receipt['fetched_at_utc']=stamp
         try:
             req=urllib.request.Request(url,headers={'User-Agent':'SteamLaunchAcademicResearch/2.0'})
             with urllib.request.urlopen(req,timeout=45) as r:
@@ -111,13 +127,17 @@ def fetch(query,throttle,refresh=False):
         except urllib.error.HTTPError as exc:
             throttle.status(exc.code);receipt['http_status']=exc.code
             receipt['attempts'].append({'attempt':attempt,'at_utc':stamp,'http_status':exc.code,'error':str(exc)})
-            if (exc.code==429 or exc.code>=500) and attempt<3:
-                throttle.backoff(retry_delay(exc.headers,30*2**(attempt-1) if exc.code==429 else 5*attempt),exc.code);continue
+            if exc.code==429:
+                throttle.backoff(retry_delay(exc.headers,30*2**(attempt-1)),exc.code)
+                if attempt<3:continue
+            elif exc.code>=500 and attempt<3:
+                throttle.backoff(retry_delay(exc.headers,5*attempt),exc.code);continue
             break
         except Exception as exc:
             throttle.status(type(exc).__name__)
             receipt['attempts'].append({'attempt':attempt,'at_utc':stamp,'error':type(exc).__name__+': '+str(exc)})
             if attempt<3:throttle.backoff(5*attempt,0)
+        finally:throttle.inflight.release()
     if path.exists():
         prior=path.with_name(path.stem+'.prior_'+dt.datetime.now(dt.timezone.utc).strftime('%Y%m%dT%H%M%S%f')+'.json')
         shutil.copyfile(path,prior)
@@ -306,7 +326,13 @@ def export_checkpoint(done,features_done,throttle,total,final=False):
 
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('--execute',action='store_true');parser.add_argument('--rate',type=float,default=4.0);parser.add_argument('--workers',type=int,default=16);parser.add_argument('--limit',type=int);parser.add_argument('--export-only',action='store_true')
-    args=parser.parse_args();queue=read_csv(QUEUE)
+    args=parser.parse_args()
+    execution_lock=None
+    if args.execute or args.export_only:
+        execution_lock=(OUT/'primary_execution.lock').open('a+')
+        try:fcntl.flock(execution_lock.fileno(),fcntl.LOCK_EX|fcntl.LOCK_NB)
+        except BlockingIOError:raise RuntimeError('Another primary collection/export process already owns the execution lock')
+    queue=read_csv(QUEUE)
     priority={int(r['app_id']) for r in read_csv(TARGET) if r['official_is_game']=='True' and r['official_known_ea_exit_without_earlier_anchor']=='False'}
     for row in queue:
         row['app_id']=int(row['app_id']);row['launch_ts']=int(row['launch_ts']);row['window_start']=row['launch_ts']//86400*86400;row['window_end']=row['window_start']+604799

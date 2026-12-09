@@ -8,7 +8,7 @@ import pandas as pd
 from sklearn.linear_model import Ridge
 from interval_model import Preprocess,bootstrap_mean
 from pain_corpus import code_corpus,VERSION
-from input_checks import make_window_lookup,verify_table_windows
+from input_checks import make_window_lookup,verify_table_windows,require_export_ready
 
 HERE=Path(__file__).resolve().parent;ROOT=HERE.parents[1]
 BASE=['log_reviews','approval'];TIME=['log_median_minutes','short_share'];PAIN=['pain_tech_share','pain_content_share']
@@ -19,6 +19,8 @@ def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--reviews',type=Path,required=True);ap.add_argument('--targets',type=Path,default=ROOT/'completion_work/legacy_recovered/income15.csv');ap.add_argument('--extra-targets',type=Path);ap.add_argument('--output',type=Path,default=HERE/'actual_income_current_snapshot');a=ap.parse_args();a.output.mkdir(parents=True,exist_ok=True)
+    readiness=require_export_ready(a.reviews)
+    (a.output/'collector_readiness.json').write_text(json.dumps(readiness,ensure_ascii=False,indent=2)+'\n')
     target=pd.read_csv(a.targets)
     fixed9=set(target.loc[truth(target.ready_for_retrospective_auxiliary_timing_analysis),'app_id'])
     fixed11=set(target.loc[truth(target.analysis_use_recommended)&truth(target.base_game_only)&truth(target.date_matches_review_window)&truth(target.official_launch_evidence_verified),'app_id'])

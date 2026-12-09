@@ -15,7 +15,7 @@ import numpy as np
 import pandas as pd
 from interval_model import Preprocess, IntervalGaussian, absolute_error_bounds, paired_error_difference_bounds
 from pain_corpus import code_corpus, VERSION
-from input_checks import make_window_lookup, verify_table_windows
+from input_checks import make_window_lookup, verify_table_windows, require_export_ready
 from run_interval_research import MODELS, truthcol, json_write
 
 HERE = Path(__file__).resolve().parent
@@ -38,6 +38,8 @@ def main():
     parser.add_argument('--output', type=Path, default=HERE / 'external_net_sales')
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
+    readiness=require_export_ready(args.reviews)
+    json_write(args.output/'collector_readiness.json',readiness)
     manifest = json.loads((args.main_output / 'run_manifest.json').read_text())
     if manifest.get('debug_partial') or not manifest.get('full_collection_finished'):
         raise ValueError('External case predictions require the completed historical analysis panel')
@@ -143,7 +145,7 @@ def main():
     pd.DataFrame(comparison_rows).to_csv(args.output / 'paired_case_error_bounds.csv', index=False)
     pd.DataFrame(case_rows).to_csv(args.output / 'case_summary.csv', index=False)
     json_write(args.output / 'fitted_models.json', fitted)
-    inputs = [args.targets, args.reviews / 'firstweek_counts.csv', args.reviews / 'negative_game_features.csv', corpus, args.main_output / 'interval_analysis_panel.csv', HERE / 'pain_features.py', HERE / 'pain_corpus.py', HERE / 'input_checks.py', HERE / 'interval_model.py', Path(__file__)]
+    inputs = [args.targets, args.reviews / 'firstweek_counts.csv', args.reviews / 'negative_game_features.csv', args.reviews/'final_export_ready.json', corpus, args.main_output / 'interval_analysis_panel.csv', HERE / 'pain_features.py', HERE / 'pain_corpus.py', HERE / 'input_checks.py', HERE / 'interval_model.py', Path(__file__)]
     summary = {'cases': case_rows, 'n_cases': len(case_rows), 'n_point_targets_in_source_table': int((data.target_lower == data.target_upper).sum()), 'n_source_interval_targets': int((data.target_lower != data.target_upper).sum()), 'models': list(EXTERNAL_MODELS), 'alpha': 1.0, 'hyperparameters_not_selected_on_external_cases': True, 'case_ids_absent_from_historical_source_frame': True, 'all_cases_excluded_from_every_fit': True, 'case_specific_right_bracket_purge': True, 'training_target_is_third_party_estimate': True, 'external_evaluation_target_is_disclosed_net_sales_with_source_limits': True, 'aggregate_gain_or_p_value_computed': False, 'retrospective_current_surviving_review_features': True, 'dictionary_version': VERSION, 'source_metadata_retained_in': 'external_feature_joined_status.csv', 'source_sha256': {str(p): sha(p) for p in inputs}, 'execution_environment': {k: os.environ.get(k) for k in ['OPENBLAS_NUM_THREADS', 'OMP_NUM_THREADS', 'MKL_NUM_THREADS']}, 'elapsed_seconds': time.perf_counter() - started, 'interpretation_limit': 'Three deliberately selected cross-target/cross-genre/cross-period transfer cases. Source chart/date/timezone uncertainty remains; no representative pooled gain, significance test, feature choice, or claim of three exact targets.'}
     json_write(args.output / 'summary.json', summary)
     print(json.dumps(summary, ensure_ascii=False, indent=2))

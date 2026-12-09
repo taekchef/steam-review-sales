@@ -1,3 +1,5 @@
+# Core offline CSV analysis and figure generation. Optional source/artifact
+# rebuild dependencies are listed separately in requirements-optional.txt.
 numpy==2.3.5
 pandas==2.2.3
 scipy==1.17.0

@@ -67,4 +67,5 @@ def main():
         core.atomic_json(OUT/'initial_network_execution_stats.json',throttle.summary())
         subprocess.run([sys.executable,str(BASE/'verify_index_gaps.py'),'--execute','--directory','external_net_supplement'],cwd=ROOT,check=True)
         subprocess.run([sys.executable,str(__file__),'--export-only'],cwd=ROOT,check=True)
+        core.atomic_json(OUT/'final_export_ready.json',{'ready_at_utc':core.now(),'full_frame_export_complete':True,'bounded_gap_verification_complete':True,'independent_qa_file':'independent_recompute_qa.json'})
 if __name__=='__main__':main()

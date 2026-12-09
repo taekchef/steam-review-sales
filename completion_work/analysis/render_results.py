@@ -2,6 +2,8 @@
 """Render research figures and a Chinese standalone result report offline."""
 from pathlib import Path
 import json
+import argparse
+import os
 import numpy as np
 import pandas as pd
 import matplotlib
@@ -9,7 +11,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib import font_manager
 
-HERE=Path(__file__).resolve().parent;OUT=HERE/'outputs';FIG=HERE/'figures'
+HERE=Path(__file__).resolve().parent;CODE_HERE=HERE;OUT=HERE/'outputs';FIG=HERE/'figures'
 LABEL={'intercept':'仅截距','approval_only':'仅好评率','reviews_only':'仅评论数','baseline':'评论数＋好评率','plus_playtime':'基准＋发评时长','plus_pain':'基准＋痛点词典','full':'基准＋时长＋痛点'}
 SCENARIO={'main_all_widths_complete':'主情景：全部区间宽度','brackets_each_le35d':'两端包围均 ≤35 天','at_least3_stable_texts':'至少 3 条稳定三语负评','positive_lower_bound':'销量区间下界 >0','same_provider_first_nonEA':'首日同日、无 EA 或首次/正式版冲突','include_partial_negative_fetch':'包含负评取回不完整记录','timezone_offset_envelope':'历史时钟 UTC−12 至 UTC＋14 包络','dictionary_v2_1_sensitivity':'保守 v2.1 痛点词典'}
 SCENARIO.update({'provider_added_center':'加 provider 首发中心日候选','provider_added_earliest':'加 provider 首发最早日候选','provider_added_latest':'加 provider 首发最晚日候选'})
@@ -57,12 +59,13 @@ def make_figures():
     ax.legend(frameon=False,ncol=2,loc='lower center',bbox_to_anchor=(.5,1),fontsize=8)
     fig.text(.02,.01,'横线为固定模型的 bootstrap 95% 区间；未覆盖跨月依赖、估计器、日期与文本测量误差。',fontsize=8.5,color='#475569')
     save('interval_sensitivity_comparison')
-    pred=pd.read_csv(OUT/'main_all_widths_complete/test_game_predictions.csv')
-    fig,ax=plt.subplots(figsize=(8.5,4.6));names=['baseline','plus_playtime','plus_pain','full'];pos=np.arange(4)
-    lower=[float(metrics.set_index('model').loc[x,'test_log_mae_lower_bound'])for x in names];upper=[float(metrics.set_index('model').loc[x,'test_log_mae_upper_bound'])for x in names]
+    paired={r['model']:r for r in json.loads((OUT/'main_all_widths_complete/paired_comparisons.json').read_text())}
+    fig,ax=plt.subplots(figsize=(8.5,4.6));names=['reviews_only','plus_playtime','plus_pain','full'];pos=np.arange(4)
+    lower=[paired[x]['true_log_mae_difference_identified_lower']for x in names];upper=[paired[x]['true_log_mae_difference_identified_upper']for x in names]
     ax.hlines(pos,lower,upper,color='#285d8f',linewidth=5,alpha=.7);ax.scatter(lower,pos,color='#285d8f',marker='|',s=100);ax.scatter(upper,pos,color='#285d8f',marker='|',s=100)
-    ax.set_yticks(pos,[LABEL[x]for x in names]);ax.invert_yaxis();ax.set_xlabel('区间内潜在点的 log(1＋估计份数) MAE 可行范围');ax.set_title('区间数据能识别的误差范围')
-    fig.text(.02,.01,'此范围由每款条件区间推导，不是置信区间；没有把中点当真值。',fontsize=9,color='#475569')
+    ax.axvline(0,color='#64748b',lw=1)
+    ax.set_yticks(pos,[LABEL[x]for x in names]);ax.invert_yaxis();ax.set_xlabel('模型 − 基准：潜在估计目标对数 MAE 差的可行范围');ax.set_title('共享同一潜在估计目标的配对误差差界')
+    fig.text(.02,.01,'由两模型共享每款条件区间内的同一目标推导；负值为改善，此范围不是置信区间。',fontsize=8.5,color='#475569')
     save('identified_error_bounds')
     current_file=HERE/'actual_income_current_snapshot/current_verified_basegame_complete_predictions.csv'
     if current_file.exists():
@@ -102,9 +105,13 @@ def make_report():
         rr=next(x for x in json.loads((OUT/item['scenario']/'paired_comparisons.json').read_text())if x['model']=='full')
         mlo,mhi=rr.get('month_cluster_bootstrap95',[None,None]);month_ci=f'[{mlo:.4f}, {mhi:.4f}]'if mlo is not None else '月份块不足'
         sens.append({'情景':SCENARIO[item['scenario']],'可分析游戏':item['n_games'],'测试游戏':item['test_n'],'似然差':rr['interval_nll_difference'],'游戏95%区间':f"[{rr['interval_nll_difference_bootstrap95'][0]:.4f}, {rr['interval_nll_difference_bootstrap95'][1]:.4f}]",'月份95%区间':month_ci,'月份块数':rr.get('test_release_month_blocks',0),'潜在点MAE差可行范围':f"[{rr['true_log_mae_difference_identified_lower']:.4f}, {rr['true_log_mae_difference_identified_upper']:.4f}]"})
-    a=pd.DataFrame(actual['models']);qa_path=HERE/'pain_final_validation_audit.json';qa=json.loads(qa_path.read_text()) if qa_path.exists() else None
+    a=pd.DataFrame(actual['models']);qa_path=CODE_HERE/'pain_final_validation_audit.json';qa=json.loads(qa_path.read_text()) if qa_path.exists() else None
     overlap_path=OUT/'annotation_game_split_summary.json';overlap=json.loads(overlap_path.read_text())if overlap_path.exists()else None
     overlap_note=(f"词典开发的 68 个游戏中，{overlap['development_games_in_main_test']} 个进入主机器学习测试集合；最终只验收、未用于改规则的 60 个游戏中，{overlap['final_validation_games_in_main_test']} 个进入该测试集合。逐游戏训练/验证/测试交集已保存。开发阶段没有使用销量目标；若主测试交集非零，另按原日历切点排除全部 68 个开发游戏作敏感性，不以其结果改变主模型。"if overlap else '词典标注游戏与模型切分交集尚待核对。')
+    replacement_path=OUT/'early_paid_replacement_inputs/replacement_summary.json';replacement_note=''
+    if replacement_path.exists():
+        rr=json.loads(replacement_path.read_text())
+        replacement_note=f"更早持续付费可玩日期情景来自 {rr['bounded_source_audit_games']} 款的有界来源审查。该情景先移除主组中 {rr['old_official_main_rows_removed']} 条已核需换锚的旧行；其中 {rr['original_main_games_with_new_usable_window']} 款换入可用新窗，另有 {rr['newly_analyzable_games_after_reanchor']} 款原不在主组但新窗合格，{rr['removed_without_usable_replacement']} 款去旧后未能补入。没有把旧新窗口叠成两个游戏，没有用旧窗填补缺历史包围。EA、持续高级版提前体验和更早限时 beta/backer 接触分别保留；持续可玩日仍不等于全球最早首次付费已核。该情景不与 provider 追加情景混合，官方日期主结果保持独立。"
     pain_quality='最终词典独立验证尚待合并，不能据此宣称测量已经验证。'
     if qa:
         qq=[]
@@ -138,9 +145,10 @@ def make_report():
         crows=[]
         for _,r in ec.iterrows():
             crows.append({'游戏':r['name'],'扩展模型':LABEL[r.model],'相对基准log误差差范围':f'[{r.log_abs_error_difference_lower:+.4f}, {r.log_abs_error_difference_upper:+.4f}]'})
+        external_source_link=Path(os.path.relpath(CODE_HERE.parent/'qa/external_net_sales_cases.csv',HERE)).as_posix()
         external_section=f'''## 三款独立净售外部案例：逐案转移检验
 
-原研究已有但未进入大样本训练的三款净售证据，本轮也实际用于预测评价。三款均不在 15,161 款历史编号框；源表有 {external['n_point_targets_in_source_table']} 条点目标与 {external['n_source_interval_targets']} 条图区间，不是三条同等精确、同口径已核时区的真值。原图、原文或继承核验状态逐行保留在 [外部来源表](../qa/external_net_sales_cases.csv)。
+原研究已有但未进入大样本训练的三款净售证据，本轮也实际用于预测评价。三款均不在 15,161 款历史编号框；源表有 {external['n_point_targets_in_source_table']} 条点目标与 {external['n_source_interval_targets']} 条图区间，不是三条同等精确、同口径已核时区的真值。原图、原文或继承核验状态逐行保留在 [外部来源表]({external_source_link})。
 
 每款分别使用其首周预测时点前两个右包围观察都已成熟的历史主组训练，所有填补与标准化在该款训练内拟合，α 固定为 1，四组特征完全相同。尤其 Alchemistry 的 2022 年案例没有使用 2022 年之后才可构造的标签。三款始终从所有训练中排除，不能根据三款结果选择变量或正则参数。
 
@@ -209,6 +217,8 @@ UTC−12 至 UTC＋14 包络仅扩大历史钟面日期的不确定范围，评�
 
 provider 补充在官方主结果之外，按事前固定的 52 款较少日期内部冲突候选，分别采用打印精度的中心、最早和最晚日期独立重算目标及评论。每个情景中每款最多一行，沿用主模型日历切点；未把同一游戏的多个窗口扩成多个独立样本，也未按测试表现选择日期。6 款日期冲突或精度范围无法完整包围的额外游戏只保留诊断。
 
+{replacement_note}
+
 ![敏感性比较](figures/interval_sensitivity_comparison.png)
 
 ## 痛点变量究竟测到了什么
@@ -249,4 +259,9 @@ Gamalytic 估计方法本身使用评论、评分、玩家时长等公开信号�
 '''
     (HERE/'RESEARCH_RESULTS_ZH.md').write_text(text,encoding='utf-8')
 
-if __name__=='__main__':make_figures();make_report()
+if __name__=='__main__':
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--analysis-output-root',type=Path,default=HERE)
+    arguments=parser.parse_args()
+    HERE=arguments.analysis_output_root.resolve();OUT=HERE/'outputs';FIG=HERE/'figures'
+    make_figures();make_report()

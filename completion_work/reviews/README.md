@@ -29,32 +29,40 @@ UTC 首发日算第 1 天，窗口为 `[floor(launch_ts/86400)*86400, +604799]`�
 - `game_state/{appid}.json`：逐款 counts、summary、pages、reviews；可断点续跑。
 - `firstweek_counts.csv`：首周总数/正负/好评率与验收状态。
 - `negative_game_features.csv`：负评分页状态、语言/编辑筛选数、时长特征。
-- `negative_reviews_all_languages.jsonl`：所有返回负评记录。正式完成后重建；运行中可能只是预检阶段文件，必须与 `progress.json` 的 `queue_finished` 对照。
+- `negative_reviews_all_languages.jsonl`：所有返回负评记录。正式完成后重建；运行中可能只是预检阶段文件。主帧必须等 `primary_frame_ready.json`，补充帧必须等各自 `final_export_ready.json`，不能只凭 `queue_finished` 开始正式分析。
 - `progress.json`：每 250 款的进度及网络请求状态。
 - `completion.json`：当前进程结束的快照，只有 `queue_finished=true` 说明全队列结束。
 - `audit_full_reviews.py`：不调用采集器、不请求网络的独立计算核验。
+- `primary_frame_ready.json`：主帧的最终导出、原始响应覆盖核验及独立特征复算均通过后才发布。
+- `gap_raw_coverage_qa.json`、`gap_raw_coverage_qa_by_partition.csv`：从原始汇总及逐页响应独立重算的负评覆盖证据；与完整正评正文覆盖分开。
+- `gap_verification_execution_result.json`：固定 44 款有限复核的实际页数、优化前后保存回执数、缓存覆盖数与明确的理论页数下界；后者不是测得的反事实请求总数。
+- `remaining_negative_discrepancies.csv/json`：所有仍有索引/正文差异的游戏、明确原因、分页数量与有限补查结果。
 - `final_data_summary.json`、`coverage_by_launch_year.csv`、`mutually_exclusive_game_status.csv`：全量结束后的最终验收与互斥状态计数。
 - `actual_supplement/`：15 款实际收入与 911 争议敏感性案例，复用 9 个主窗口，另取 7 个窗口，不改变历史主帧。
 - `external_net_supplement/`：原 1 个净售点值与 2 个净售区间案例的当前评论输入，只供冻结模型逐例预测，不进入训练。
 - `provider_supplement/`：58 款游戏的 88 个 provider 日期假设窗口，逐层用 window_id 与 appid/起止秒区分，不把多窗口当多个独立游戏。
+- `verified_early_paid_supplement/`：有一手日期证据、可匹配历史目标的新早期付费窗口，作为独立重锚敏感性，不改主队列。
+- `SCHEMA.md`：主键、窗口、正文和时长资格、零值与缺失的具体定义。
+- `collection_delivery_manifest.json`、`all_review_collection_finished.json`：五个数据帧全部采集与独立核验结束后的统一清单、哈希和最终完成状态。
 
 `strict_original_training_ready` 始终为 false；仅采齐评论，不代表获得了原题的独立实售或精确 day7/day60 销量。条件区间模型另接目标模块，痛点编码另接分析模块。
 
 ## 运行
 
-从项目根目录运行，使用 Python 标准库。
+从项目根目录运行。公开接口采集只用 Python 标准库；最终 Parquet 导出使用 `export_requirements.txt` 中固定版本的 pandas 与 pyarrow。先启动一次主采集；主采集完成后，唯一后处理编排器按顺序执行修复、固定缺口复核、原始响应 QA、导出、独立特征 QA 与四个补充数据帧。
 
 ```bash
 python completion_work/reviews/collect_full_reviews.py --execute --rate 4 --workers 16
-python completion_work/reviews/collect_ea_correction_supplement.py --execute
-python completion_work/reviews/verify_index_gaps.py --execute
-python completion_work/reviews/finalize_review_exports.py
-python completion_work/reviews/audit_full_reviews.py
+python completion_work/reviews/run_postprocessing_when_ready.py
 ```
 
-采集器默认只输出计划，只有 `--execute` 会发网络请求。已经存在的逐款状态会复用。`--limit` 仅供已执行的 20 款预检，不是正式全量运行的限制；完整执行不传该参数。补充采集与差异复核在主队列结束后运行，共用同样的 4 请求/秒上限，不能同时另开主采集器。差异复核只为实际缺少 ID 的游戏尝试全部情感分页；当前正评误出现在负评接口的情形已有直接证据，无需额外重采。失败或部分返回保留原始证据，修复另留前后版本，不能删除异常再宣称全量无误。
+主采集器和各补充采集器默认只输出计划，只有 `--execute` 会发网络请求；后处理编排器本身会执行已经固定的采集步骤。已有逐款状态与成功请求缓存继续复用。`--limit` 仅供已执行的 20 款预检，不是正式全量运行的限制；完整执行不传该参数。补充采集与差异复核在主队列结束后运行，共用同样的 4 请求/秒上限，不能同时另开主采集器。差异复核只为实际缺少 ID 的游戏尝试全部情感分页；当前正评误出现在负评接口的情形已有直接证据，无需额外重采。失败或部分返回保留原始证据，修复另留前后版本，不能删除异常再宣称全量无误。
 
-只复算导出时运行最后两行，不会发网络请求。最终 Parquet 导出需要 pandas 与 pyarrow；其版本记录在摘要中。首发早于 2013-11-25 Steam Reviews 公开测试日期的游戏另列标记，回溯零不能证明当时没有任何用户反馈。
+若环境或进程中断，先核对原任务是否仍活跃，不能同时起第二份采集。编排器支持 `--resume-from STEP`，但只允许跳过 `postprocessing_progress.json` 已记录成功的前序步骤；原始响应与旧阶段输出均保留。`primary_execution.lock` 与 `postprocessing_execution.lock` 另防同一阶段重复启动。具体已发生的重连恢复与限界复核执行优化记录在 `run_history/`。
+
+只重新导出与离线核验主帧时，可依次运行 `audit_gap_raw_coverage.py`、`finalize_review_exports.py`、`audit_full_reviews.py`；它们不请求网络。补充帧的 `--export-only` 只重建导出，再用 `audit_gap_raw_coverage.py --directories ...` 与 `audit_supplements.py --directories ...` 核验。不要手工伪造 ready 标志。
+
+原 200 款复用的原始响应仍引用项目根下 `fullscale_work/launch/`；迁移或复跑包必须同时保留这些已引用文件，不能只复制本目录。首发早于 2013-11-25 Steam Reviews 公开测试日期的游戏另列标记，回溯零不能证明当时没有任何用户反馈。
 
 ## 一手文档
 

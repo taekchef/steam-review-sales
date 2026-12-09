@@ -31,6 +31,7 @@ def main():
         check(c['window_start']==start and c['window_end']==end,'counts_exact_utc_calendar_window')
         check(f['window_start']==start and f['window_end']==end,'features_exact_utc_calendar_window')
         check(c['window_protocol_id']=='steam_utc_launch_date_calendar_day1_to_day7_v1','window_protocol')
+        check(f.get('window_protocol_id')==c['window_protocol_id'],'features_window_protocol')
         check(c['training_ready'] is False and f['training_ready'] is False,'not_promoted_to_exact_original_training')
         if c['window_query_success']:
             nn=[c[k] for k in ['window_total_reviews','window_total_positive','window_total_negative']]
@@ -50,6 +51,8 @@ def main():
         seen_local=set();valid=[];eligible=[];times=[]
         for r in rv:
             state_corpus_hash.update(review_digest_piece(r))
+            check(r.get('app_id')==appid and r.get('window_start')==start and r.get('window_end')==end,'review_window_identity')
+            check(r.get('window_protocol_id')==c['window_protocol_id'],'review_window_protocol')
             rid=str(r['recommendationid']);key=(appid,rid)
             check(rid not in seen_local,'no_duplicate_review_id_within_game');seen_local.add(rid)
             if key in reviewids:duplicate_global+=1
