@@ -1,0 +1,8 @@
+cohort,games,provisional_year_median,snapshot_price_median_usd,snapshot_price_observed_games,week1_count_observed_games,week1_count_median_if_observed,official_game_type0_games,official_type_unknown_games
+全源目录,142633,2023.0,4.99,142138,14958,10.0,15088,127537
+暂定成熟正价队列,112945,2023.0,5.99,112605,13963,11.0,14045,98900
+历史档案帧,15161,2020.0,9.99,14764,14958,10.0,15088,65
+官方元数据日区间候选,11452,2020.0,9.99,11301,11452,12.0,11452,0
+完整主分析,11398,2020.0,9.99,11248,11398,12.0,11398,0
+主最终训练,8776,2019.0,9.99,8657,8776,10.0,8776,0
+主测试,2281,2023.0,9.99,2253,2281,22.0,2281,0
