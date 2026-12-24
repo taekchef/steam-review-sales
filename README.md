@@ -6,7 +6,7 @@
 
 **在 2,281 款较晚发售的测试游戏中，新增信息只让第三方销量估计区间的拟合略有改善。** 发行商披露的收入和净销量案例还不足以证明，这些信息能稳定提高对真实销量的预测能力。
 
-[阅读正式报告](completion_work/deliverables/steam_research_full_report_20261209.md) · [Word 报告](completion_work/deliverables/steam_research_full_report_20261209.docx) · [答辩演示文稿](completion_work/deliverables/steam_research_defense_20261209.pptx) · [PDF 和完整研究包](https://chatgpt.com/space/page_68c9b73b9928819185fa3cb4a433e915)
+[阅读正式报告](completion_work/deliverables/steam_research_full_report_20261209.md) · [Word 报告](completion_work/deliverables/steam_research_full_report_20261209.docx) · [答辩演示文稿](completion_work/deliverables/steam_research_defense_20261209.pptx) · [下载复算数据和原始证据](https://github.com/taekchef/steam-review-sales/releases/tag/data-20261209) · [小组空间与 PDF](https://chatgpt.com/space/page_68c9b73b9928819185fa3cb4a433e915)
 
 ## 正式研究 · 12 月 9 日
 
@@ -19,11 +19,17 @@
 
 ### 离线复算
 
-阅读报告和查看上表数据只需本仓库。重跑完整研究还需要从[小组项目页](https://chatgpt.com/space/page_68c9b73b9928819185fa3cb4a433e915)下载两个核心包，访问需要原空间的权限。
+登录有本仓库读取权限的 GitHub 账号，下载[核心包 01](https://github.com/taekchef/steam-review-sales/releases/download/data-20261209/steam_research_replay_core_01_20261209.zip) 和[核心包 02](https://github.com/taekchef/steam-review-sales/releases/download/data-20261209/steam_research_replay_core_02_20261209.zip)（共 532.54 MiB）。这两包已包含复算所需的代码、输入和对照结果。
 
-1. 在“复算与证据包”中下载 `steam_research_replay_core_01_20261209.zip` 和 `steam_research_replay_core_02_20261209.zip`。
-2. 在仓库的干净副本中，将两包解压到同一根目录，确认 `completion_work/` 与 `fullscale_work/` 并列。
-3. 按[复算说明](completion_work/RUN_ALL.md)准备环境并运行分析。核查原始响应时，再下载同页的来源与评论证据包。
+1. 把两份 ZIP 原名放进同一个空文件夹，分别解压到该文件夹并保留原压缩包。确认 `completion_work/` 与 `fullscale_work/` 并列。
+2. 激活 Python 3.12 虚拟环境，在上述文件夹中执行以下命令。验证脚本会另建副本，重跑六组分析，并与交付结果比较。
+
+```sh
+python -m pip install -r completion_work/analysis/requirements.txt
+python completion_work/verify_offline_replay.py --packages .
+```
+
+运行成功时终端显示 `PASS`，核对记录保存在 `completion_work/qa/offline_replay_qa.json`。需要追溯原始数据时，见[发布页的来源证据、评论包和校验清单](https://github.com/taekchef/steam-review-sales/releases/tag/data-20261209)。分项分析和报告重建见[复算说明](completion_work/RUN_ALL.md)。
 
 ## 早期试验 · 12 月 8 日
 
