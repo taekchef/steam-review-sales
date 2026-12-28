@@ -1,0 +1,792 @@
+﻿pair,block,publisher,launch,name,game,focal_title,year,rel,actual,same_logit,tree_early,right_logit,right_tree,kept_after_top5
+641,sigmateaminc~564,sigmateaminc,541230,Alien Shooter TD,33100,Alien Shooter,2017,registry,0,0.3714120478,0.1844632567,True,True,True
+642,sigmateaminc~564,sigmateaminc,541230,Alien Shooter TD,33110,Alien Shooter: Revisited,2017,registry,0,0.204771953,0.1393417983,True,True,True
+643,sigmateaminc~564,sigmateaminc,541230,Alien Shooter TD,33120,Alien Shooter 2: Reloaded,2017,registry,0,0.3573796772,0.172585697,True,True,True
+644,sigmateaminc~564,sigmateaminc,541230,Alien Shooter TD,211010,Alien Shooter 2 Conscription,2017,registry,0,0.1630184002,0.235741027,True,True,True
+465,eidosinteractivecorp~564,eidosinteractivecorp,526180,Deus Ex: Mankind Divided™ - VR Experience,238010,Deus Ex: Human Revolution - Director's Cut,2017,title_company,0,0.1661496922,0.1294108756,True,True,True
+466,eidosinteractivecorp~564,eidosinteractivecorp,526180,Deus Ex: Mankind Divided™ - VR Experience,337000,Deus Ex: Mankind Divided,2017,title_company,0,0.3309562853,0.3788183308,True,True,True
+467,eidosinteractivecorp~564,eidosinteractivecorp,526180,Deus Ex: Mankind Divided™ - VR Experience,6910,Deus Ex: Game of the Year Edition,2017,title_company,0,0.1326925021,0.1175851969,True,True,True
+257,capcom~564,capcom,418370,Resident Evil 7 Biohazard,21690,Resident Evil 5,2017,registry,0,0.3254019703,0.3385069416,True,True,False
+258,capcom~564,capcom,418370,Resident Evil 7 Biohazard,221040,Resident Evil 6,2017,registry,0,0.2532987525,0.2895293332,True,True,False
+259,capcom~564,capcom,418370,Resident Evil 7 Biohazard,222480,Resident Evil Revelations,2017,registry,1,0.2883585612,0.3061438584,False,False,False
+260,capcom~564,capcom,418370,Resident Evil 7 Biohazard,254700,Resident Evil 4 (2005),2017,registry,0,0.165542729,0.1802941634,True,True,False
+261,capcom~564,capcom,418370,Resident Evil 7 Biohazard,287290,Resident Evil Revelations 2,2017,registry,0,0.2933732569,0.3085308002,True,True,False
+262,capcom~564,capcom,418370,Resident Evil 7 Biohazard,304240,Resident Evil,2017,registry,0,0.295225282,0.187495787,True,True,False
+263,capcom~564,capcom,418370,Resident Evil 7 Biohazard,339340,Resident Evil 0,2017,registry,0,0.3503844359,0.2705922909,True,True,False
+569,rebellion~565,rebellion,312660,Sniper Elite 4,3700,Sniper Elite,2017,registry,1,0.3682118857,0.3018103047,False,False,True
+570,rebellion~565,rebellion,312660,Sniper Elite 4,227100,Sniper Elite: Nazi Zombie Army,2017,registry,0,0.1935376235,0.1871367057,True,True,True
+571,rebellion~565,rebellion,312660,Sniper Elite 4,238090,Sniper Elite 3,2017,registry,0,0.2202878484,0.132675904,True,True,True
+380,devolverdigital~566,devolverdigital,552450,Serious Sam VR: The First Encounter,465240,Serious Sam VR: The Last Hope,2017,registry,0,0.1877473162,0.2461117695,True,True,False
+381,devolverdigital~566,devolverdigital,552450,Serious Sam VR: The First Encounter,41000,Serious Sam HD: The First Encounter,2017,registry,1,0.35110647,0.2900585624,False,False,False
+382,devolverdigital~566,devolverdigital,552450,Serious Sam VR: The First Encounter,41060,Serious Sam Classic: The Second Encounter,2017,registry,1,0.4107862422,0.4545117474,False,False,False
+383,devolverdigital~566,devolverdigital,552450,Serious Sam VR: The First Encounter,41070,Serious Sam 3: BFE,2017,registry,1,0.4610047637,0.4298004648,False,False,False
+384,devolverdigital~566,devolverdigital,552450,Serious Sam VR: The First Encounter,111600,Serious Sam Double D XXL,2017,registry,1,0.4064764987,0.5125892283,False,True,False
+385,devolverdigital~566,devolverdigital,552450,Serious Sam VR: The First Encounter,204340,Serious Sam II,2017,registry,1,0.3154265289,0.5235659249,False,True,False
+548,nightdivestudios~566,nightdivestudios,405830,Turok 2: Seeds of Evil,405820,Turok,2017,title_company,0,0.2417637944,0.2374680435,True,True,True
+814,ubisoft~566,ubisoft,460930,Tom Clancy's Ghost Recon® Wildlands,212630,Tom Clancy's Ghost Recon: Future Soldier™,2017,registry,1,0.2862387735,0.1900674793,False,False,False
+815,ubisoft~566,ubisoft,460930,Tom Clancy's Ghost Recon® Wildlands,15300,Tom Clancy's Ghost Recon®,2017,title_company,1,0.310237793,0.2356341153,False,False,False
+816,ubisoft~566,ubisoft,460930,Tom Clancy's Ghost Recon® Wildlands,365590,Tom Clancy’s The Division™,2017,title_company,0,0.2297632179,0.2037362024,True,True,False
+945,xseedgames~566,xseedgames,502800,SENRAN KAGURA ESTIVAL VERSUS,411830,SENRAN KAGURA SHINOVI VERSUS,2017,registry,0,0.2766629377,0.4107920966,True,True,True
+535,kromestudios~566,kromestudios,411970,TY the Tasmanian Tiger 2,411960,TY the Tasmanian Tiger,2017,registry,0,0.4475670207,0.3827892679,True,True,True
+264,capcom~566,capcom,543460,Dead Rising 4,45740,Dead Rising® 2,2017,registry,0,0.2905082152,0.4180484607,True,True,False
+265,capcom~566,capcom,543460,Dead Rising 4,45770,Dead Rising 2: Off the Record,2017,registry,0,0.2977418778,0.2683755306,True,True,False
+266,capcom~566,capcom,543460,Dead Rising 4,265550,Dead Rising 3 Apocalypse Edition,2017,registry,0,0.3382717494,0.2678286129,True,True,False
+267,capcom~566,capcom,543460,Dead Rising 4,427190,DEAD RISING®,2017,registry,0,0.3199595441,0.2535473344,True,True,False
+504,koeitecmogamescoltd~566,koeitecmogamescoltd,551730,Toukiden 2,363130,Toukiden: Kiwami,2017,registry,0,0.2684936715,0.1079043739,True,True,True
+127,arcsystemworks~567,arcsystemworks,586140,BlazBlue Centralfiction,263300,BlazBlue: Calamity Trigger,2017,registry,1,0.6092364578,0.4389325234,True,False,True
+128,arcsystemworks~567,arcsystemworks,586140,BlazBlue Centralfiction,294810,BlazBlue: Continuum Shift Extend,2017,registry,1,0.6237438146,0.577142031,True,True,True
+129,arcsystemworks~567,arcsystemworks,586140,BlazBlue Centralfiction,388750,BlazBlue: Chronophantasma Extend,2017,registry,0,0.2955512177,0.5015334661,True,False,True
+386,devolverdigital~567,devolverdigital,552460,Serious Sam VR: The Second Encounter,465240,Serious Sam VR: The Last Hope,2017,registry,1,0.3113953195,0.3719167479,False,False,False
+387,devolverdigital~567,devolverdigital,552460,Serious Sam VR: The Second Encounter,552450,Serious Sam VR: The First Encounter,2017,registry,0,0.3242350066,0.2454541912,True,True,False
+388,devolverdigital~567,devolverdigital,552460,Serious Sam VR: The Second Encounter,41000,Serious Sam HD: The First Encounter,2017,registry,1,0.4647202327,0.5127165529,False,True,False
+389,devolverdigital~567,devolverdigital,552460,Serious Sam VR: The Second Encounter,41060,Serious Sam Classic: The Second Encounter,2017,registry,1,0.532212967,0.7045518922,True,True,False
+390,devolverdigital~567,devolverdigital,552460,Serious Sam VR: The Second Encounter,41070,Serious Sam 3: BFE,2017,registry,1,0.4972428787,0.6174643292,False,True,False
+391,devolverdigital~567,devolverdigital,552460,Serious Sam VR: The Second Encounter,111600,Serious Sam Double D XXL,2017,registry,1,0.5448074437,0.3034715097,True,False,False
+392,devolverdigital~567,devolverdigital,552460,Serious Sam VR: The Second Encounter,204340,Serious Sam II,2017,registry,1,0.3845721087,0.417640381,False,False,False
+317,cigames~567,cigames,368070,Sniper Ghost Warrior 3,34830,Sniper: Ghost Warrior,2017,registry,1,0.2288362881,0.2218186826,False,False,True
+318,cigames~567,cigames,368070,Sniper Ghost Warrior 3,34870,Sniper: Ghost Warrior 2,2017,registry,1,0.4972031185,0.2929760878,False,False,True
+690,squareenix~567,squareenix,574050,DRAGON QUEST HEROES™ II,410850,DRAGON QUEST HEROES™ Slime Edition,2017,registry,0,0.4303597061,0.3084065207,True,True,True
+725,strategyfirst~567,strategyfirst,402130,FlatOut 4: Total Insanity,6220,FlatOut,2017,title_company,0,0.2796909912,0.2187793741,True,True,True
+923,warnerbros~567,warnerbros,502820,Batman™: Arkham VR,209000,Batman™: Arkham Origins,2017,registry,0,0.448416717,0.56852401,True,False,True
+915,waltermachado~568,waltermachado,640380,UBERMOSH Vol.5,357070,UBERMOSH,2017,title_company,0,0.5242023125,0.4071692481,False,True,True
+916,waltermachado~568,waltermachado,640380,UBERMOSH Vol.5,515570,UBERMOSH Vol.3,2017,title_company,0,0.5678708562,0.5738349197,False,False,True
+505,koeitecmogamescoltd~568,koeitecmogamescoltd,595740,SAMURAI WARRIORS: Spirit of Sanada,348470,SAMURAI WARRIORS 4-II,2017,registry,1,0.4719927145,0.5872921234,False,True,True
+572,rebellion~568,rebellion,312650,Battlezone Gold Edition,301650,Battlezone 98 Redux,2017,title_company,1,0.9762580179,0.9180424835,True,True,True
+393,devolverdigital~569,devolverdigital,272620,Serious Sam's Bogus Detour,41000,Serious Sam HD: The First Encounter,2017,registry,0,0.3822728116,0.4425924676,True,True,False
+394,devolverdigital~569,devolverdigital,272620,Serious Sam's Bogus Detour,41060,Serious Sam Classic: The Second Encounter,2017,registry,0,0.5207845479,0.4581362218,False,True,False
+395,devolverdigital~569,devolverdigital,272620,Serious Sam's Bogus Detour,41070,Serious Sam 3: BFE,2017,registry,0,0.3858030088,0.2776995907,True,True,False
+396,devolverdigital~569,devolverdigital,272620,Serious Sam's Bogus Detour,111600,Serious Sam Double D XXL,2017,registry,0,0.5725389446,0.4236269009,False,True,False
+397,devolverdigital~569,devolverdigital,272620,Serious Sam's Bogus Detour,204340,Serious Sam II,2017,registry,0,0.4741754542,0.3389964854,True,True,False
+398,devolverdigital~569,devolverdigital,272620,Serious Sam's Bogus Detour,465240,Serious Sam VR: The Last Hope,2017,registry,0,0.6374361169,0.7632001497,False,False,False
+399,devolverdigital~569,devolverdigital,272620,Serious Sam's Bogus Detour,552450,Serious Sam VR: The First Encounter,2017,registry,0,0.6412321695,0.7391332113,False,False,False
+670,snkcorporation~569,snkcorporation,571260,THE KING OF FIGHTERS XIV STEAM EDITION,222420,THE KING OF FIGHTERS '98 ULTIMATE MATCH FINAL EDITION,2017,registry,1,0.8069249618,0.7321051423,True,True,True
+671,snkcorporation~569,snkcorporation,571260,THE KING OF FIGHTERS XIV STEAM EDITION,222440,THE KING OF FIGHTERS 2002 UNLIMITED MATCH,2017,registry,0,0.3856154753,0.2102168892,True,True,True
+462,egosoft~570,egosoft,570420,X Rebirth VR Edition,2870,X Rebirth,2017,title_company,1,0.6687131445,0.58093095,True,True,True
+42,activision~570,activision,393080,Call of Duty®: Modern Warfare® Remastered (2017),2640,Call of Duty: United Offensive,2017,registry,1,0.3544141762,0.4572872943,False,False,False
+43,activision~570,activision,393080,Call of Duty®: Modern Warfare® Remastered (2017),7940,Call of Duty® 4: Modern Warfare® (2007),2017,registry,1,0.3019276198,0.4127167072,False,False,False
+44,activision~570,activision,393080,Call of Duty®: Modern Warfare® Remastered (2017),10090,Call of Duty: World at War,2017,registry,1,0.2757007331,0.4614174872,False,False,False
+45,activision~570,activision,393080,Call of Duty®: Modern Warfare® Remastered (2017),10180,Call of Duty®: Modern Warfare® 2 (2009),2017,registry,1,0.2814047968,0.4120407729,False,False,False
+46,activision~570,activision,393080,Call of Duty®: Modern Warfare® Remastered (2017),42700,Call of Duty®: Black Ops,2017,registry,1,0.2853058476,0.4614174872,False,False,False
+47,activision~570,activision,393080,Call of Duty®: Modern Warfare® Remastered (2017),202970,Call of Duty®: Black Ops II,2017,registry,1,0.3685950994,0.571344788,False,True,False
+48,activision~570,activision,393080,Call of Duty®: Modern Warfare® Remastered (2017),209160,Call of Duty®: Ghosts,2017,registry,0,0.1226406458,0.239005233,True,True,False
+49,activision~570,activision,393080,Call of Duty®: Modern Warfare® Remastered (2017),209650,Call of Duty®: Advanced Warfare - Gold Edition,2017,registry,1,0.356710618,0.4850795108,False,False,False
+50,activision~570,activision,393080,Call of Duty®: Modern Warfare® Remastered (2017),292730,Call of Duty®: Infinite Warfare,2017,registry,1,0.64612297,0.7444951424,True,True,False
+51,activision~570,activision,393080,Call of Duty®: Modern Warfare® Remastered (2017),311210,Call of Duty®: Black Ops III,2017,registry,1,0.2524364129,0.3146253554,False,False,False
+593,saindustry~570,saindustry,656600,Slash It Ultimate,583760,Slash It 2,2017,title_company,0,0.2033260715,0.316785055,True,True,True
+730,team17~571,team17,641990,The Escapists 2,298630,The Escapists,2017,title_company,0,0.3577198863,0.2449585597,True,True,True
+155,bandainamcoentertainment~571,bandainamcoentertainment,543870,NARUTO SHIPPUDEN: Ultimate Ninja STORM 2,234670,NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst HD,2017,registry,0,0.6055543663,0.6317985713,False,False,False
+156,bandainamcoentertainment~571,bandainamcoentertainment,543870,NARUTO SHIPPUDEN: Ultimate Ninja STORM 2,272510,NARUTO SHIPPUDEN: Ultimate Ninja STORM Revolution,2017,registry,1,0.5592622637,0.6964950306,True,True,False
+157,bandainamcoentertainment~571,bandainamcoentertainment,543870,NARUTO SHIPPUDEN: Ultimate Ninja STORM 2,349040,NARUTO SHIPPUDEN: Ultimate Ninja STORM 4,2017,registry,0,0.2658815552,0.1615378818,True,True,False
+158,bandainamcoentertainment~571,bandainamcoentertainment,571720,One Piece: Unlimited World Red - Deluxe Edition,331600,One Piece Pirate Warriors 3,2017,registry,1,0.4641073302,0.278440485,False,False,False
+159,bandainamcoentertainment~571,bandainamcoentertainment,571720,One Piece: Unlimited World Red - Deluxe Edition,425220,One Piece Burning Blood,2017,registry,0,0.199582952,0.170346027,True,True,False
+691,squareenix~571,squareenix,554620,Life is Strange: Before the Storm,319630,Life is Strange - Episode 1,2017,registry,0,0.5011144696,0.3986300288,False,True,True
+601,sega~571,sega,434460,Rock of Ages 2: Bigger & Boulder™,22230,Rock of Ages,2017,title_company,1,0.4533247813,0.354402755,False,False,True
+538,messhof~571,messhof,535520,Nidhogg 2,94400,Nidhogg,2017,title_company,0,0.324413428,0.1377025472,True,True,True
+148,backtobasicsgaming~572,backtobasicsgaming,705070,FEMINAZI: 3000,585550,FEMINAZI: The Triggering,2017,title_company,0,0.5322788896,0.4477460816,False,True,True
+209,bethesdasoftworks~572,bethesdasoftworks,614570,Dishonored®: Death of the Outsider™,205100,Dishonored,2017,registry,1,0.3553409121,0.3638062069,False,False,True
+210,bethesdasoftworks~572,bethesdasoftworks,614570,Dishonored®: Death of the Outsider™,403640,Dishonored 2,2017,registry,0,0.628004128,0.5105113063,False,False,True
+602,sega~572,sega,594570,Total War: WARHAMMER II,364360,Total War: WARHAMMER,2017,registry,0,0.4354408066,0.3576721569,True,True,True
+400,devolverdigital~573,devolverdigital,552440,The Talos Principle VR,257510,The Talos Principle,2017,title_company,1,0.5345998649,0.3076602002,True,False,False
+502,homenetgames~573,homenetgames,723790,The Pirate: Plague of the Dead,512470,The Pirate: Caribbean Hunt,2017,title_company,0,0.3550553857,0.3173654615,True,True,True
+557,playism~573,playism,564160,Rosenkreuzstilette Freudenstachel,564150,Rosenkreuzstilette,2017,title_company,0,0.2732913539,0.3729269832,True,True,True
+817,ubisoft~573,ubisoft,582160,Assassin's Creed® Origins,15100,Assassin's Creed™: Director's Cut Edition,2017,registry,0,0.4332983233,0.2684185635,True,True,False
+818,ubisoft~573,ubisoft,582160,Assassin's Creed® Origins,33230,Assassin's Creed 2,2017,registry,0,0.4561383239,0.4046046574,True,True,False
+819,ubisoft~573,ubisoft,582160,Assassin's Creed® Origins,48190,Assassin’s Creed® Brotherhood,2017,registry,0,0.4213852107,0.3719420759,True,True,False
+820,ubisoft~573,ubisoft,582160,Assassin's Creed® Origins,201870,Assassin's Creed® Revelations,2017,registry,0,0.3865495486,0.2380246299,True,True,False
+821,ubisoft~573,ubisoft,582160,Assassin's Creed® Origins,277590,Assassin's Creed Freedom Cry,2017,registry,0,0.3843624066,0.246992822,True,True,False
+822,ubisoft~573,ubisoft,582160,Assassin's Creed® Origins,260210,Assassin’s Creed® Liberation HD,2017,registry,0,0.4552158652,0.3746885379,True,True,False
+823,ubisoft~573,ubisoft,582160,Assassin's Creed® Origins,289650,Assassin's Creed® Unity,2017,registry,1,0.40351317,0.2005145218,False,False,False
+824,ubisoft~573,ubisoft,582160,Assassin's Creed® Origins,311560,Assassin’s Creed® Rogue,2017,registry,0,0.4175441957,0.1902017466,True,True,False
+825,ubisoft~573,ubisoft,582160,Assassin's Creed® Origins,354380,Assassin’s Creed® Chronicles: China,2017,registry,0,0.355319099,0.1775847905,True,True,False
+826,ubisoft~573,ubisoft,582160,Assassin's Creed® Origins,359610,Assassin’s Creed® Chronicles: India,2017,registry,0,0.4337145151,0.2685102894,True,True,False
+827,ubisoft~573,ubisoft,582160,Assassin's Creed® Origins,368500,Assassin's Creed® Syndicate,2017,registry,0,0.2642042897,0.2021064436,True,True,False
+828,ubisoft~573,ubisoft,488790,South Park™: The Fractured But Whole™,213670,South Park™: The Stick of Truth™,2017,title_company,0,0.4409581959,0.3337323948,True,True,False
+211,bethesdasoftworks~573,bethesdasoftworks,612880,Wolfenstein II: The New Colossus,201810,Wolfenstein: The New Order,2017,registry,0,0.3301594159,0.592282551,True,False,True
+212,bethesdasoftworks~573,bethesdasoftworks,612880,Wolfenstein II: The New Colossus,350080,Wolfenstein: The Old Blood,2017,registry,1,0.4578037857,0.6399008781,False,True,True
+213,bethesdasoftworks~573,bethesdasoftworks,612880,Wolfenstein II: The New Colossus,2270,Wolfenstein 3D,2017,registry,0,0.2387852278,0.2173050774,True,True,True
+214,bethesdasoftworks~573,bethesdasoftworks,601430,The Evil Within 2,268050,The Evil Within,2017,title_company,0,0.1432898773,0.1440234862,True,True,True
+401,devolverdigital~574,devolverdigital,567670,Serious Sam 3 VR: BFE,465240,Serious Sam VR: The Last Hope,2017,registry,1,0.8422951529,0.914029851,True,True,False
+402,devolverdigital~574,devolverdigital,567670,Serious Sam 3 VR: BFE,552450,Serious Sam VR: The First Encounter,2017,registry,1,0.9689267319,0.9286450436,True,True,False
+403,devolverdigital~574,devolverdigital,567670,Serious Sam 3 VR: BFE,552460,Serious Sam VR: The Second Encounter,2017,registry,1,0.9659141964,0.9088924296,True,True,False
+404,devolverdigital~574,devolverdigital,567670,Serious Sam 3 VR: BFE,41000,Serious Sam HD: The First Encounter,2017,registry,1,0.9928346545,0.9359853466,True,True,False
+405,devolverdigital~574,devolverdigital,567670,Serious Sam 3 VR: BFE,41060,Serious Sam Classic: The Second Encounter,2017,registry,1,0.9830595324,0.9306435446,True,True,False
+406,devolverdigital~574,devolverdigital,567670,Serious Sam 3 VR: BFE,41070,Serious Sam 3: BFE,2017,registry,1,0.9877399937,0.9415919415,True,True,False
+407,devolverdigital~574,devolverdigital,567670,Serious Sam 3 VR: BFE,111600,Serious Sam Double D XXL,2017,registry,1,0.9884881142,0.9268045377,True,True,False
+408,devolverdigital~574,devolverdigital,567670,Serious Sam 3 VR: BFE,204340,Serious Sam II,2017,registry,1,0.9905007984,0.9280607583,True,True,False
+409,devolverdigital~574,devolverdigital,567670,Serious Sam 3 VR: BFE,272620,Serious Sam's Bogus Detour,2017,registry,1,0.5949673144,0.7735278471,True,True,False
+52,activision~574,activision,476600,Call of Duty®: WWII,209650,Call of Duty®: Advanced Warfare - Gold Edition,2017,registry,1,0.962853907,0.9277749731,True,True,False
+53,activision~574,activision,476600,Call of Duty®: WWII,2640,Call of Duty: United Offensive,2017,registry,1,0.9371290308,0.9112038664,True,True,False
+54,activision~574,activision,476600,Call of Duty®: WWII,7940,Call of Duty® 4: Modern Warfare® (2007),2017,registry,1,0.9476154401,0.9137288927,True,True,False
+55,activision~574,activision,476600,Call of Duty®: WWII,10090,Call of Duty: World at War,2017,registry,1,0.9520272585,0.9177076749,True,True,False
+56,activision~574,activision,476600,Call of Duty®: WWII,10180,Call of Duty®: Modern Warfare® 2 (2009),2017,registry,1,0.9384661888,0.9161344973,True,True,False
+57,activision~574,activision,476600,Call of Duty®: WWII,42700,Call of Duty®: Black Ops,2017,registry,1,0.9474215434,0.9125245284,True,True,False
+58,activision~574,activision,476600,Call of Duty®: WWII,202970,Call of Duty®: Black Ops II,2017,registry,1,0.9555440326,0.9191412467,True,True,False
+59,activision~574,activision,476600,Call of Duty®: WWII,209160,Call of Duty®: Ghosts,2017,registry,1,0.9811596341,0.9337756894,True,True,False
+60,activision~574,activision,476600,Call of Duty®: WWII,292730,Call of Duty®: Infinite Warfare,2017,registry,0,0.7686783235,0.7508649551,False,False,False
+61,activision~574,activision,476600,Call of Duty®: WWII,311210,Call of Duty®: Black Ops III,2017,registry,0,0.7325928621,0.7304415335,False,False,False
+62,activision~574,activision,476600,Call of Duty®: WWII,393080,Call of Duty®: Modern Warfare® Remastered (2017),2017,registry,0,0.5740601729,0.7522880013,False,False,False
+215,bethesdasoftworks~574,bethesdasoftworks,650000,DOOM VFR,2280,DOOM + DOOM II,2017,registry,1,0.4169465823,0.3177319632,False,False,True
+216,bethesdasoftworks~574,bethesdasoftworks,650000,DOOM VFR,208200,DOOM 3,2017,registry,1,0.4383770237,0.3012853039,False,False,True
+217,bethesdasoftworks~574,bethesdasoftworks,650000,DOOM VFR,379720,DOOM,2017,registry,0,0.5853967782,0.3005292933,False,True,True
+556,pixelmouse~574,pixelmouse,729460,Distant Space 2,569610,Distant Space,2017,title_company,0,0.4982725956,0.4651895474,True,True,True
+603,sega~574,sega,637100,Sonic Forces,71340,Sonic Generations Collection,2017,registry,1,0.9811581571,0.9426758519,True,True,True
+604,sega~574,sega,637100,Sonic Forces,213610,Sonic Adventure 2,2017,registry,1,0.9739470998,0.9091918199,True,True,True
+765,tripwireinteractive~574,tripwireinteractive,690810,Killing Floor: Incursion,1250,Killing Floor,2017,registry,1,0.969344165,0.920133394,True,True,True
+766,tripwireinteractive~574,tripwireinteractive,690810,Killing Floor: Incursion,232090,Killing Floor 2,2017,registry,1,0.9389178791,0.9245892367,True,True,True
+924,warnerbros~574,warnerbros,647830,LEGO® Marvel Super Heroes 2,249130,LEGO® Marvel™ Super Heroes,2017,title_company,0,0.4779437027,0.3902368773,True,True,True
+116,aerosoftgmbh~575,aerosoftgmbh,483770,Autobahn Police Simulator 2,348510,Autobahn Police Simulator,2017,title_company,0,0.6603246318,0.2557098538,False,True,True
+745,thqnordic~575,thqnordic,311290,SpellForce 3 Reforced,39540,SpellForce - Platinum Edition,2017,title_company,0,0.7919619556,0.6910734436,False,False,True
+218,bethesdasoftworks~575,bethesdasoftworks,611660,Fallout 4 VR,22380,Fallout: New Vegas,2017,title_company,0,0.2838993499,0.2001805008,True,True,True
+160,bandainamcoentertainment~576,bandainamcoentertainment,678950,DRAGON BALL FighterZ,323470,DRAGON BALL XENOVERSE,2018,registry,0,0.1632052343,0.287596613,True,True,False
+161,bandainamcoentertainment~576,bandainamcoentertainment,678950,DRAGON BALL FighterZ,454650,DRAGON BALL XENOVERSE 2,2018,registry,0,0.09923209858,0.1829094577,True,True,False
+907,valkyrieinitiative~577,valkyrieinitiative,765160,Weable 2,683830,Weable,2018,title_company,0,0.3379735557,0.2834623465,True,True,True
+547,newrealitygames~577,newrealitygames,576120,Purgatory II,473470,Purgatory,2018,title_company,0,0.5050417536,0.628153941,False,False,True
+521,konami~577,konami,543900,METAL GEAR SURVIVE,287700,METAL GEAR SOLID V: THE PHANTOM PAIN,2018,registry,0,0.4466622208,0.3434533723,True,True,True
+522,konami~577,konami,543900,METAL GEAR SURVIVE,311340,METAL GEAR SOLID V: GROUND ZEROES,2018,registry,0,0.2574697193,0.224023146,True,True,True
+523,konami~577,konami,543900,METAL GEAR SURVIVE,235460,METAL GEAR RISING: REVENGEANCE,2018,registry,0,0.3061265181,0.2533579027,True,True,True
+692,squareenix~577,squareenix,595520,FINAL FANTASY XII THE ZODIAC AGE,340170,FINAL FANTASY TYPE-0™ HD,2018,registry,1,0.4064540838,0.3719269549,False,False,True
+506,koeitecmogamescoltd~577,koeitecmogamescoltd,730310,DYNASTY WARRIORS 9,278080,DYNASTY WARRIORS 8: Xtreme Legends Complete Edition,2018,registry,0,0.4929095306,0.5724454551,True,False,True
+507,koeitecmogamescoltd~577,koeitecmogamescoltd,730310,DYNASTY WARRIORS 9,322520,DYNASTY WARRIORS 8 Empires,2018,registry,0,0.2586133215,0.2160715642,True,True,True
+829,ubisoft~578,ubisoft,552520,Far Cry® 5,19900,Far Cry® 2,2018,registry,0,0.4503141708,0.1938541313,True,True,False
+830,ubisoft~578,ubisoft,552520,Far Cry® 5,233270,Far Cry 3 - Blood Dragon,2018,registry,0,0.5107747514,0.2095370324,False,True,False
+831,ubisoft~578,ubisoft,552520,Far Cry® 5,13520,Far Cry®,2018,registry,0,0.4563266556,0.1846914702,True,True,False
+832,ubisoft~578,ubisoft,552520,Far Cry® 5,220240,Far Cry 3,2018,registry,0,0.5542708559,0.2501220164,False,True,False
+833,ubisoft~578,ubisoft,552520,Far Cry® 5,298110,Far Cry® 4,2018,registry,0,0.471768917,0.4158409171,True,True,False
+834,ubisoft~578,ubisoft,552520,Far Cry® 5,371660,Far Cry® Primal,2018,registry,0,0.5805874437,0.6395967986,False,False,False
+946,xseedgames~578,xseedgames,696170,SENRAN KAGURA Peach Beach Splash,411830,SENRAN KAGURA SHINOVI VERSUS,2018,registry,1,0.6400791802,0.7326690168,True,True,True
+947,xseedgames~578,xseedgames,696170,SENRAN KAGURA Peach Beach Splash,502800,SENRAN KAGURA ESTIVAL VERSUS,2018,registry,0,0.416836374,0.4280641096,True,True,True
+536,kromestudios~578,kromestudios,411980,TY the Tasmanian Tiger 3,411960,TY the Tasmanian Tiger,2018,registry,1,0.6439754786,0.8018705317,True,True,True
+693,squareenix~578,squareenix,637650,FINAL FANTASY XV WINDOWS EDITION,340170,FINAL FANTASY TYPE-0™ HD,2018,registry,1,0.4740004564,0.4884020803,False,False,True
+268,capcom~578,capcom,631510,Devil May Cry HD Collection,329050,Devil May Cry 4 Special Edition,2018,registry,1,0.4348105025,0.544664505,False,True,False
+477,fatshark~578,fatshark,552500,Warhammer: Vermintide 2,410390,Warhammer: Vermintide VR - Hero Trials,2018,title_company,0,0.5200344251,0.6811443513,False,False,True
+573,rebellion~578,rebellion,624970,Battlezone: Combat Commander,301650,Battlezone 98 Redux,2018,title_company,0,0.4882573797,0.4086612694,True,True,True
+348,d3publisher~579,d3publisher,574200,EARTH DEFENSE FORCE 4.1 WINGDIVER THE SHOOTER,23530,Earth Defense Force: Insect Armageddon,2018,registry,0,0.2937297049,0.1189029368,True,True,True
+349,d3publisher~579,d3publisher,574200,EARTH DEFENSE FORCE 4.1 WINGDIVER THE SHOOTER,410320,EARTH DEFENSE FORCE 4.1 The Shadow of New Despair,2018,registry,0,0.3966503068,0.354391287,True,True,True
+672,snkcorporation~579,snkcorporation,702120,THE KING OF FIGHTERS '97 GLOBAL MATCH,222420,THE KING OF FIGHTERS '98 ULTIMATE MATCH FINAL EDITION,2018,registry,1,0.400319554,0.253421562,False,False,True
+673,snkcorporation~579,snkcorporation,702120,THE KING OF FIGHTERS '97 GLOBAL MATCH,222440,THE KING OF FIGHTERS 2002 UNLIMITED MATCH,2018,registry,0,0.3572419444,0.3078696287,True,True,True
+674,snkcorporation~579,snkcorporation,702120,THE KING OF FIGHTERS '97 GLOBAL MATCH,571260,THE KING OF FIGHTERS XIV STEAM EDITION,2018,registry,0,0.3683586239,0.2424014847,True,True,True
+219,bethesdasoftworks~579,bethesdasoftworks,611670,The Elder Scrolls V: Skyrim VR,306130,The Elder Scrolls® Online,2018,registry,1,0.4298326934,0.2950226639,False,False,True
+931,wayforward~580,wayforward,764300,Shantae: Half-Genie Hero Ultimate Edition,277890,Shantae: Risky's Revenge - Director's Cut,2018,title_company,1,0.9465501488,0.9365149992,True,True,True
+605,sega~580,sega,712100,A Total War Saga: THRONES OF BRITANNIA,364360,Total War: WARHAMMER,2018,title_company,1,0.8020413971,0.8689348709,True,True,True
+606,sega~580,sega,712100,A Total War Saga: THRONES OF BRITANNIA,594570,Total War: WARHAMMER II,2018,title_company,1,0.6858006321,0.7927414137,True,True,True
+694,squareenix~581,squareenix,648600,FINAL FANTASY XV WINDOWS EDITION MOD ORGANIZER,340170,FINAL FANTASY TYPE-0™ HD,2018,title_company,0,0.4207353357,0.2879121207,True,True,True
+118,anpaus~581,anpaus,874400,Dinosaur Hunt Puzzle,650490,Dinosaur Hunt First Blood,2018,title_company,0,0.3793975315,0.282507234,True,True,True
+925,warnerbros~581,warnerbros,818320,LEGO® The Incredibles,214510,LEGO® The Lord of the Rings™,2018,title_company,1,0.6365774054,0.7901240735,True,True,True
+926,warnerbros~581,warnerbros,818320,LEGO® The Incredibles,285160,LEGO® The Hobbit™,2018,title_company,1,0.6308158981,0.7641147811,True,True,True
+558,playism~582,playism,835430,La-Mulana 2,230700,La-Mulana,2018,title_company,0,0.3290734356,0.342965213,True,True,True
+564,pqube~582,pqube,851890,Gal*Gun 2,511740,Gal*Gun: Double Peace,2018,registry,0,0.5476647835,0.4937620872,False,True,True
+917,waltermachado~582,waltermachado,898450,UBERMOSH:SANTICIDE,357070,UBERMOSH,2018,title_company,0,0.4520154603,0.293768477,True,True,True
+918,waltermachado~582,waltermachado,898450,UBERMOSH:SANTICIDE,444940,UBERMOSH:BLACK,2018,title_company,1,0.7543344531,0.851113993,True,True,True
+919,waltermachado~582,waltermachado,898450,UBERMOSH:SANTICIDE,586350,UBERMOSH:WRAITH,2018,title_company,1,0.7977949446,0.8492155057,True,True,True
+358,deepsilver~582,deepsilver,667720,Red Faction Guerrilla Re-Mars-tered,20500,Red Faction Guerrilla Steam Edition,2018,registry,1,0.8848628531,0.9376353988,True,True,True
+359,deepsilver~582,deepsilver,667720,Red Faction Guerrilla Re-Mars-tered,20530,Red Faction,2018,registry,1,0.8750630566,0.8909296693,True,True,True
+360,deepsilver~582,deepsilver,667720,Red Faction Guerrilla Re-Mars-tered,20550,Red Faction II,2018,registry,1,0.8799021259,0.8885680849,True,True,True
+361,deepsilver~582,deepsilver,667720,Red Faction Guerrilla Re-Mars-tered,55110,Red Faction®: Armageddon™,2018,registry,1,0.8867011792,0.9376353988,True,True,True
+731,team17~583,team17,728880,Overcooked! 2,448510,Overcooked,2018,registry,0,0.5297883872,0.6882811361,False,False,True
+162,bandainamcoentertainment~583,bandainamcoentertainment,638650,Sword Art Online Re: Hollow Fragment,607890,Sword Art Online: Hollow Realization Deluxe Edition,2018,registry,0,0.534179134,0.6437589305,False,False,False
+163,bandainamcoentertainment~583,bandainamcoentertainment,638650,Sword Art Online Re: Hollow Fragment,626690,Sword Art Online: Fatal Bullet,2018,registry,1,0.3202850086,0.3689103365,False,False,False
+460,drinkboxstudios~583,drinkboxstudios,534550,Guacamelee! 2,214770,Guacamelee! Gold Edition,2018,title_company,1,0.8647457305,0.8736953008,True,True,True
+461,drinkboxstudios~583,drinkboxstudios,534550,Guacamelee! 2,275390,Guacamelee! Super Turbo Championship Edition,2018,title_company,1,0.8950414068,0.9020183929,True,True,True
+339,crystaldynamics~584,crystaldynamics,750920,Shadow of the Tomb Raider: Definitive Edition,7000,Tomb Raider: Legend,2018,registry,1,0.6833645582,0.6889511781,True,True,True
+340,crystaldynamics~584,crystaldynamics,750920,Shadow of the Tomb Raider: Definitive Edition,8000,Tomb Raider: Anniversary,2018,registry,1,0.6726311729,0.6800437674,True,True,True
+341,crystaldynamics~584,crystaldynamics,750920,Shadow of the Tomb Raider: Definitive Edition,8140,Tomb Raider: Underworld,2018,registry,1,0.6815321423,0.7208041339,True,True,True
+342,crystaldynamics~584,crystaldynamics,750920,Shadow of the Tomb Raider: Definitive Edition,203160,Tomb Raider Game of the Year,2018,registry,1,0.6783632352,0.7031734996,True,True,True
+343,crystaldynamics~584,crystaldynamics,750920,Shadow of the Tomb Raider: Definitive Edition,224960,Tomb Raider I (1996),2018,registry,1,0.6835396306,0.6800437674,True,True,True
+344,crystaldynamics~584,crystaldynamics,750920,Shadow of the Tomb Raider: Definitive Edition,224980,Tomb Raider IV: The Last Revelation (1999),2018,registry,1,0.6839023775,0.6467313983,True,True,True
+345,crystaldynamics~584,crystaldynamics,750920,Shadow of the Tomb Raider: Definitive Edition,225300,Tomb Raider II (1997),2018,registry,1,0.6748405519,0.6205276939,True,True,True
+346,crystaldynamics~584,crystaldynamics,750920,Shadow of the Tomb Raider: Definitive Edition,225320,Tomb Raider III (1998),2018,registry,1,0.706292617,0.6163667243,True,True,True
+347,crystaldynamics~584,crystaldynamics,750920,Shadow of the Tomb Raider: Definitive Edition,391220,Rise of the Tomb Raider™,2018,registry,1,0.8095354519,0.7244266937,True,True,True
+695,squareenix~584,squareenix,532210,Life is Strange 2,319630,Life is Strange - Episode 1,2018,registry,0,0.6149364427,0.4770435104,False,True,True
+696,squareenix~584,squareenix,532210,Life is Strange 2,554620,Life is Strange: Before the Storm,2018,registry,1,0.8575905728,0.837668183,True,True,True
+607,sega~584,sega,790820,Valkyria Chronicles 4 Complete Edition,294860,Valkyria Chronicles™,2018,registry,1,0.4724547757,0.2677621469,False,False,True
+761,tinybuild~585,tinybuild,572430,Party Hard 2,356570,Party Hard,2018,title_company,0,0.4081688353,0.5511020914,True,False,True
+835,ubisoft~585,ubisoft,812140,Assassin's Creed® Odyssey,15100,Assassin's Creed™: Director's Cut Edition,2018,registry,0,0.4401769506,0.3820614098,True,True,False
+836,ubisoft~585,ubisoft,812140,Assassin's Creed® Odyssey,33230,Assassin's Creed 2,2018,registry,0,0.4575245531,0.4404436667,True,True,False
+837,ubisoft~585,ubisoft,812140,Assassin's Creed® Odyssey,48190,Assassin’s Creed® Brotherhood,2018,registry,1,0.6887983182,0.8424696675,True,True,False
+838,ubisoft~585,ubisoft,812140,Assassin's Creed® Odyssey,201870,Assassin's Creed® Revelations,2018,registry,1,0.6001044413,0.7063558663,True,True,False
+839,ubisoft~585,ubisoft,812140,Assassin's Creed® Odyssey,260210,Assassin’s Creed® Liberation HD,2018,registry,0,0.4301065943,0.348771731,True,True,False
+840,ubisoft~585,ubisoft,812140,Assassin's Creed® Odyssey,277590,Assassin's Creed Freedom Cry,2018,registry,1,0.653490564,0.8511550087,True,True,False
+841,ubisoft~585,ubisoft,812140,Assassin's Creed® Odyssey,289650,Assassin's Creed® Unity,2018,registry,0,0.3881244687,0.3271172051,True,True,False
+842,ubisoft~585,ubisoft,812140,Assassin's Creed® Odyssey,311560,Assassin’s Creed® Rogue,2018,registry,1,0.6920694227,0.8218038751,True,True,False
+843,ubisoft~585,ubisoft,812140,Assassin's Creed® Odyssey,354380,Assassin’s Creed® Chronicles: China,2018,registry,0,0.4580040439,0.4782071693,True,True,False
+844,ubisoft~585,ubisoft,812140,Assassin's Creed® Odyssey,359610,Assassin’s Creed® Chronicles: India,2018,registry,0,0.3806310718,0.2537941409,True,True,False
+845,ubisoft~585,ubisoft,812140,Assassin's Creed® Odyssey,368500,Assassin's Creed® Syndicate,2018,registry,0,0.439342242,0.4560101702,True,True,False
+846,ubisoft~585,ubisoft,812140,Assassin's Creed® Odyssey,582160,Assassin's Creed® Origins,2018,registry,0,0.4697350023,0.4946290004,True,True,False
+481,foreverentertainmentsa~585,foreverentertainmentsa,943380,Timberman VS,398710,Timberman,2018,title_company,0,0.5158193086,0.3852137004,False,True,True
+269,capcom~585,capcom,742300,Mega Man 11,363440,Mega Man Legacy Collection,2018,registry,0,0.2995195635,0.2923498054,True,True,False
+327,conglomerate5~585,conglomerate5,956990,Slavistan 2,504770,Slavistan,2018,title_company,0,0.3626169136,0.2532970185,True,True,True
+245,bohemiainteractive~586,bohemiainteractive,830640,DayZ Tools,221100,DayZ,2018,title_company,1,0.813136367,0.8857943255,True,True,True
+496,funcom~586,funcom,931180,Conan Exiles - Public Beta Client,440900,Conan Exiles Enhanced,2018,title_company,1,0.9722530345,0.9480481091,True,True,True
+146,atari~586,atari,703880,Swords and Soldiers 2 Shawarmageddon,63500,Swords and Soldiers HD,2018,title_company,1,0.7220822366,0.75201069,True,True,True
+164,bandainamcoentertainment~586,bandainamcoentertainment,840720,Sword Art Online: Lost Song,607890,Sword Art Online: Hollow Realization Deluxe Edition,2018,registry,0,0.6033473466,0.5299150452,False,False,False
+165,bandainamcoentertainment~586,bandainamcoentertainment,840720,Sword Art Online: Lost Song,626690,Sword Art Online: Fatal Bullet,2018,registry,0,0.48876311,0.5109717597,True,False,False
+746,thqnordic~586,thqnordic,606280,Darksiders III,388410,Darksiders II Deathinitive Edition,2018,registry,0,0.3935669589,0.2577408101,True,True,True
+747,thqnordic~586,thqnordic,606280,Darksiders III,50620,Darksiders™,2018,registry,0,0.6346785696,0.4209604974,False,True,True
+748,thqnordic~586,thqnordic,606280,Darksiders III,462780,Darksiders Warmastered Edition,2018,registry,0,0.3514447566,0.2709246074,True,True,True
+551,ninjakiwi~587,ninjakiwi,960090,Bloons TD 6,306020,Bloons TD 5,2018,title_company,0,0.7397496893,0.7858453985,False,False,True
+552,ninjakiwi~587,ninjakiwi,960090,Bloons TD 6,444640,Bloons TD Battles,2018,title_company,0,0.4207989658,0.3466501182,True,True,True
+568,rakeingrass~587,rakeingrass,830820,Jets'n'Guns 2,262260,Jets'n'Guns Gold,2018,title_company,0,0.7326125535,0.8321092861,False,False,True
+697,squareenix~587,squareenix,517630,Just Cause 4 Reloaded,6880,Just Cause,2018,registry,1,0.3494336459,0.4824821218,False,False,True
+698,squareenix~587,squareenix,517630,Just Cause 4 Reloaded,8190,Just Cause 2,2018,registry,1,0.2872745204,0.3982565655,False,False,True
+699,squareenix~587,squareenix,517630,Just Cause 4 Reloaded,225540,Just Cause™ 3,2018,registry,0,0.2156704775,0.2206895564,True,True,True
+700,squareenix~587,squareenix,517630,Just Cause 4 Reloaded,259080,Just Cause 2: Multiplayer Mod,2018,title_company,0,0.4905278272,0.4584274136,True,True,True
+220,bethesdasoftworks~587,bethesdasoftworks,741820,Prey: Typhon Hunter,480490,Prey,2018,title_company,0,0.3800139386,0.2983657088,True,True,True
+508,koeitecmogamescoltd~587,koeitecmogamescoltd,968790,DYNASTY WARRIORS 7: Xtreme Legends Definitive Edition,278080,DYNASTY WARRIORS 8: Xtreme Legends Complete Edition,2018,registry,1,0.6978791462,0.764603082,True,True,True
+509,koeitecmogamescoltd~587,koeitecmogamescoltd,968790,DYNASTY WARRIORS 7: Xtreme Legends Definitive Edition,322520,DYNASTY WARRIORS 8 Empires,2018,registry,1,0.6431748607,0.7424585638,True,True,True
+510,koeitecmogamescoltd~587,koeitecmogamescoltd,968790,DYNASTY WARRIORS 7: Xtreme Legends Definitive Edition,730310,DYNASTY WARRIORS 9,2018,registry,0,0.563396013,0.6090592029,False,False,True
+166,bandainamcoentertainment~588,bandainamcoentertainment,738540,Tales of Vesperia: Definitive Edition,429660,Tales of Berseria™,2019,registry,0,0.1866293274,0.1951793714,True,True,False
+948,xseedgames~588,xseedgames,889510,SENRAN KAGURA Burst Re:Newal,411830,SENRAN KAGURA SHINOVI VERSUS,2019,registry,1,0.3663781225,0.2407295232,False,False,True
+949,xseedgames~588,xseedgames,889510,SENRAN KAGURA Burst Re:Newal,502800,SENRAN KAGURA ESTIVAL VERSUS,2019,registry,0,0.2840095802,0.2271302908,True,True,True
+950,xseedgames~588,xseedgames,889510,SENRAN KAGURA Burst Re:Newal,696170,SENRAN KAGURA Peach Beach Splash,2019,registry,0,0.1879619296,0.1793414882,True,True,True
+270,capcom~588,capcom,883710,Resident Evil 2,21690,Resident Evil 5,2019,registry,0,0.1428169252,0.1773202976,True,True,False
+271,capcom~588,capcom,883710,Resident Evil 2,221040,Resident Evil 6,2019,registry,0,0.1432123859,0.1738228341,True,True,False
+272,capcom~588,capcom,883710,Resident Evil 2,222480,Resident Evil Revelations,2019,registry,0,0.1343012491,0.1733091204,True,True,False
+273,capcom~588,capcom,883710,Resident Evil 2,254700,Resident Evil 4 (2005),2019,registry,0,0.1348674716,0.176004102,True,True,False
+274,capcom~588,capcom,883710,Resident Evil 2,287290,Resident Evil Revelations 2,2019,registry,0,0.130318003,0.1866365432,True,True,False
+275,capcom~588,capcom,883710,Resident Evil 2,304240,Resident Evil,2019,registry,0,0.1277410957,0.1428592759,True,True,False
+276,capcom~588,capcom,883710,Resident Evil 2,339340,Resident Evil 0,2019,registry,0,0.1474582972,0.1397282243,True,True,False
+277,capcom~588,capcom,883710,Resident Evil 2,418370,Resident Evil 7 Biohazard,2019,registry,0,0.1865044225,0.2023706413,True,True,False
+727,stunlockstudios~589,stunlockstudios,879160,Battlerite Royale,504370,Battlerite,2019,title_company,0,0.4606138152,0.3167545277,True,True,True
+167,bandainamcoentertainment~589,bandainamcoentertainment,899440,GOD EATER 3,438490,GOD EATER 2 Rage Burst,2019,title_company,0,0.3159635675,0.2780418304,True,True,False
+847,ubisoft~589,ubisoft,939960,Far Cry® New Dawn,19900,Far Cry® 2,2019,registry,0,0.4248918374,0.4549032319,True,True,False
+848,ubisoft~589,ubisoft,939960,Far Cry® New Dawn,233270,Far Cry 3 - Blood Dragon,2019,registry,0,0.4627701533,0.5105729301,True,False,False
+849,ubisoft~589,ubisoft,939960,Far Cry® New Dawn,552520,Far Cry® 5,2019,registry,0,0.4572334504,0.4310962973,True,True,False
+850,ubisoft~589,ubisoft,939960,Far Cry® New Dawn,13520,Far Cry®,2019,registry,0,0.3964848337,0.3691053858,True,True,False
+851,ubisoft~589,ubisoft,939960,Far Cry® New Dawn,220240,Far Cry 3,2019,registry,0,0.4447602165,0.5833369364,True,False,False
+852,ubisoft~589,ubisoft,939960,Far Cry® New Dawn,298110,Far Cry® 4,2019,registry,0,0.3722689068,0.4164220209,True,True,False
+853,ubisoft~589,ubisoft,939960,Far Cry® New Dawn,371660,Far Cry® Primal,2019,registry,1,0.3615656565,0.3970839255,False,False,False
+675,snkcorporation~589,snkcorporation,975680,METAL SLUG XX,250180,METAL SLUG 3,2019,registry,0,0.2382395264,0.1514960533,True,True,True
+676,snkcorporation~589,snkcorporation,975680,METAL SLUG XX,312610,METAL SLUG X,2019,registry,0,0.2731051238,0.1604636818,True,True,True
+677,snkcorporation~589,snkcorporation,975680,METAL SLUG XX,366260,METAL SLUG 2,2019,registry,0,0.2704863564,0.19706181,True,True,True
+678,snkcorporation~589,snkcorporation,975680,METAL SLUG XX,366250,METAL SLUG,2019,registry,0,0.2750659002,0.1825871037,True,True,True
+679,snkcorporation~589,snkcorporation,975680,METAL SLUG XX,356310,METAL SLUG DEFENSE,2019,title_company,0,0.4079967901,0.2954812309,True,True,True
+920,waltermachado~589,waltermachado,1029980,UBERMOSH Vol.7,357070,UBERMOSH,2019,title_company,0,0.4577625926,0.3350139361,True,True,True
+921,waltermachado~589,waltermachado,1029980,UBERMOSH Vol.7,515570,UBERMOSH Vol.3,2019,title_company,0,0.4198757419,0.3526730243,True,True,True
+922,waltermachado~589,waltermachado,1029980,UBERMOSH Vol.7,640380,UBERMOSH Vol.5,2019,title_company,0,0.3551455071,0.3550323688,True,True,True
+927,warnerbros~589,warnerbros,881320,The LEGO Movie 2 Videogame,267530,The LEGO® Movie - Videogame,2019,title_company,0,0.3905313938,0.3227420128,True,True,True
+592,room710games~590,room710games,914260,HALF DEAD 2,434730,Half Dead,2019,title_company,0,0.4492012459,0.3063638634,True,True,True
+168,bandainamcoentertainment~590,bandainamcoentertainment,755500,ONE PIECE World Seeker,331600,One Piece Pirate Warriors 3,2019,registry,1,0.4175422236,0.5169826545,False,True,False
+169,bandainamcoentertainment~590,bandainamcoentertainment,755500,ONE PIECE World Seeker,425220,One Piece Burning Blood,2019,registry,1,0.4295709132,0.5336360011,False,True,False
+854,ubisoft~590,ubisoft,911400,Assassin's Creed® III Remastered,289650,Assassin's Creed® Unity,2019,registry,0,0.3454756921,0.3730831064,True,True,False
+855,ubisoft~590,ubisoft,911400,Assassin's Creed® III Remastered,15100,Assassin's Creed™: Director's Cut Edition,2019,registry,0,0.3664662882,0.390356536,True,True,False
+856,ubisoft~590,ubisoft,911400,Assassin's Creed® III Remastered,33230,Assassin's Creed 2,2019,registry,0,0.3619096528,0.3848969813,True,True,False
+857,ubisoft~590,ubisoft,911400,Assassin's Creed® III Remastered,48190,Assassin’s Creed® Brotherhood,2019,registry,1,0.4422742002,0.3872013177,False,False,False
+858,ubisoft~590,ubisoft,911400,Assassin's Creed® III Remastered,201870,Assassin's Creed® Revelations,2019,registry,0,0.4527492804,0.3116010101,True,True,False
+859,ubisoft~590,ubisoft,911400,Assassin's Creed® III Remastered,260210,Assassin’s Creed® Liberation HD,2019,registry,0,0.422706195,0.3882865486,True,True,False
+860,ubisoft~590,ubisoft,911400,Assassin's Creed® III Remastered,277590,Assassin's Creed Freedom Cry,2019,registry,1,0.4818717806,0.4949007662,False,False,False
+861,ubisoft~590,ubisoft,911400,Assassin's Creed® III Remastered,311560,Assassin’s Creed® Rogue,2019,registry,0,0.4404726251,0.3816614604,True,True,False
+862,ubisoft~590,ubisoft,911400,Assassin's Creed® III Remastered,354380,Assassin’s Creed® Chronicles: China,2019,registry,0,0.3498625903,0.3282150672,True,True,False
+863,ubisoft~590,ubisoft,911400,Assassin's Creed® III Remastered,359610,Assassin’s Creed® Chronicles: India,2019,registry,0,0.4654012069,0.4775535708,True,True,False
+864,ubisoft~590,ubisoft,911400,Assassin's Creed® III Remastered,368500,Assassin's Creed® Syndicate,2019,registry,0,0.3975862293,0.3751776577,True,True,False
+865,ubisoft~590,ubisoft,911400,Assassin's Creed® III Remastered,582160,Assassin's Creed® Origins,2019,registry,1,0.524590906,0.6496645621,True,True,False
+951,xseedgames~590,xseedgames,622220,Fate/EXTELLA LINK,511680,Fate/EXTELLA,2019,registry,1,0.5040272614,0.5253218814,True,True,True
+278,capcom~590,capcom,601150,Devil May Cry 5,329050,Devil May Cry 4 Special Edition,2019,registry,1,0.5394047639,0.4960681611,True,False,False
+279,capcom~590,capcom,601150,Devil May Cry 5,631510,Devil May Cry HD Collection,2019,registry,1,0.4856802816,0.4431732913,False,False,False
+497,gearboxpublishing~590,gearboxpublishing,632360,Risk of Rain 2,248820,Risk of Rain (2013),2019,registry,0,0.3348978339,0.2716136033,True,True,True
+410,devolverdigital~591,devolverdigital,640340,Serious Sam: Tormental,41000,Serious Sam HD: The First Encounter,2019,registry,0,0.4238100992,0.291472378,True,True,False
+411,devolverdigital~591,devolverdigital,640340,Serious Sam: Tormental,41060,Serious Sam Classic: The Second Encounter,2019,registry,1,0.5642647344,0.5896473452,True,True,False
+412,devolverdigital~591,devolverdigital,640340,Serious Sam: Tormental,41070,Serious Sam 3: BFE,2019,registry,0,0.358849846,0.3114218426,True,True,False
+413,devolverdigital~591,devolverdigital,640340,Serious Sam: Tormental,111600,Serious Sam Double D XXL,2019,registry,1,0.545069368,0.5563496925,True,True,False
+414,devolverdigital~591,devolverdigital,640340,Serious Sam: Tormental,204340,Serious Sam II,2019,registry,1,0.5096643813,0.5960344319,True,True,False
+415,devolverdigital~591,devolverdigital,640340,Serious Sam: Tormental,272620,Serious Sam's Bogus Detour,2019,registry,0,0.4415259991,0.2811020664,True,True,False
+416,devolverdigital~591,devolverdigital,640340,Serious Sam: Tormental,465240,Serious Sam VR: The Last Hope,2019,registry,1,0.6368390108,0.7300457928,True,True,False
+417,devolverdigital~591,devolverdigital,640340,Serious Sam: Tormental,552450,Serious Sam VR: The First Encounter,2019,registry,0,0.3641468265,0.2259679022,True,True,False
+418,devolverdigital~591,devolverdigital,640340,Serious Sam: Tormental,552460,Serious Sam VR: The Second Encounter,2019,registry,0,0.3409532018,0.3339268625,True,True,False
+928,warnerbros~591,warnerbros,976310,Mortal Kombat 11,307780,Mortal Kombat X,2019,registry,0,0.4587140186,0.3062618859,True,True,True
+130,arcsystemworks~592,arcsystemworks,850980,GUILTY GEAR,314030,Guilty Gear X2 #Reload,2019,registry,0,0.721725043,0.7825650923,False,False,True
+131,arcsystemworks~592,arcsystemworks,850980,GUILTY GEAR,348550,GUILTY GEAR XX ACCENT CORE PLUS R,2019,registry,1,0.7864722326,0.8678286143,True,True,True
+132,arcsystemworks~592,arcsystemworks,850980,GUILTY GEAR,376300,GUILTY GEAR Xrd -SIGN-,2019,registry,1,0.7547891517,0.8252037218,True,True,True
+133,arcsystemworks~592,arcsystemworks,850980,GUILTY GEAR,437000,GUILTY GEAR 2 -OVERTURE-,2019,registry,1,0.5631011695,0.6379330186,True,True,True
+134,arcsystemworks~592,arcsystemworks,850980,GUILTY GEAR,520440,GUILTY GEAR Xrd REV 2,2019,registry,1,0.8016219118,0.8751735962,True,True,True
+524,konami~592,konami,1018010,Castlevania Anniversary Collection,234080,Castlevania: Lords of Shadow – Ultimate Edition,2019,registry,0,0.5461198001,0.3526596175,False,True,True
+525,konami~592,konami,1018010,Castlevania Anniversary Collection,239250,Castlevania: Lords of Shadow 2,2019,registry,0,0.4995746554,0.3453183862,True,True,True
+526,konami~592,konami,1018010,Castlevania Anniversary Collection,282530,Castlevania: Lords of Shadow – Mirror of Fate HD,2019,registry,0,0.4937031467,0.2774339378,True,True,True
+537,lucasfilm~592,lucasfilm,1058020,"STAR WARS™ Battlefront (Classic, 2004)",6060,"STAR WARS™ Battlefront II (Classic, 2005)",2019,title_company,0,0.2870518703,0.1121893207,True,True,True
+749,thqnordic~592,thqnordic,817540,SpellForce 3 Soul Harvest,39540,SpellForce - Platinum Edition,2019,title_company,1,0.9867008274,0.9670012436,True,True,True
+221,bethesdasoftworks~592,bethesdasoftworks,548570,RAGE 2,9200,RAGE,2019,title_company,1,0.8074645328,0.8802288101,True,True,True
+608,sega~592,sega,971620,Puyo Puyo Champions,546050,Puyo Puyo™Tetris®,2019,registry,1,0.5495072283,0.6030537099,True,True,True
+609,sega~592,sega,779340,Total War: THREE KINGDOMS,364360,Total War: WARHAMMER,2019,title_company,1,0.7524049912,0.8398152441,True,True,True
+610,sega~592,sega,779340,Total War: THREE KINGDOMS,594570,Total War: WARHAMMER II,2019,title_company,0,0.3941026508,0.2191506356,True,True,True
+611,sega~592,sega,779340,Total War: THREE KINGDOMS,712100,A Total War Saga: THRONES OF BRITANNIA,2019,title_company,1,0.7578452175,0.7681171597,True,True,True
+356,daybreakgamecompany~592,daybreakgamecompany,1083500,PlanetSide 2 - Test,218230,PlanetSide 2,2019,title_company,1,0.5597677092,0.6140650236,True,True,True
+574,rebellion~592,rebellion,728740,Sniper Elite V2 Remastered,3700,Sniper Elite,2019,registry,1,0.7799912494,0.859528974,True,True,True
+575,rebellion~592,rebellion,728740,Sniper Elite V2 Remastered,227100,Sniper Elite: Nazi Zombie Army,2019,registry,1,0.6986477759,0.707096256,True,True,True
+576,rebellion~592,rebellion,728740,Sniper Elite V2 Remastered,238090,Sniper Elite 3,2019,registry,1,0.7610237095,0.8584321526,True,True,True
+577,rebellion~592,rebellion,728740,Sniper Elite V2 Remastered,312660,Sniper Elite 4,2019,registry,1,0.8455012078,0.8694729251,True,True,True
+762,tinybuild~593,tinybuild,1019590,Lovely Planet 2: April Skies,298600,Lovely Planet,2019,title_company,0,0.006108928085,0.3383705201,True,True,True
+952,xseedgames~593,xseedgames,981770,SENRAN KAGURA Reflexions,411830,SENRAN KAGURA SHINOVI VERSUS,2019,registry,0,0.007409453593,0.4340240476,True,True,True
+953,xseedgames~593,xseedgames,981770,SENRAN KAGURA Reflexions,502800,SENRAN KAGURA ESTIVAL VERSUS,2019,registry,0,0.006299234209,0.4238479185,True,True,True
+954,xseedgames~593,xseedgames,981770,SENRAN KAGURA Reflexions,696170,SENRAN KAGURA Peach Beach Splash,2019,registry,0,0.00802886185,0.5518937164,True,False,True
+350,d3publisher~594,d3publisher,1007040,EARTH DEFENSE FORCE 5,410320,EARTH DEFENSE FORCE 4.1 The Shadow of New Despair,2019,registry,0,0.2799242594,0.3159462218,True,True,True
+351,d3publisher~594,d3publisher,1007040,EARTH DEFENSE FORCE 5,23530,Earth Defense Force: Insect Armageddon,2019,registry,1,0.2244886452,0.2388663731,False,False,True
+544,neocoregames~594,neocoregames,1042800,"Warhammer 40,000: Inquisitor - Prophecy",527430,"Warhammer 40,000: Inquisitor - Martyr",2019,title_company,1,0.5499372738,0.6036407495,True,True,True
+222,bethesdasoftworks~594,bethesdasoftworks,1056960,Wolfenstein: Youngblood,201810,Wolfenstein: The New Order,2019,registry,1,0.8884666963,0.8884407612,True,True,True
+223,bethesdasoftworks~594,bethesdasoftworks,1056960,Wolfenstein: Youngblood,350080,Wolfenstein: The Old Blood,2019,registry,1,0.893745397,0.8745342296,True,True,True
+224,bethesdasoftworks~594,bethesdasoftworks,1056960,Wolfenstein: Youngblood,612880,Wolfenstein II: The New Colossus,2019,registry,1,0.8711747985,0.8780158083,True,True,True
+225,bethesdasoftworks~594,bethesdasoftworks,1056960,Wolfenstein: Youngblood,2270,Wolfenstein 3D,2019,registry,1,0.9284180336,0.9353819975,True,True,True
+419,devolverdigital~595,devolverdigital,227780,Serious Sam Classics: Revolution,41000,Serious Sam HD: The First Encounter,2019,registry,1,0.006819996126,0.3368325057,False,False,False
+420,devolverdigital~595,devolverdigital,227780,Serious Sam Classics: Revolution,41060,Serious Sam Classic: The Second Encounter,2019,registry,0,0.00461865385,0.2430810723,True,True,False
+421,devolverdigital~595,devolverdigital,227780,Serious Sam Classics: Revolution,41070,Serious Sam 3: BFE,2019,registry,1,0.007490520494,0.3377314401,False,False,False
+422,devolverdigital~595,devolverdigital,227780,Serious Sam Classics: Revolution,204340,Serious Sam II,2019,registry,1,0.008684824845,0.4610324155,False,False,False
+423,devolverdigital~595,devolverdigital,227780,Serious Sam Classics: Revolution,272620,Serious Sam's Bogus Detour,2019,registry,0,0.003725202337,0.2781708256,True,True,False
+424,devolverdigital~595,devolverdigital,227780,Serious Sam Classics: Revolution,465240,Serious Sam VR: The Last Hope,2019,registry,0,0.008392007585,0.4597581636,True,True,False
+425,devolverdigital~595,devolverdigital,227780,Serious Sam Classics: Revolution,552450,Serious Sam VR: The First Encounter,2019,registry,0,0.007239385483,0.3128623738,True,True,False
+426,devolverdigital~595,devolverdigital,227780,Serious Sam Classics: Revolution,552460,Serious Sam VR: The Second Encounter,2019,registry,1,0.00688866414,0.3819473715,False,False,False
+427,devolverdigital~595,devolverdigital,227780,Serious Sam Classics: Revolution,640340,Serious Sam: Tormental,2019,registry,0,0.00292272481,0.3336407229,True,True,False
+955,xseedgames~595,xseedgames,1074080,SENRAN KAGURA Peach Ball,411830,SENRAN KAGURA SHINOVI VERSUS,2019,registry,0,0.004206653173,0.2194454586,True,True,True
+956,xseedgames~595,xseedgames,1074080,SENRAN KAGURA Peach Ball,502800,SENRAN KAGURA ESTIVAL VERSUS,2019,registry,0,0.005273048199,0.244005358,True,True,True
+957,xseedgames~595,xseedgames,1074080,SENRAN KAGURA Peach Ball,696170,SENRAN KAGURA Peach Beach Splash,2019,registry,0,0.00613001202,0.36831282,True,True,True
+478,focusentertainment~596,focusentertainment,644830,The Surge 2,378540,The Surge,2019,title_company,0,0.6744274065,0.7018955896,False,False,True
+492,fulqrumpublishing~596,fulqrumpublishing,1135240,Men of War: Assault Squad 2 - Cold War,244450,Men of War: Assault Squad 2,2019,registry,1,0.3074237959,0.268906157,False,False,True
+493,fulqrumpublishing~596,fulqrumpublishing,1135240,Men of War: Assault Squad 2 - Cold War,204860,Men of War: Condemned Heroes,2019,registry,0,0.4533143522,0.3817821345,True,True,True
+701,squareenix~596,squareenix,1026680,FINAL FANTASY VIII - REMASTERED,340170,FINAL FANTASY TYPE-0™ HD,2019,registry,0,0.7466665178,0.6529027757,False,False,True
+352,d3publisher~597,d3publisher,1039890,EARTH DEFENSE FORCE: IRON RAIN,23530,Earth Defense Force: Insect Armageddon,2019,registry,1,0.4033767774,0.3438548469,False,False,True
+353,d3publisher~597,d3publisher,1039890,EARTH DEFENSE FORCE: IRON RAIN,410320,EARTH DEFENSE FORCE 4.1 The Shadow of New Despair,2019,registry,0,0.2604977652,0.1960063367,True,True,True
+488,frozenbyte~597,frozenbyte,690640,Trine 4: The Nightmare Prince,35700,Trine Enchanted Edition,2019,registry,0,0.3281708582,0.2510791371,True,True,True
+489,frozenbyte~597,frozenbyte,690640,Trine 4: The Nightmare Prince,35720,Trine 2: Complete Story,2019,registry,0,0.3476973204,0.2599586758,True,True,True
+490,frozenbyte~597,frozenbyte,690640,Trine 4: The Nightmare Prince,319910,Trine 3: The Artifacts of Power,2019,registry,0,0.3481359346,0.2374884084,True,True,True
+4,2k~597,2k,991260,Borderlands 2 VR,49520,Borderlands 2,2019,registry,0,0.2533241589,0.3062825676,True,True,True
+5,2k~597,2k,991260,Borderlands 2 VR,261640,Borderlands: The Pre-Sequel,2019,registry,0,0.2547565838,0.2551394058,True,True,True
+135,arcsystemworks~598,arcsystemworks,702890,BlazBlue: Cross Tag Battle,263300,BlazBlue: Calamity Trigger,2019,registry,1,0.7087985138,0.8016701824,True,True,True
+136,arcsystemworks~598,arcsystemworks,702890,BlazBlue: Cross Tag Battle,294810,BlazBlue: Continuum Shift Extend,2019,registry,1,0.6965473726,0.8339284256,True,True,True
+137,arcsystemworks~598,arcsystemworks,702890,BlazBlue: Cross Tag Battle,388750,BlazBlue: Chronophantasma Extend,2019,registry,1,0.7344306549,0.8352505183,True,True,True
+138,arcsystemworks~598,arcsystemworks,702890,BlazBlue: Cross Tag Battle,586140,BlazBlue Centralfiction,2019,registry,1,0.7006573698,0.8502524521,True,True,True
+319,cigames~598,cigames,973580,Sniper Ghost Warrior Contracts,368070,Sniper Ghost Warrior 3,2019,registry,1,0.5262861203,0.4813128883,True,False,True
+320,cigames~598,cigames,973580,Sniper Ghost Warrior Contracts,34830,Sniper: Ghost Warrior,2019,registry,1,0.6541595075,0.6277148326,True,True,True
+321,cigames~598,cigames,973580,Sniper Ghost Warrior Contracts,34870,Sniper: Ghost Warrior 2,2019,registry,1,0.6290220931,0.6190478774,True,True,True
+560,playwaysa~598,playwaysa,1019550,Thief Simulator VR,704850,Thief Simulator,2019,registry,1,0.5870312425,0.5701962969,True,True,True
+702,squareenix~599,squareenix,1072420,DRAGON QUEST BUILDERS™ 2,574050,DRAGON QUEST HEROES™ II,2019,registry,0,0.3087197751,0.3490734681,True,True,True
+703,squareenix~599,squareenix,1072420,DRAGON QUEST BUILDERS™ 2,410850,DRAGON QUEST HEROES™ Slime Edition,2019,registry,1,0.4240362155,0.3833606792,False,False,True
+750,thqnordic~599,thqnordic,710920,Darksiders Genesis,50620,Darksiders™,2019,registry,1,0.6396374764,0.5142855607,True,True,True
+751,thqnordic~599,thqnordic,710920,Darksiders Genesis,388410,Darksiders II Deathinitive Edition,2019,registry,1,0.5486898892,0.4369815758,True,False,True
+752,thqnordic~599,thqnordic,710920,Darksiders Genesis,462780,Darksiders Warmastered Edition,2019,registry,1,0.5693167552,0.4615131775,True,False,True
+753,thqnordic~599,thqnordic,710920,Darksiders Genesis,606280,Darksiders III,2019,registry,0,0.4259861022,0.2503190558,True,True,True
+938,xboxgamestudios~599,xboxgamestudios,976730,Halo: The Master Chief Collection,324570,Halo: Spartan Strike,2019,title_company,1,0.8065848429,0.7821791525,True,True,True
+939,xboxgamestudios~599,xboxgamestudios,976730,Halo: The Master Chief Collection,277430,Halo: Spartan Assault,2019,title_company,1,0.8316883262,0.7801262424,True,True,True
+170,bandainamcoentertainment~600,bandainamcoentertainment,851850,DRAGON BALL Z: KAKAROT,323470,DRAGON BALL XENOVERSE,2020,registry,0,0.1310141528,0.1450177525,True,True,False
+171,bandainamcoentertainment~600,bandainamcoentertainment,851850,DRAGON BALL Z: KAKAROT,454650,DRAGON BALL XENOVERSE 2,2020,registry,0,0.1380414413,0.1342938964,True,True,False
+172,bandainamcoentertainment~600,bandainamcoentertainment,851850,DRAGON BALL Z: KAKAROT,678950,DRAGON BALL FighterZ,2020,registry,0,0.1514569927,0.1419606707,True,True,False
+501,headup~600,headup,1045720,The Coma 2: Vicious Sisters,600090,The Coma: Recut,2020,title_company,0,0.1637644274,0.1442285494,True,True,True
+645,sigmateaminc~600,sigmateaminc,1007400,Alien Shooter 2 - The Legend,33100,Alien Shooter,2020,registry,0,0.08191551655,0.1214356704,True,True,True
+646,sigmateaminc~600,sigmateaminc,1007400,Alien Shooter 2 - The Legend,33110,Alien Shooter: Revisited,2020,registry,0,0.2112367923,0.2155971372,True,True,True
+647,sigmateaminc~600,sigmateaminc,1007400,Alien Shooter 2 - The Legend,33120,Alien Shooter 2: Reloaded,2020,registry,0,0.1422029751,0.1234084734,True,True,True
+648,sigmateaminc~600,sigmateaminc,1007400,Alien Shooter 2 - The Legend,211010,Alien Shooter 2 Conscription,2020,registry,0,0.391539991,0.3759573954,True,True,True
+649,sigmateaminc~600,sigmateaminc,1007400,Alien Shooter 2 - The Legend,541230,Alien Shooter TD,2020,registry,0,0.1794129441,0.135302105,True,True,True
+280,capcom~601,capcom,999020,Mega Man Zero/ZX Legacy Collection,363440,Mega Man Legacy Collection,2020,registry,1,0.1934499215,0.3444758189,False,False,False
+281,capcom~601,capcom,999020,Mega Man Zero/ZX Legacy Collection,742300,Mega Man 11,2020,registry,0,0.2873037041,0.4082196083,True,True,False
+362,deepsilver~601,deepsilver,412020,Metro Exodus,286690,METRO 2033 Redux,2020,title_company,1,0.1406570522,0.1764705371,False,False,True
+173,bandainamcoentertainment~602,bandainamcoentertainment,1058450,MY HERO ONE'S JUSTICE 2,748360,MY HERO ONE'S JUSTICE,2020,title_company,0,0.2885488731,0.1806042258,True,True,False
+540,nacon~602,nacon,1082180,TT Isle of Man: Ride on the Edge 2,626610,TT Isle of Man: Ride on the Edge,2020,title_company,0,0.2931221419,0.2465652923,True,True,True
+908,valve~602,valve,546560,Half-Life: Alyx,70,Half-Life,2020,title_company,0,0.1482769183,0.1260891059,True,True,True
+909,valve~602,valve,546560,Half-Life: Alyx,220,Half-Life 2,2020,title_company,0,0.1523756723,0.1317827232,True,True,True
+910,valve~602,valve,546560,Half-Life: Alyx,320,Half-Life 2: Deathmatch,2020,title_company,0,0.1651060845,0.1205411649,True,True,True
+911,valve~602,valve,546560,Half-Life: Alyx,360,Half-Life Deathmatch: Source,2020,title_company,0,0.1533961327,0.1205411649,True,True,True
+912,valve~602,valve,546560,Half-Life: Alyx,50,Half-Life: Opposing Force,2020,title_company,0,0.1286298779,0.1247568557,True,True,True
+913,valve~602,valve,546560,Half-Life: Alyx,130,Half-Life: Blue Shift,2020,title_company,0,0.1381491675,0.1260891059,True,True,True
+6,2k~602,2k,397540,Borderlands 3,49520,Borderlands 2,2020,registry,1,0.4943447719,0.4644210015,False,False,True
+7,2k~602,2k,397540,Borderlands 3,261640,Borderlands: The Pre-Sequel,2020,registry,1,0.4931720848,0.6462442083,False,True,True
+226,bethesdasoftworks~602,bethesdasoftworks,782330,DOOM Eternal,2280,DOOM + DOOM II,2020,registry,0,0.2507846162,0.2000887366,True,True,True
+227,bethesdasoftworks~602,bethesdasoftworks,782330,DOOM Eternal,208200,DOOM 3,2020,registry,1,0.2310780242,0.1803472961,False,False,True
+228,bethesdasoftworks~602,bethesdasoftworks,782330,DOOM Eternal,379720,DOOM,2020,registry,0,0.184672289,0.1583693354,True,True,True
+940,xboxgamestudios~602,xboxgamestudios,1057090,Ori and the Will of the Wisps,387290,Ori and the Blind Forest: Definitive Edition,2020,registry,1,0.1899255796,0.1604308327,False,False,True
+941,xboxgamestudios~602,xboxgamestudios,1057090,Ori and the Will of the Wisps,261570,Ori and the Blind Forest,2020,title_company,1,0.2903467524,0.250879456,False,False,True
+229,bethesdasoftworks~603,bethesdasoftworks,1151340,Fallout 76,22380,Fallout: New Vegas,2020,title_company,0,0.002024394289,0.2952834105,True,True,True
+282,capcom~603,capcom,952060,Resident Evil 3,21690,Resident Evil 5,2020,title_company,1,0.0008940766918,0.2491105952,False,False,False
+283,capcom~603,capcom,952060,Resident Evil 3,221040,Resident Evil 6,2020,title_company,1,0.000971895179,0.22671783,False,False,False
+284,capcom~603,capcom,952060,Resident Evil 3,222480,Resident Evil Revelations,2020,title_company,1,0.0008375858957,0.2978939089,False,False,False
+285,capcom~603,capcom,952060,Resident Evil 3,254700,Resident Evil 4 (2005),2020,title_company,1,0.001107369596,0.25272632,False,False,False
+286,capcom~603,capcom,952060,Resident Evil 3,287290,Resident Evil Revelations 2,2020,title_company,1,0.001340632687,0.2685201046,False,False,False
+287,capcom~603,capcom,952060,Resident Evil 3,304240,Resident Evil,2020,title_company,1,0.001067013479,0.2410276268,False,False,False
+288,capcom~603,capcom,952060,Resident Evil 3,339340,Resident Evil 0,2020,title_company,1,0.001016852148,0.2173102589,False,False,False
+289,capcom~603,capcom,952060,Resident Evil 3,418370,Resident Evil 7 Biohazard,2020,title_company,1,0.001015631787,0.2859866682,False,False,False
+932,wayforward~604,wayforward,1191630,Shantae and the Seven Sirens,277890,Shantae: Risky's Revenge - Director's Cut,2020,registry,0,0.3558184283,0.2837442572,True,True,True
+933,wayforward~604,wayforward,1191630,Shantae and the Seven Sirens,345820,Shantae and the Pirate's Curse,2020,registry,1,0.6031300121,0.8016273933,True,True,True
+8,2k~604,2k,360430,Mafia III: Definitive Edition,40990,Mafia,2020,title_company,0,0.3095129087,0.1918171914,True,True,True
+9,2k~604,2k,360430,Mafia III: Definitive Edition,50130,Mafia II (Classic),2020,title_company,0,0.2580240931,0.2221950961,True,True,True
+468,electronicarts~605,electronicarts,1238000,Mass Effect™: Andromeda Deluxe Edition,17460,Mass Effect (2007),2020,registry,1,0.05394128197,0.961788108,False,True,True
+469,electronicarts~605,electronicarts,1238060,Dead Space™ 3,47780,Dead Space™ 2,2020,registry,1,0.05798840583,0.9555482582,False,True,True
+470,electronicarts~605,electronicarts,1238060,Dead Space™ 3,17470,Dead Space (2008),2020,registry,1,0.05886497269,0.9566097241,False,True,True
+471,electronicarts~605,electronicarts,1233570,Mirror's Edge™ Catalyst,17410,Mirror's Edge™,2020,title_company,1,0.1011300722,0.9651427698,False,True,True
+754,thqnordic~605,thqnordic,610370,Desperados III,260730,Desperados: Wanted Dead or Alive,2020,registry,0,0.001156606299,0.2010145867,True,True,True
+328,conglomerate5~605,conglomerate5,1273380,Weapons Genius VR,385400,Weapons Genius,2020,title_company,0,0.00382512466,0.6729196349,True,False,True
+174,bandainamcoentertainment~606,bandainamcoentertainment,1009290,SWORD ART ONLINE Alicization Lycoris,607890,Sword Art Online: Hollow Realization Deluxe Edition,2020,registry,1,0.1727965395,0.1923809036,False,False,False
+175,bandainamcoentertainment~606,bandainamcoentertainment,1009290,SWORD ART ONLINE Alicization Lycoris,626690,Sword Art Online: Fatal Bullet,2020,registry,0,0.1330810597,0.2187572422,True,True,False
+316,cellardoorgames~607,cellardoorgames,1253920,Rogue Legacy 2,241600,Rogue Legacy,2020,title_company,0,0.6031986334,0.45508478,False,True,True
+428,devolverdigital~608,devolverdigital,257420,Serious Sam 4,41000,Serious Sam HD: The First Encounter,2020,registry,0,0.4476910924,0.4641506864,True,True,False
+429,devolverdigital~608,devolverdigital,257420,Serious Sam 4,41060,Serious Sam Classic: The Second Encounter,2020,registry,0,0.4102013893,0.3371436823,True,True,False
+430,devolverdigital~608,devolverdigital,257420,Serious Sam 4,41070,Serious Sam 3: BFE,2020,registry,1,0.3820550428,0.3561434089,False,False,False
+431,devolverdigital~608,devolverdigital,257420,Serious Sam 4,204340,Serious Sam II,2020,registry,1,0.3842648844,0.3031413636,False,False,False
+432,devolverdigital~608,devolverdigital,257420,Serious Sam 4,227780,Serious Sam Classics: Revolution,2020,registry,1,0.4942408663,0.47792051,False,False,False
+433,devolverdigital~608,devolverdigital,257420,Serious Sam 4,111600,Serious Sam Double D XXL,2020,registry,1,0.328553022,0.2580352741,False,False,False
+434,devolverdigital~608,devolverdigital,257420,Serious Sam 4,272620,Serious Sam's Bogus Detour,2020,registry,1,0.2801575162,0.2459737604,False,False,False
+435,devolverdigital~608,devolverdigital,257420,Serious Sam 4,465240,Serious Sam VR: The Last Hope,2020,registry,0,0.2996186434,0.203614535,True,True,False
+436,devolverdigital~608,devolverdigital,257420,Serious Sam 4,552450,Serious Sam VR: The First Encounter,2020,registry,0,0.360194017,0.3083451533,True,True,False
+437,devolverdigital~608,devolverdigital,257420,Serious Sam 4,552460,Serious Sam VR: The Second Encounter,2020,registry,0,0.3361756245,0.279305345,True,True,False
+438,devolverdigital~608,devolverdigital,257420,Serious Sam 4,640340,Serious Sam: Tormental,2020,registry,1,0.5883467212,0.5508111013,True,True,False
+10,2k~608,2k,1030840,Mafia: Definitive Edition,360430,Mafia III: Definitive Edition,2020,title_company,0,0.2969657548,0.2194899504,True,True,True
+11,2k~608,2k,1030840,Mafia: Definitive Edition,40990,Mafia,2020,title_company,1,0.8203656319,0.8564830549,True,True,True
+12,2k~608,2k,1030840,Mafia: Definitive Edition,50130,Mafia II (Classic),2020,title_company,1,0.4260839449,0.4266882057,False,False,True
+763,transhumandesign~608,transhumandesign,474220,Soldat 2,638490,Soldat,2020,title_company,1,0.759945958,0.6529357837,True,True,True
+565,pqube~609,pqube,1442650,White Day VR: The Courage Test,466130,White Day: A Labyrinth Named School,2020,title_company,1,0.001076503076,0.2133890229,False,False,True
+755,thqnordic~609,thqnordic,254370,Aquanox Deep Descent,39640,AquaNox 2: Revelation,2020,title_company,0,0.001984530779,0.3614873366,True,True,True
+230,bethesdasoftworks~609,bethesdasoftworks,1098291,DOOM Eternal: The Ancient Gods Expansion Pack,208200,DOOM 3,2020,title_company,1,0.001193366942,0.2246814097,False,False,True
+231,bethesdasoftworks~609,bethesdasoftworks,1098291,DOOM Eternal: The Ancient Gods Expansion Pack,379720,DOOM,2020,title_company,1,0.001923984302,0.2971517537,False,False,True
+232,bethesdasoftworks~609,bethesdasoftworks,1098291,DOOM Eternal: The Ancient Gods Expansion Pack,782330,DOOM Eternal,2020,title_company,1,0.00193819636,0.2939991696,False,False,True
+482,frictionalgames~609,frictionalgames,999220,Amnesia: Rebirth,57300,Amnesia: The Dark Descent,2020,title_company,0,0.001260328573,0.1637065233,True,True,True
+483,frictionalgames~609,frictionalgames,999220,Amnesia: Rebirth,239200,Amnesia: A Machine for Pigs,2020,title_company,0,0.001077109084,0.1249912429,True,True,True
+942,xd~609,xd,1030210,Torchlight III,200710,Torchlight II,2020,registry,0,0.001377233719,0.2206829135,True,True,True
+650,sigmateaminc~610,sigmateaminc,951530,Alien Shooter - Last Hope,33100,Alien Shooter,2020,registry,1,0.9566094201,0.9551557843,True,True,True
+651,sigmateaminc~610,sigmateaminc,951530,Alien Shooter - Last Hope,33110,Alien Shooter: Revisited,2020,registry,1,0.9711340675,0.968696148,True,True,True
+652,sigmateaminc~610,sigmateaminc,951530,Alien Shooter - Last Hope,33120,Alien Shooter 2: Reloaded,2020,registry,1,0.9719240987,0.9670440574,True,True,True
+653,sigmateaminc~610,sigmateaminc,951530,Alien Shooter - Last Hope,211010,Alien Shooter 2 Conscription,2020,registry,1,0.9279887347,0.918800082,True,True,True
+654,sigmateaminc~610,sigmateaminc,951530,Alien Shooter - Last Hope,541230,Alien Shooter TD,2020,registry,1,0.965239861,0.9600211247,True,True,True
+756,thqnordic~610,thqnordic,1154040,SpellForce 3 Fallen God,39540,SpellForce - Platinum Edition,2020,title_company,0,0.3904682543,0.2143183347,True,True,True
+472,electronicarts~611,electronicarts,1402320,Medal of Honor™: Above and Beyond,47790,Medal of Honor™,2020,title_company,0,0.1189379415,0.6031766089,True,False,True
+732,team17~611,team17,1186040,Worms Rumble,270910,Worms World Party Remastered,2020,registry,0,0.04911234684,0.2305264202,True,True,True
+733,team17~611,team17,1186040,Worms Rumble,327030,Worms W.M.D,2020,registry,0,0.1017621776,0.6239223297,True,False,True
+704,squareenix~611,squareenix,1295510,DRAGON QUEST® XI S: Echoes of an Elusive Age™ - Definitive Edition,574050,DRAGON QUEST HEROES™ II,2020,registry,1,0.4119111864,0.781278806,False,True,True
+705,squareenix~611,squareenix,1295510,DRAGON QUEST® XI S: Echoes of an Elusive Age™ - Definitive Edition,410850,DRAGON QUEST HEROES™ Slime Edition,2020,registry,0,0.328396015,0.7406376105,True,False,True
+201,bedtimedigitalgames~612,bedtimedigitalgames,1502260,Figment 2: Creed Valley - Prologue,493540,Figment,2021,title_company,0,0.2452935439,0.2359280489,True,True,True
+566,pqube~613,pqube,1425730,Gal*Gun Returns,511740,Gal*Gun: Double Peace,2021,registry,0,0.1338430309,0.2044696281,True,True,True
+13,2k~613,2k,330830,Tales from the Borderlands,49520,Borderlands 2,2021,registry,0,0.3079574684,0.4053871075,True,True,True
+14,2k~613,2k,330830,Tales from the Borderlands,261640,Borderlands: The Pre-Sequel,2021,registry,0,0.2943881918,0.3826343636,True,True,True
+15,2k~613,2k,330830,Tales from the Borderlands,397540,Borderlands 3,2021,registry,0,0.1557261218,0.2519131207,True,True,True
+511,koeitecmogamescoltd~613,koeitecmogamescoltd,1325200,Nioh 2 – The Complete Edition,485510,Nioh: Complete Edition,2021,title_company,0,0.1700603664,0.1992572337,True,True,True
+578,rebellion~613,rebellion,694280,Zombie Army 4: Dead War,301640,Zombie Army Trilogy,2021,registry,0,0.0948507279,0.1416745516,True,True,True
+734,team17~614,team17,1243830,Overcooked! All You Can Eat,448510,Overcooked,2021,registry,0,0.3347314912,0.2756344041,True,True,True
+735,team17~614,team17,1243830,Overcooked! All You Can Eat,728880,Overcooked! 2,2021,registry,0,0.3059522046,0.2557299798,True,True,True
+233,bethesdasoftworks~614,bethesdasoftworks,1098293,DOOM Eternal: The Ancient Gods - Part Two,208200,DOOM 3,2021,title_company,0,0.1854921042,0.2002550854,True,True,True
+234,bethesdasoftworks~614,bethesdasoftworks,1098293,DOOM Eternal: The Ancient Gods - Part Two,379720,DOOM,2021,title_company,0,0.2582527699,0.2698992008,True,True,True
+235,bethesdasoftworks~614,bethesdasoftworks,1098293,DOOM Eternal: The Ancient Gods - Part Two,782330,DOOM Eternal,2021,title_company,0,0.3007660232,0.247429672,True,True,True
+612,sega~614,sega,1259790,Puyo Puyo™ Tetris® 2,546050,Puyo Puyo™Tetris®,2021,registry,0,0.2849934801,0.319700685,True,True,True
+706,squareenix~615,squareenix,1113560,NieR Replicant™ ver.1.22474487139...,524220,NieR:Automata™,2021,registry,0,0.1112385018,0.1587293534,True,True,True
+613,sega~615,sega,885970,Total War: ROME REMASTERED,364360,Total War: WARHAMMER,2021,title_company,0,0.2061381388,0.2589969454,True,True,True
+614,sega~615,sega,885970,Total War: ROME REMASTERED,594570,Total War: WARHAMMER II,2021,title_company,0,0.2402639503,0.2897057751,True,True,True
+615,sega~615,sega,885970,Total War: ROME REMASTERED,712100,A Total War Saga: THRONES OF BRITANNIA,2021,title_company,0,0.1877519557,0.3053007888,True,True,True
+616,sega~615,sega,885970,Total War: ROME REMASTERED,779340,Total War: THREE KINGDOMS,2021,title_company,0,0.1608713363,0.222357955,True,True,True
+473,electronicarts~616,electronicarts,1328670,Mass Effect™ Legendary Edition,17460,Mass Effect (2007),2021,registry,1,0.9746285952,0.9673490171,True,True,True
+354,d3publisher~616,d3publisher,1497950,EARTH DEFENSE FORCE: WORLD BROTHERS,23530,Earth Defense Force: Insect Armageddon,2021,registry,1,0.9426745062,0.9616433271,True,True,True
+355,d3publisher~616,d3publisher,1497950,EARTH DEFENSE FORCE: WORLD BROTHERS,410320,EARTH DEFENSE FORCE 4.1 The Shadow of New Despair,2021,registry,1,0.893805821,0.9462601858,True,True,True
+290,capcom~616,capcom,1196590,Resident Evil Village,21690,Resident Evil 5,2021,registry,0,0.4102022399,0.2403985716,True,True,False
+291,capcom~616,capcom,1196590,Resident Evil Village,221040,Resident Evil 6,2021,registry,0,0.3999187345,0.2721514423,True,True,False
+292,capcom~616,capcom,1196590,Resident Evil Village,222480,Resident Evil Revelations,2021,registry,0,0.3664930961,0.2542901523,True,True,False
+293,capcom~616,capcom,1196590,Resident Evil Village,254700,Resident Evil 4 (2005),2021,registry,0,0.3983317986,0.2403985716,True,True,False
+294,capcom~616,capcom,1196590,Resident Evil Village,287290,Resident Evil Revelations 2,2021,registry,0,0.4039182816,0.2457818812,True,True,False
+295,capcom~616,capcom,1196590,Resident Evil Village,304240,Resident Evil,2021,registry,0,0.4061503705,0.2303497204,True,True,False
+296,capcom~616,capcom,1196590,Resident Evil Village,339340,Resident Evil 0,2021,registry,0,0.3891391264,0.2573524545,True,True,False
+297,capcom~616,capcom,1196590,Resident Evil Village,418370,Resident Evil 7 Biohazard,2021,registry,0,0.382102009,0.2519984676,True,True,False
+363,deepsilver~616,deepsilver,978300,Saints Row®: The Third™ Remastered,206420,Saints Row IV: Re-Elected,2021,registry,0,0.4706797756,0.4571079283,True,True,True
+364,deepsilver~616,deepsilver,978300,Saints Row®: The Third™ Remastered,301910,Saints Row: Gat out of Hell,2021,registry,1,0.9818003147,0.9707559224,True,True,True
+365,deepsilver~616,deepsilver,978300,Saints Row®: The Third™ Remastered,9480,Saints Row 2,2021,registry,1,0.9758979897,0.9681403912,True,True,True
+366,deepsilver~616,deepsilver,978300,Saints Row®: The Third™ Remastered,55230,Saints Row: The Third,2021,registry,1,0.9931608453,0.972042247,True,True,True
+139,arcsystemworks~617,arcsystemworks,1384160,GUILTY GEAR -STRIVE-,314030,Guilty Gear X2 #Reload,2021,registry,1,0.3932068522,0.8218145716,False,True,True
+140,arcsystemworks~617,arcsystemworks,1384160,GUILTY GEAR -STRIVE-,348550,GUILTY GEAR XX ACCENT CORE PLUS R,2021,registry,1,0.3381395314,0.8307429114,False,True,True
+141,arcsystemworks~617,arcsystemworks,1384160,GUILTY GEAR -STRIVE-,376300,GUILTY GEAR Xrd -SIGN-,2021,registry,1,0.4301931538,0.8218145716,False,True,True
+142,arcsystemworks~617,arcsystemworks,1384160,GUILTY GEAR -STRIVE-,437000,GUILTY GEAR 2 -OVERTURE-,2021,registry,1,0.2931898399,0.7960733632,False,True,True
+143,arcsystemworks~617,arcsystemworks,1384160,GUILTY GEAR -STRIVE-,520440,GUILTY GEAR Xrd REV 2,2021,registry,1,0.64703843,0.868872303,True,True,True
+322,cigames~617,cigames,1338770,Sniper Ghost Warrior Contracts 2,368070,Sniper Ghost Warrior 3,2021,registry,1,0.4727212851,0.8822146172,False,True,True
+323,cigames~617,cigames,1338770,Sniper Ghost Warrior Contracts 2,34830,Sniper: Ghost Warrior,2021,registry,1,0.4362456114,0.8807137012,False,True,True
+324,cigames~617,cigames,1338770,Sniper Ghost Warrior Contracts 2,34870,Sniper: Ghost Warrior 2,2021,registry,1,0.3687090817,0.8879499564,False,True,True
+439,devolverdigital~618,devolverdigital,1623420,Serious Sam: Kamikaze Attack!,41000,Serious Sam HD: The First Encounter,2021,registry,1,0.4331230154,0.3906875779,False,False,False
+440,devolverdigital~618,devolverdigital,1623420,Serious Sam: Kamikaze Attack!,41060,Serious Sam Classic: The Second Encounter,2021,registry,1,0.4504850897,0.3725021659,False,False,False
+441,devolverdigital~618,devolverdigital,1623420,Serious Sam: Kamikaze Attack!,41070,Serious Sam 3: BFE,2021,registry,1,0.4197018255,0.4262205114,False,False,False
+442,devolverdigital~618,devolverdigital,1623420,Serious Sam: Kamikaze Attack!,204340,Serious Sam II,2021,registry,1,0.4469720467,0.63737291,False,True,False
+443,devolverdigital~618,devolverdigital,1623420,Serious Sam: Kamikaze Attack!,227780,Serious Sam Classics: Revolution,2021,registry,1,0.4816191342,0.6595524391,False,True,False
+444,devolverdigital~618,devolverdigital,1623420,Serious Sam: Kamikaze Attack!,257420,Serious Sam 4,2021,registry,1,0.403165678,0.5830564806,False,True,False
+445,devolverdigital~618,devolverdigital,1623420,Serious Sam: Kamikaze Attack!,465240,Serious Sam VR: The Last Hope,2021,registry,1,0.5453196582,0.5296998384,True,True,False
+446,devolverdigital~618,devolverdigital,1623420,Serious Sam: Kamikaze Attack!,552450,Serious Sam VR: The First Encounter,2021,registry,1,0.4162903824,0.3868550962,False,False,False
+958,xseedgames~618,xseedgames,1236780,AKIBA'S TRIP: Hellbound & Debriefed,333980,AKIBA'S TRIP: Undead ＆ Undressed,2021,title_company,1,0.3859544363,0.4110034513,False,False,True
+707,squareenix~618,squareenix,1173780,FINAL FANTASY II,340170,FINAL FANTASY TYPE-0™ HD,2021,registry,1,0.3420500322,0.3364271428,False,False,True
+298,capcom~618,capcom,1277400,Monster Hunter Stories 2: Wings of Ruin,582010,Monster Hunter: World,2021,registry,1,0.5105574433,0.6605869246,True,True,False
+512,koeitecmogamescoltd~618,koeitecmogamescoltd,1591530,SAMURAI WARRIORS 5,348470,SAMURAI WARRIORS 4-II,2021,registry,0,0.3246529552,0.3185230065,True,True,True
+579,rebellion~618,rebellion,752480,Sniper Elite VR,3700,Sniper Elite,2021,registry,1,0.4798826095,0.5823728937,False,True,True
+580,rebellion~618,rebellion,752480,Sniper Elite VR,227100,Sniper Elite: Nazi Zombie Army,2021,registry,1,0.4631728189,0.5085536275,False,True,True
+581,rebellion~618,rebellion,752480,Sniper Elite VR,238090,Sniper Elite 3,2021,registry,1,0.4470899734,0.5723102324,False,True,True
+582,rebellion~618,rebellion,752480,Sniper Elite VR,312660,Sniper Elite 4,2021,registry,1,0.4485461845,0.5588427977,False,True,True
+583,rebellion~618,rebellion,752480,Sniper Elite VR,728740,Sniper Elite V2 Remastered,2021,registry,1,0.4020470831,0.4588767816,False,False,True
+708,squareenix~619,squareenix,1173770,FINAL FANTASY,340170,FINAL FANTASY TYPE-0™ HD,2021,registry,1,0.2024143472,0.3361464533,False,False,True
+527,konami~620,konami,1552550,Castlevania Advance Collection,234080,Castlevania: Lords of Shadow – Ultimate Edition,2021,registry,1,0.4361911727,0.4922072823,False,False,True
+528,konami~620,konami,1552550,Castlevania Advance Collection,239250,Castlevania: Lords of Shadow 2,2021,registry,1,0.4205668757,0.4506103845,False,False,True
+529,konami~620,konami,1552550,Castlevania Advance Collection,282530,Castlevania: Lords of Shadow – Mirror of Fate HD,2021,registry,0,0.4032501961,0.4107459682,True,True,True
+709,squareenix~620,squareenix,936790,Life is Strange: True Colors,554620,Life is Strange: Before the Storm,2021,registry,0,0.5769552624,0.6293919775,False,False,True
+710,squareenix~620,squareenix,1173800,FINAL FANTASY IV,340170,FINAL FANTASY TYPE-0™ HD,2021,registry,1,0.4188823978,0.4506167022,False,False,True
+711,squareenix~620,squareenix,936790,Life is Strange: True Colors,319630,Life is Strange - Episode 1,2021,registry,0,0.4884675604,0.4180361591,True,True,True
+617,sega~620,sega,1099410,A Total War Saga: TROY,364360,Total War: WARHAMMER,2021,title_company,0,0.5154204122,0.5514053034,False,False,True
+618,sega~620,sega,1099410,A Total War Saga: TROY,594570,Total War: WARHAMMER II,2021,title_company,0,0.5196881732,0.6102554569,False,False,True
+619,sega~620,sega,1099410,A Total War Saga: TROY,712100,A Total War Saga: THRONES OF BRITANNIA,2021,title_company,1,0.5129667738,0.5874679288,True,True,True
+620,sega~620,sega,1099410,A Total War Saga: TROY,779340,Total War: THREE KINGDOMS,2021,title_company,0,0.5668243731,0.5805176333,False,False,True
+539,milkstonestudios~621,milkstonestudios,1159560,Ziggurat 2,308420,Ziggurat,2021,title_company,1,0.002773714769,0.3846747722,False,False,True
+545,newbloodinteractive~621,newbloodinteractive,1465510,DUSK '82: ULTIMATE EDITION,519860,DUSK,2021,title_company,0,0.002353751075,0.3461952123,True,True,True
+553,ninjakiwi~622,ninjakiwi,1276390,Bloons TD Battles 2,306020,Bloons TD 5,2021,title_company,1,0.5199878298,0.5579385771,True,True,True
+554,ninjakiwi~622,ninjakiwi,1276390,Bloons TD Battles 2,444640,Bloons TD Battles,2021,title_company,0,0.406280743,0.4031926416,True,True,True
+712,squareenix~622,squareenix,1173810,FINAL FANTASY V,340170,FINAL FANTASY TYPE-0™ HD,2021,registry,1,0.4918603442,0.4468074572,False,False,True
+486,frogwares~622,frogwares,1137300,Sherlock Holmes Chapter One,350640,Sherlock Holmes: The Devil's Daughter,2021,registry,0,0.6828666983,0.6681233577,False,False,True
+513,koeitecmogamescoltd~623,koeitecmogamescoltd,1341200,DYNASTY WARRIORS 9 Empires,278080,DYNASTY WARRIORS 8: Xtreme Legends Complete Edition,2021,registry,0,0.3928336892,0.3581142586,True,True,True
+514,koeitecmogamescoltd~623,koeitecmogamescoltd,1341200,DYNASTY WARRIORS 9 Empires,322520,DYNASTY WARRIORS 8 Empires,2021,registry,0,0.3016683117,0.3203420467,True,True,True
+515,koeitecmogamescoltd~623,koeitecmogamescoltd,1341200,DYNASTY WARRIORS 9 Empires,730310,DYNASTY WARRIORS 9,2021,registry,0,0.4461639131,0.4190375205,True,True,True
+447,devolverdigital~624,devolverdigital,1792250,Serious Sam: Siberian Mayhem,41000,Serious Sam HD: The First Encounter,2022,registry,1,0.2280513624,0.2272631949,False,False,False
+448,devolverdigital~624,devolverdigital,1792250,Serious Sam: Siberian Mayhem,41060,Serious Sam Classic: The Second Encounter,2022,registry,0,0.2304823074,0.2399153784,True,True,False
+449,devolverdigital~624,devolverdigital,1792250,Serious Sam: Siberian Mayhem,41070,Serious Sam 3: BFE,2022,registry,1,0.2407872714,0.2445205845,False,False,False
+450,devolverdigital~624,devolverdigital,1792250,Serious Sam: Siberian Mayhem,204340,Serious Sam II,2022,registry,1,0.2188691785,0.2370980028,False,False,False
+451,devolverdigital~624,devolverdigital,1792250,Serious Sam: Siberian Mayhem,227780,Serious Sam Classics: Revolution,2022,registry,0,0.1885285409,0.2042923404,True,True,False
+452,devolverdigital~624,devolverdigital,1792250,Serious Sam: Siberian Mayhem,257420,Serious Sam 4,2022,registry,0,0.2522718764,0.262554115,True,True,False
+453,devolverdigital~624,devolverdigital,1792250,Serious Sam: Siberian Mayhem,465240,Serious Sam VR: The Last Hope,2022,registry,1,0.2072845414,0.2139070571,False,False,False
+454,devolverdigital~624,devolverdigital,1792250,Serious Sam: Siberian Mayhem,552450,Serious Sam VR: The First Encounter,2022,registry,0,0.1780785822,0.1853968935,True,True,False
+299,capcom~624,capcom,1446780,MONSTER HUNTER RISE,582010,Monster Hunter: World,2022,registry,0,0.2339339616,0.2647148934,True,True,False
+713,squareenix~625,squareenix,1173820,FINAL FANTASY VI,340170,FINAL FANTASY TYPE-0™ HD,2022,registry,0,0.1524368528,0.3133519544,True,True,True
+714,squareenix~625,squareenix,1265920,Life is Strange Remastered,554620,Life is Strange: Before the Storm,2022,registry,0,0.2324932685,0.5074562717,True,False,True
+715,squareenix~625,squareenix,1265920,Life is Strange Remastered,319630,Life is Strange - Episode 1,2022,registry,0,0.1808287029,0.3586768385,True,True,True
+621,sega~625,sega,1142710,Total War: WARHAMMER III,364360,Total War: WARHAMMER,2022,registry,0,0.152582869,0.2504737197,True,True,True
+622,sega~625,sega,1142710,Total War: WARHAMMER III,594570,Total War: WARHAMMER II,2022,registry,0,0.1659906898,0.2657760857,True,True,True
+623,sega~625,sega,1142710,Total War: WARHAMMER III,712100,A Total War Saga: THRONES OF BRITANNIA,2022,title_company,0,0.1585510569,0.2344348978,True,True,True
+624,sega~625,sega,1142710,Total War: WARHAMMER III,779340,Total War: THREE KINGDOMS,2022,title_company,0,0.310756801,0.7385136576,True,False,True
+455,devolverdigital~626,devolverdigital,1036890,Shadow Warrior 3: Definitive Edition,233130,Shadow Warrior,2022,registry,1,0.4392545604,0.2998795677,False,False,False
+456,devolverdigital~626,devolverdigital,1036890,Shadow Warrior 3: Definitive Edition,324800,Shadow Warrior 2,2022,registry,1,0.4737491949,0.2934565142,False,False,False
+457,devolverdigital~626,devolverdigital,1036890,Shadow Warrior 3: Definitive Edition,225160,Shadow Warrior Classic Redux,2022,registry,1,0.4412511484,0.3424633739,False,False,False
+757,thqnordic~626,thqnordic,900040,ELEX II,411300,ELEX,2022,title_company,0,0.3564051759,0.3246009007,True,True,True
+236,bethesdasoftworks~627,bethesdasoftworks,1812410,The Elder Scrolls Adventures: Redguard,306130,The Elder Scrolls® Online,2022,registry,0,0.3792298748,0.3553447848,True,True,True
+237,bethesdasoftworks~627,bethesdasoftworks,1873030,Wolfenstein: Enemy Territory,2270,Wolfenstein 3D,2022,title_company,1,0.3080540114,0.3585481422,False,False,True
+238,bethesdasoftworks~627,bethesdasoftworks,1873030,Wolfenstein: Enemy Territory,201810,Wolfenstein: The New Order,2022,title_company,0,0.3144190529,0.2741975194,True,True,True
+239,bethesdasoftworks~627,bethesdasoftworks,1873030,Wolfenstein: Enemy Territory,350080,Wolfenstein: The Old Blood,2022,title_company,0,0.3089557818,0.2647071378,True,True,True
+240,bethesdasoftworks~627,bethesdasoftworks,1873030,Wolfenstein: Enemy Territory,612880,Wolfenstein II: The New Colossus,2022,title_company,1,0.401443257,0.3367848358,False,False,True
+929,warnerbros~627,warnerbros,920210,LEGO® Star Wars™: The Skywalker Saga,438640,LEGO® STAR WARS™: The Force Awakens,2022,registry,0,0.262658104,0.3168584987,True,True,True
+584,rebellion~628,rebellion,1029690,Sniper Elite 5,3700,Sniper Elite,2022,registry,1,0.4476986542,0.4763896086,False,False,True
+585,rebellion~628,rebellion,1029690,Sniper Elite 5,227100,Sniper Elite: Nazi Zombie Army,2022,registry,0,0.4341806848,0.3315703015,True,True,True
+586,rebellion~628,rebellion,1029690,Sniper Elite 5,238090,Sniper Elite 3,2022,registry,1,0.4434977829,0.3669678661,False,False,True
+587,rebellion~628,rebellion,1029690,Sniper Elite 5,312660,Sniper Elite 4,2022,registry,1,0.4615662567,0.3505581944,False,False,True
+588,rebellion~628,rebellion,1029690,Sniper Elite 5,728740,Sniper Elite V2 Remastered,2022,registry,1,0.4256129688,0.4125270249,False,False,True
+589,rebellion~628,rebellion,1029690,Sniper Elite 5,752480,Sniper Elite VR,2022,registry,0,0.4576676329,0.3394555434,True,True,True
+176,bandainamcoentertainment~629,bandainamcoentertainment,1665130,PAC-MAN MUSEUM+,236450,PAC-MAN™ Championship Edition DX+,2022,title_company,1,0.1325700723,0.2963907679,False,False,False
+177,bandainamcoentertainment~629,bandainamcoentertainment,1665130,PAC-MAN MUSEUM+,455400,PAC-MAN 256,2022,title_company,1,0.1748237362,0.4140877145,False,False,False
+655,sigmateaminc~629,sigmateaminc,2013300,Alien Shooter 2 - New Era,33100,Alien Shooter,2022,registry,0,0.1681941048,0.4735919657,True,True,True
+656,sigmateaminc~629,sigmateaminc,2013300,Alien Shooter 2 - New Era,33110,Alien Shooter: Revisited,2022,registry,0,0.1313239948,0.3914129608,True,True,True
+657,sigmateaminc~629,sigmateaminc,2013300,Alien Shooter 2 - New Era,33120,Alien Shooter 2: Reloaded,2022,registry,0,0.1319573231,0.3199814067,True,True,True
+658,sigmateaminc~629,sigmateaminc,2013300,Alien Shooter 2 - New Era,211010,Alien Shooter 2 Conscription,2022,registry,1,0.1196247977,0.3146021855,False,False,True
+659,sigmateaminc~629,sigmateaminc,2013300,Alien Shooter 2 - New Era,541230,Alien Shooter TD,2022,registry,1,0.1621055159,0.4528775878,False,False,True
+117,aerosoftgmbh~629,aerosoftgmbh,1065520,Autobahn Police Simulator 3,348510,Autobahn Police Simulator,2022,title_company,0,0.1486764967,0.3468487817,True,True,True
+716,squareenix~629,squareenix,1462040,FINAL FANTASY VII REMAKE INTERGRADE,340170,FINAL FANTASY TYPE-0™ HD,2022,registry,0,0.1170304481,0.3004588792,True,True,True
+300,capcom~629,capcom,1836450,Monster Hunter Rise: Sunbreak Demo,582010,Monster Hunter: World,2022,title_company,0,0.1223550455,0.3268749451,True,True,False
+625,sega~629,sega,1794960,Sonic Origins,637100,Sonic Forces,2022,registry,1,0.1544852643,0.3961802967,False,False,True
+626,sega~629,sega,1794960,Sonic Origins,71340,Sonic Generations Collection,2022,registry,0,0.1082370587,0.2593725382,True,True,True
+627,sega~629,sega,1794960,Sonic Origins,213610,Sonic Adventure 2,2022,registry,0,0.09565487312,0.2495348066,True,True,True
+736,terribleposturegames~629,terribleposturegames,1931240,MOTHERGUNSHIP: FORGE,574090,MOTHERGUNSHIP,2022,title_company,0,0.1376127561,0.2899611854,True,True,True
+178,bandainamcoentertainment~631,bandainamcoentertainment,1859470,PAC-MAN WORLD Re-PAC,236450,PAC-MAN™ Championship Edition DX+,2022,title_company,0,0.2503634955,0.2768257672,True,True,False
+179,bandainamcoentertainment~631,bandainamcoentertainment,1859470,PAC-MAN WORLD Re-PAC,455400,PAC-MAN 256,2022,title_company,0,0.2270674006,0.2574014111,True,True,False
+503,hypetraindigital~631,hypetraindigital,1986760,Police Stories: The Academy,539470,Police Stories,2022,title_company,1,0.3881066572,0.4996189423,False,False,True
+241,bethesdasoftworks~631,bethesdasoftworks,611500,Quake Champions,2200,Quake III Arena,2022,title_company,1,0.3809107928,0.4175749155,False,False,True
+242,bethesdasoftworks~631,bethesdasoftworks,611500,Quake Champions,2310,Quake,2022,title_company,1,0.6137714906,0.665536581,True,True,True
+243,bethesdasoftworks~631,bethesdasoftworks,611500,Quake Champions,2320,Quake II,2022,title_company,1,0.4254569835,0.4285316317,False,False,True
+244,bethesdasoftworks~631,bethesdasoftworks,611500,Quake Champions,2210,Quake 4,2022,title_company,1,0.4542056771,0.4804192636,False,False,True
+561,playwaysa~632,playwaysa,1463010,Tank Mechanic Simulator VR,407130,Tank Mechanic Simulator,2022,title_company,0,0.5833635331,0.5934648291,False,False,True
+180,bandainamcoentertainment~633,bandainamcoentertainment,1276760,DRAGON BALL: THE BREAKERS,323470,DRAGON BALL XENOVERSE,2022,registry,1,0.2397450646,0.2683344956,False,False,False
+181,bandainamcoentertainment~633,bandainamcoentertainment,1276760,DRAGON BALL: THE BREAKERS,454650,DRAGON BALL XENOVERSE 2,2022,registry,1,0.2302179079,0.2442593749,False,False,False
+182,bandainamcoentertainment~633,bandainamcoentertainment,1276760,DRAGON BALL: THE BREAKERS,678950,DRAGON BALL FighterZ,2022,registry,1,0.255923614,0.2742265829,False,False,False
+479,focusentertainment~633,focusentertainment,1182900,A Plague Tale: Requiem,752590,A Plague Tale: Innocence,2022,title_company,1,0.2465756545,0.3097204937,False,False,True
+63,activision~633,activision,1378990,Crash Bandicoot™ 4: It’s About Time,731490,Crash Bandicoot™ N. Sane Trilogy,2022,registry,1,0.2353164174,0.275405603,False,False,False
+64,activision~633,activision,1938090,Call of Duty®,10090,Call of Duty: World at War,2022,title_company,1,0.2558647963,0.3275284766,False,False,False
+65,activision~633,activision,1938090,Call of Duty®,42700,Call of Duty®: Black Ops,2022,title_company,1,0.2396687831,0.2834388521,False,False,False
+66,activision~633,activision,1938090,Call of Duty®,202970,Call of Duty®: Black Ops II,2022,title_company,1,0.2259826456,0.2747557497,False,False,False
+67,activision~633,activision,1938090,Call of Duty®,311210,Call of Duty®: Black Ops III,2022,title_company,1,0.2719168447,0.2629499221,False,False,False
+68,activision~633,activision,3595230,Call of Duty®: Modern Warfare® II,7940,Call of Duty® 4: Modern Warfare® (2007),2022,title_company,1,0.2139458225,0.2704630335,False,False,False
+69,activision~633,activision,3595230,Call of Duty®: Modern Warfare® II,10180,Call of Duty®: Modern Warfare® 2 (2009),2022,title_company,1,0.2353584739,0.2876113923,False,False,False
+70,activision~633,activision,3595230,Call of Duty®: Modern Warfare® II,209160,Call of Duty®: Ghosts,2022,title_company,1,0.1931917805,0.2785623688,False,False,False
+71,activision~633,activision,3595230,Call of Duty®: Modern Warfare® II,292730,Call of Duty®: Infinite Warfare,2022,title_company,1,0.2255611891,0.2644798058,False,False,False
+72,activision~633,activision,1938090,Call of Duty®,2640,Call of Duty: United Offensive,2022,title_company,1,0.2411264978,0.2766273904,False,False,False
+73,activision~633,activision,1938090,Call of Duty®,209650,Call of Duty®: Advanced Warfare - Gold Edition,2022,title_company,1,0.2019944785,0.2785019009,False,False,False
+74,activision~633,activision,1938090,Call of Duty®,393080,Call of Duty®: Modern Warfare® Remastered (2017),2022,title_company,1,0.2483464861,0.2826794497,False,False,False
+75,activision~633,activision,1938090,Call of Duty®,476600,Call of Duty®: WWII,2022,title_company,1,0.2505422287,0.2644798058,False,False,False
+717,squareenix~633,squareenix,1776380,STAR OCEAN THE DIVINE FORCE,609150,STAR OCEAN™ - THE LAST HOPE -™ 4K & Full HD Remaster,2022,title_company,1,0.2723491789,0.3050920027,False,False,True
+76,activision~634,activision,1962663,Call of Duty®: Warzone™,7940,Call of Duty® 4: Modern Warfare® (2007),2022,title_company,1,0.473096355,0.4333952668,False,False,False
+77,activision~634,activision,1962663,Call of Duty®: Warzone™,10180,Call of Duty®: Modern Warfare® 2 (2009),2022,title_company,1,0.4509966003,0.4750567533,False,False,False
+78,activision~634,activision,1962663,Call of Duty®: Warzone™,209160,Call of Duty®: Ghosts,2022,title_company,1,0.4813687188,0.427353614,False,False,False
+79,activision~634,activision,1962663,Call of Duty®: Warzone™,292730,Call of Duty®: Infinite Warfare,2022,title_company,1,0.5089474527,0.4533768653,True,False,False
+80,activision~634,activision,1962663,Call of Duty®: Warzone™,2640,Call of Duty: United Offensive,2022,title_company,1,0.4759213593,0.4681699583,False,False,False
+81,activision~634,activision,1962663,Call of Duty®: Warzone™,10090,Call of Duty: World at War,2022,title_company,1,0.5080707018,0.5237011678,True,True,False
+82,activision~634,activision,1962663,Call of Duty®: Warzone™,42700,Call of Duty®: Black Ops,2022,title_company,1,0.4944960309,0.4721616032,False,False,False
+83,activision~634,activision,1962663,Call of Duty®: Warzone™,202970,Call of Duty®: Black Ops II,2022,title_company,1,0.4846754344,0.4352751555,False,False,False
+84,activision~634,activision,1962663,Call of Duty®: Warzone™,209650,Call of Duty®: Advanced Warfare - Gold Edition,2022,title_company,1,0.4888680859,0.4450773984,False,False,False
+85,activision~634,activision,1962663,Call of Duty®: Warzone™,311210,Call of Duty®: Black Ops III,2022,title_company,1,0.5613900795,0.5859318319,True,True,False
+86,activision~634,activision,1962663,Call of Duty®: Warzone™,393080,Call of Duty®: Modern Warfare® Remastered (2017),2022,title_company,1,0.5266456365,0.4567945448,True,False,False
+87,activision~634,activision,1962663,Call of Duty®: Warzone™,476600,Call of Duty®: WWII,2022,title_company,1,0.5511041,0.4757940271,True,False,False
+518,komodo~634,komodo,2089350,Hatsune Miku Logic Paint S,707300,Hatsune Miku VR,2022,registry,1,0.7555816078,0.7865264065,True,True,True
+628,sega~634,sega,1237320,Sonic Frontiers,637100,Sonic Forces,2022,registry,1,0.5493025576,0.5544336633,True,True,True
+629,sega~634,sega,1237320,Sonic Frontiers,71340,Sonic Generations Collection,2022,registry,1,0.5279704269,0.553295559,True,True,True
+630,sega~634,sega,1237320,Sonic Frontiers,213610,Sonic Adventure 2,2022,registry,1,0.5658763644,0.5635439465,True,True,True
+866,ubisoft~635,ubisoft,2208920,Assassin's Creed Valhalla,15100,Assassin's Creed™: Director's Cut Edition,2022,registry,1,0.1605024566,0.2892630396,False,False,False
+867,ubisoft~635,ubisoft,2208920,Assassin's Creed Valhalla,33230,Assassin's Creed 2,2022,registry,1,0.1420837588,0.3034965112,False,False,False
+868,ubisoft~635,ubisoft,2208920,Assassin's Creed Valhalla,48190,Assassin’s Creed® Brotherhood,2022,registry,1,0.1585626084,0.3183513783,False,False,False
+869,ubisoft~635,ubisoft,2208920,Assassin's Creed Valhalla,201870,Assassin's Creed® Revelations,2022,registry,1,0.1250389133,0.3057155667,False,False,False
+870,ubisoft~635,ubisoft,2208920,Assassin's Creed Valhalla,277590,Assassin's Creed Freedom Cry,2022,registry,1,0.13930257,0.2888220461,False,False,False
+871,ubisoft~635,ubisoft,2208920,Assassin's Creed Valhalla,582160,Assassin's Creed® Origins,2022,registry,1,0.1563856428,0.3037296333,False,False,False
+872,ubisoft~635,ubisoft,2208920,Assassin's Creed Valhalla,260210,Assassin’s Creed® Liberation HD,2022,registry,1,0.2831664609,0.6439931409,False,True,False
+873,ubisoft~635,ubisoft,2208920,Assassin's Creed Valhalla,289650,Assassin's Creed® Unity,2022,registry,1,0.1719234147,0.323234665,False,False,False
+874,ubisoft~635,ubisoft,2208920,Assassin's Creed Valhalla,311560,Assassin’s Creed® Rogue,2022,registry,1,0.1472724968,0.2869910135,False,False,False
+875,ubisoft~635,ubisoft,2208920,Assassin's Creed Valhalla,354380,Assassin’s Creed® Chronicles: China,2022,registry,1,0.2243088507,0.4083033661,False,False,False
+876,ubisoft~635,ubisoft,2208920,Assassin's Creed Valhalla,359610,Assassin’s Creed® Chronicles: India,2022,registry,1,0.1995453599,0.5808967363,False,True,False
+877,ubisoft~635,ubisoft,2208920,Assassin's Creed Valhalla,368500,Assassin's Creed® Syndicate,2022,registry,1,0.1591341395,0.2870281952,False,False,False
+474,electronicarts~636,electronicarts,1693980,Dead Space,17470,Dead Space (2008),2023,registry,0,0.1662714055,0.1875601678,True,True,True
+475,electronicarts~636,electronicarts,1693980,Dead Space,47780,Dead Space™ 2,2023,registry,0,0.1809680073,0.1807029375,True,True,True
+183,bandainamcoentertainment~636,bandainamcoentertainment,814000,ONE PIECE ODYSSEY,331600,One Piece Pirate Warriors 3,2023,registry,1,0.2311321188,0.1887863393,False,False,False
+184,bandainamcoentertainment~636,bandainamcoentertainment,814000,ONE PIECE ODYSSEY,425220,One Piece Burning Blood,2023,registry,1,0.2223796132,0.2221169071,False,False,False
+185,bandainamcoentertainment~636,bandainamcoentertainment,814000,ONE PIECE ODYSSEY,755500,ONE PIECE World Seeker,2023,registry,1,0.1750319885,0.1613772917,False,False,False
+878,ubisoft~636,ubisoft,2231380,Tom Clancy's Ghost Recon® Breakpoint,212630,Tom Clancy's Ghost Recon: Future Soldier™,2023,registry,1,0.1958763683,0.1925554704,False,False,False
+879,ubisoft~636,ubisoft,2231380,Tom Clancy's Ghost Recon® Breakpoint,460930,Tom Clancy's Ghost Recon® Wildlands,2023,registry,1,0.2437376508,0.2346837916,False,False,False
+880,ubisoft~636,ubisoft,2221490,Tom Clancy’s The Division® 2,13560,Tom Clancy's Splinter Cell®,2023,title_company,1,0.228808625,0.218115443,False,False,False
+881,ubisoft~636,ubisoft,2221490,Tom Clancy’s The Division® 2,13540,Tom Clancy's Rainbow Six® Vegas,2023,title_company,1,0.1831311823,0.1759278432,False,False,False
+882,ubisoft~636,ubisoft,2221490,Tom Clancy’s The Division® 2,13570,Tom Clancy's Splinter Cell Chaos Theory®,2023,title_company,1,0.229784132,0.2423519598,False,False,False
+883,ubisoft~636,ubisoft,2221490,Tom Clancy’s The Division® 2,13580,Tom Clancy's Splinter Cell Double Agent®,2023,title_company,1,0.2434823673,0.3172357269,False,False,False
+884,ubisoft~636,ubisoft,2221490,Tom Clancy’s The Division® 2,15120,Tom Clancy's Rainbow Six® Vegas 2,2023,title_company,1,0.1629111597,0.1889780071,False,False,False
+885,ubisoft~636,ubisoft,2221490,Tom Clancy’s The Division® 2,15300,Tom Clancy's Ghost Recon®,2023,title_company,1,0.1838476798,0.194805938,False,False,False
+886,ubisoft~636,ubisoft,2221490,Tom Clancy’s The Division® 2,19830,Tom Clancy's Rainbow Six® 3 Gold,2023,title_company,1,0.1996360836,0.1785483562,False,False,False
+887,ubisoft~636,ubisoft,2221490,Tom Clancy’s The Division® 2,33220,Tom Clancy's Splinter Cell Conviction™,2023,title_company,1,0.2110497494,0.1920164144,False,False,False
+888,ubisoft~636,ubisoft,2221490,Tom Clancy’s The Division® 2,235600,Tom Clancy’s Splinter Cell Blacklist,2023,title_company,1,0.2403457854,0.2018317049,False,False,False
+889,ubisoft~636,ubisoft,2221490,Tom Clancy’s The Division® 2,359550,Tom Clancy's Rainbow Six Siege,2023,title_company,1,0.2357065674,0.2084739726,False,False,False
+890,ubisoft~636,ubisoft,2221490,Tom Clancy’s The Division® 2,365590,Tom Clancy’s The Division™,2023,title_company,1,0.2224213105,0.2038567923,False,False,False
+891,ubisoft~636,ubisoft,2239550,Watch Dogs®: Legion,243470,Watch_Dogs™,2023,title_company,1,0.217271499,0.1855559092,False,False,False
+892,ubisoft~636,ubisoft,2239550,Watch Dogs®: Legion,447040,Watch_Dogs® 2,2023,title_company,1,0.2240622594,0.1936499093,False,False,False
+591,rockstargames~636,rockstargames,1546970,Grand Theft Auto III – The Definitive Edition,12210,Grand Theft Auto IV: The Complete Edition,2023,registry,0,0.2435537667,0.234401463,True,True,True
+567,pqube~637,pqube,2078040,White Day 2: The Flower That Tells Lies - Complete Edition,466130,White Day: A Labyrinth Named School,2023,title_company,1,0.1449249339,0.1957231949,False,False,True
+590,relicentertainment~637,relicentertainment,1677280,Company of Heroes 3,228200,Company of Heroes,2023,title_company,0,0.184901462,0.2101839185,True,True,True
+758,thqnordic~637,thqnordic,1581770,SpellForce: Conquest of Eo,39540,SpellForce - Platinum Edition,2023,title_company,1,0.191168453,0.2418697072,False,False,True
+631,sega~637,sega,2055290,Sonic Colors: Ultimate,71340,Sonic Generations Collection,2023,registry,0,0.1536021644,0.223656614,True,True,True
+632,sega~637,sega,2055290,Sonic Colors: Ultimate,213610,Sonic Adventure 2,2023,registry,0,0.1572106045,0.2292184608,True,True,True
+633,sega~637,sega,2055290,Sonic Colors: Ultimate,637100,Sonic Forces,2023,registry,0,0.1506343887,0.2183093125,True,True,True
+202,bedtimedigitalgames~638,bedtimedigitalgames,1085220,Figment 2: Creed Valley,493540,Figment,2023,title_company,1,0.08450311698,0.1083507337,False,False,True
+88,activision~638,activision,1985810,Call of Duty®: Black Ops Cold War,10090,Call of Duty: World at War,2023,registry,0,0.2966750213,0.2153300048,True,True,False
+89,activision~638,activision,1985810,Call of Duty®: Black Ops Cold War,42700,Call of Duty®: Black Ops,2023,registry,0,0.3007411097,0.1893610083,True,True,False
+90,activision~638,activision,1985810,Call of Duty®: Black Ops Cold War,202970,Call of Duty®: Black Ops II,2023,registry,0,0.3121917069,0.1813907531,True,True,False
+91,activision~638,activision,1985810,Call of Duty®: Black Ops Cold War,311210,Call of Duty®: Black Ops III,2023,registry,0,0.2831376624,0.2062866454,True,True,False
+92,activision~638,activision,1985820,Call of Duty®: Vanguard,209650,Call of Duty®: Advanced Warfare - Gold Edition,2023,registry,1,0.2501136282,0.1958365362,False,False,False
+93,activision~638,activision,1985820,Call of Duty®: Vanguard,476600,Call of Duty®: WWII,2023,registry,1,0.2561776309,0.18301662,False,False,False
+94,activision~638,activision,2000950,Call of Duty®: Modern Warfare®,2620,Call of Duty® (2003),2023,registry,1,0.02608660921,0.1155681795,False,False,False
+95,activision~638,activision,2000950,Call of Duty®: Modern Warfare®,2630,Call of Duty® 2,2023,registry,1,0.02476958893,0.1155681795,False,False,False
+96,activision~638,activision,2000950,Call of Duty®: Modern Warfare®,7940,Call of Duty® 4: Modern Warfare® (2007),2023,registry,0,0.2930186483,0.1979439322,True,True,False
+97,activision~638,activision,2000950,Call of Duty®: Modern Warfare®,10180,Call of Duty®: Modern Warfare® 2 (2009),2023,registry,0,0.3041162352,0.2204043563,True,True,False
+98,activision~638,activision,2000950,Call of Duty®: Modern Warfare®,209160,Call of Duty®: Ghosts,2023,registry,0,0.2992899616,0.1827613854,True,True,False
+99,activision~638,activision,2000950,Call of Duty®: Modern Warfare®,292730,Call of Duty®: Infinite Warfare,2023,registry,1,0.2471149455,0.1865727395,False,False,False
+100,activision~638,activision,1985810,Call of Duty®: Black Ops Cold War,2640,Call of Duty: United Offensive,2023,registry,1,0.2222721497,0.1929485474,False,False,False
+101,activision~638,activision,1985810,Call of Duty®: Black Ops Cold War,393080,Call of Duty®: Modern Warfare® Remastered (2017),2023,registry,0,0.2943551396,0.2149363675,True,True,False
+301,capcom~638,capcom,2050650,Resident Evil 4,21690,Resident Evil 5,2023,registry,1,0.2736140652,0.2491656241,False,False,False
+302,capcom~638,capcom,2050650,Resident Evil 4,221040,Resident Evil 6,2023,registry,1,0.2698465569,0.2133578146,False,False,False
+303,capcom~638,capcom,2050650,Resident Evil 4,222480,Resident Evil Revelations,2023,registry,1,0.264272764,0.2331218221,False,False,False
+304,capcom~638,capcom,2050650,Resident Evil 4,254700,Resident Evil 4 (2005),2023,registry,0,0.3031070831,0.2364180111,True,True,False
+305,capcom~638,capcom,2050650,Resident Evil 4,287290,Resident Evil Revelations 2,2023,registry,1,0.2769748724,0.2150744259,False,False,False
+306,capcom~638,capcom,2050650,Resident Evil 4,304240,Resident Evil,2023,registry,1,0.2625856663,0.2263581124,False,False,False
+307,capcom~638,capcom,2050650,Resident Evil 4,339340,Resident Evil 0,2023,registry,1,0.253471651,0.2225824721,False,False,False
+308,capcom~638,capcom,2050650,Resident Evil 4,418370,Resident Evil 7 Biohazard,2023,registry,1,0.2401533638,0.2192076546,False,False,False
+22,505games~638,505games,1770050,Total Tank Generals,674500,Total Tank Simulator,2023,title_company,0,0.2927894529,0.2202406278,True,True,True
+546,newbloodinteractive~639,newbloodinteractive,2320910,AMID EVIL VR,673130,AMID EVIL,2023,title_company,0,0.2642196541,0.1854172201,True,True,True
+309,capcom~639,capcom,1798010,Mega Man Battle Network Legacy Collection Vol. 1,363440,Mega Man Legacy Collection,2023,registry,1,0.2389770889,0.2177685476,False,False,False
+310,capcom~639,capcom,1798010,Mega Man Battle Network Legacy Collection Vol. 1,742300,Mega Man 11,2023,registry,1,0.2324054755,0.1812444976,False,False,False
+516,koeitecmogamescoltd~639,koeitecmogamescoltd,601050,Attack on Titan 2 - A.O.T.2,449800,Attack on Titan / A.O.T. Wings of Freedom,2023,title_company,1,0.4056873842,0.3991395209,False,False,True
+487,frogwares~639,frogwares,1949030,Sherlock Holmes The Awakened,350640,Sherlock Holmes: The Devil's Daughter,2023,registry,0,0.3010283574,0.2437225352,True,True,True
+476,electronicarts~640,electronicarts,2362420,Mass Effect 2 (2010) Edition,17460,Mass Effect (2007),2023,title_company,0,0.5535078133,0.3515568941,False,True,True
+893,ubisoft~640,ubisoft,2369390,Far Cry® 6,13520,Far Cry®,2023,registry,0,0.421249621,0.2529043786,True,True,False
+894,ubisoft~640,ubisoft,2369390,Far Cry® 6,19900,Far Cry® 2,2023,registry,0,0.3788689593,0.264650094,True,True,False
+895,ubisoft~640,ubisoft,2369390,Far Cry® 6,220240,Far Cry 3,2023,registry,0,0.405719796,0.301997857,True,True,False
+896,ubisoft~640,ubisoft,2369390,Far Cry® 6,233270,Far Cry 3 - Blood Dragon,2023,registry,1,0.405441697,0.2068511278,False,False,False
+897,ubisoft~640,ubisoft,2369390,Far Cry® 6,298110,Far Cry® 4,2023,registry,0,0.3717521602,0.2217797071,True,True,False
+898,ubisoft~640,ubisoft,2369390,Far Cry® 6,371660,Far Cry® Primal,2023,registry,0,0.3580984471,0.2020751589,True,True,False
+899,ubisoft~640,ubisoft,2369390,Far Cry® 6,552520,Far Cry® 5,2023,registry,0,0.4126329967,0.263304406,True,True,False
+541,nacon~640,nacon,1924170,TT Isle Of Man: Ride on the Edge 3,626610,TT Isle of Man: Ride on the Edge,2023,title_company,0,0.3912652249,0.2519552018,True,True,True
+562,playwaysa~640,playwaysa,2272420,Thief Simulator 2: Prologue,704850,Thief Simulator,2023,title_company,0,0.3326363884,0.2408507304,True,True,True
+759,thqnordic~640,thqnordic,1938800,Alone in the Dark Prologue,259170,Alone in the Dark (2008),2023,title_company,1,0.5083598411,0.2804574129,True,False,True
+943,xd~640,xd,1974050,Torchlight: Infinite,200710,Torchlight II,2023,title_company,0,0.3949510844,0.2139816247,True,True,True
+900,ubisoft~641,ubisoft,2379390,Tom Clancy’s Rainbow Six® Extraction,13540,Tom Clancy's Rainbow Six® Vegas,2023,registry,0,0.130768064,0.1749116151,True,True,False
+901,ubisoft~641,ubisoft,2379390,Tom Clancy’s Rainbow Six® Extraction,15120,Tom Clancy's Rainbow Six® Vegas 2,2023,registry,0,0.1218387585,0.1738758182,True,True,False
+902,ubisoft~641,ubisoft,2379390,Tom Clancy’s Rainbow Six® Extraction,359550,Tom Clancy's Rainbow Six Siege,2023,registry,1,0.1477583065,0.2458461092,False,False,False
+903,ubisoft~641,ubisoft,2379390,Tom Clancy’s Rainbow Six® Extraction,19830,Tom Clancy's Rainbow Six® 3 Gold,2023,registry,0,0.1177633101,0.1749116151,True,True,False
+904,ubisoft~641,ubisoft,2379390,Tom Clancy’s Rainbow Six® Extraction,15300,Tom Clancy's Ghost Recon®,2023,title_company,0,0.1210803069,0.2063658296,True,True,False
+905,ubisoft~641,ubisoft,2379390,Tom Clancy’s Rainbow Six® Extraction,365590,Tom Clancy’s The Division™,2023,title_company,1,0.1218546282,0.2144227643,False,False,False
+311,capcom~641,capcom,1364780,Street Fighter™ 6,586200,Street Fighter 30th Anniversary Collection,2023,registry,0,0.08740374099,0.1924895969,True,True,False
+484,frictionalgames~641,frictionalgames,1944430,Amnesia: The Bunker,57300,Amnesia: The Dark Descent,2023,title_company,1,0.4273956217,0.8377631777,False,True,True
+485,frictionalgames~641,frictionalgames,1944430,Amnesia: The Bunker,239200,Amnesia: A Machine for Pigs,2023,title_company,1,0.4487097632,0.8429779915,False,True,True
+147,awesomegamesstudio~642,awesomegamesstudio,2163330,Yet Another Zombie Survivors,674750,Yet Another Zombie Defense HD,2023,title_company,0,0.2185204567,0.1344073655,True,True,True
+718,squareenix~642,squareenix,2021210,DRAGON QUEST TREASURES,574050,DRAGON QUEST HEROES™ II,2023,registry,1,0.5998369637,0.7722677486,True,True,True
+719,squareenix~642,squareenix,2021210,DRAGON QUEST TREASURES,410850,DRAGON QUEST HEROES™ Slime Edition,2023,registry,0,0.3312476255,0.3445352778,True,True,True
+119,arcgames~642,arcgames,1282100,REMNANT II®,617290,Remnant: From the Ashes,2023,title_company,0,0.2857607555,0.2072872533,True,True,True
+186,bandainamcoentertainment~643,bandainamcoentertainment,2371630,Sword Art Online: Integral Factor,607890,Sword Art Online: Hollow Realization Deluxe Edition,2023,title_company,0,0.6272620113,0.639545835,False,False,False
+187,bandainamcoentertainment~643,bandainamcoentertainment,2371630,Sword Art Online: Integral Factor,626690,Sword Art Online: Fatal Bullet,2023,title_company,1,0.4716964693,0.2761082676,False,False,False
+16,2k~643,2k,729040,Borderlands Game of the Year Enhanced,49520,Borderlands 2,2023,registry,0,0.4053793986,0.2514791303,True,True,True
+17,2k~643,2k,729040,Borderlands Game of the Year Enhanced,397540,Borderlands 3,2023,registry,0,0.617223011,0.503556996,False,False,True
+18,2k~643,2k,729040,Borderlands Game of the Year Enhanced,261640,Borderlands: The Pre-Sequel,2023,registry,0,0.3590374346,0.1979536724,True,True,True
+367,deepsilver~643,deepsilver,742420,Saints Row,9480,Saints Row 2,2023,registry,0,0.497239966,0.4135336235,True,True,True
+368,deepsilver~643,deepsilver,742420,Saints Row,55230,Saints Row: The Third,2023,registry,0,0.4937626684,0.3212372586,True,True,True
+369,deepsilver~643,deepsilver,742420,Saints Row,206420,Saints Row IV: Re-Elected,2023,registry,0,0.6603631952,0.592268152,False,False,True
+370,deepsilver~643,deepsilver,742420,Saints Row,301910,Saints Row: Gat out of Hell,2023,registry,0,0.4247783587,0.2681419911,True,True,True
+188,bandainamcoentertainment~644,bandainamcoentertainment,1089090,ONE PIECE: PIRATE WARRIORS 4,331600,One Piece Pirate Warriors 3,2023,registry,0,0.6180474269,0.4187104247,False,True,False
+189,bandainamcoentertainment~644,bandainamcoentertainment,1089090,ONE PIECE: PIRATE WARRIORS 4,425220,One Piece Burning Blood,2023,registry,0,0.6273749103,0.46612238,False,True,False
+190,bandainamcoentertainment~644,bandainamcoentertainment,1089090,ONE PIECE: PIRATE WARRIORS 4,755500,ONE PIECE World Seeker,2023,registry,0,0.806919344,0.7280529552,False,False,False
+723,starbreezeentertainment~644,starbreezeentertainment,1272080,PAYDAY 3,24240,PAYDAY™ The Heist,2023,title_company,0,0.6190631699,0.5783479282,False,False,True
+724,starbreezeentertainment~644,starbreezeentertainment,1272080,PAYDAY 3,218620,PAYDAY 2,2023,title_company,0,0.4631762455,0.3329070087,True,True,True
+530,konami~644,konami,1913740,SUPER BOMBERMAN R 2,702700,Super Bomberman R,2023,title_company,1,0.8606140345,0.7993272131,True,True,True
+312,capcom~644,capcom,2183650,MEGA MAN X DiVE Offline,363440,Mega Man Legacy Collection,2023,registry,0,0.5489188101,0.4019611419,False,True,False
+313,capcom~644,capcom,2183650,MEGA MAN X DiVE Offline,742300,Mega Man 11,2023,registry,0,0.5626260861,0.4475357871,False,True,False
+930,warnerbros~644,warnerbros,1971870,Mortal Kombat 1,307780,Mortal Kombat X,2023,registry,0,0.4304475759,0.2966368861,True,True,True
+191,bandainamcoentertainment~645,bandainamcoentertainment,1566880,SWORD ART ONLINE Last Recollection,607890,Sword Art Online: Hollow Realization Deluxe Edition,2023,registry,0,0.3228434953,0.4892778042,True,True,False
+192,bandainamcoentertainment~645,bandainamcoentertainment,1566880,SWORD ART ONLINE Last Recollection,626690,Sword Art Online: Fatal Bullet,2023,registry,0,0.1857763233,0.1612417849,True,True,False
+325,cigames~645,cigames,1501750,Lords of the Fallen,265300,Lords Of The Fallen™ 2014,2023,title_company,0,0.3990454523,0.6031586119,True,False,True
+531,konami~645,konami,2131630,METAL GEAR SOLID - Master Collection Version,287700,METAL GEAR SOLID V: THE PHANTOM PAIN,2023,registry,1,0.3961044422,0.678860035,False,True,True
+532,konami~645,konami,2131630,METAL GEAR SOLID - Master Collection Version,311340,METAL GEAR SOLID V: GROUND ZEROES,2023,registry,1,0.9322351795,0.9647757179,True,True,True
+533,konami~645,konami,2131630,METAL GEAR SOLID - Master Collection Version,543900,METAL GEAR SURVIVE,2023,registry,0,0.7219212337,0.8486010992,False,False,True
+534,konami~645,konami,2131630,METAL GEAR SOLID - Master Collection Version,235460,METAL GEAR RISING: REVENGEANCE,2023,registry,1,0.6574145752,0.7368373806,True,True,True
+563,playwaysa~645,playwaysa,1332720,Thief Simulator 2,704850,Thief Simulator,2023,registry,1,0.3851293296,0.3909001034,False,False,True
+634,sega~645,sega,2022670,SONIC SUPERSTARS,213610,Sonic Adventure 2,2023,registry,1,0.3414402653,0.4078566006,False,False,True
+635,sega~645,sega,2022670,SONIC SUPERSTARS,71340,Sonic Generations Collection,2023,registry,1,0.531784812,0.6195232832,True,True,True
+636,sega~645,sega,2022670,SONIC SUPERSTARS,637100,Sonic Forces,2023,registry,1,0.7364230593,0.8173912298,True,True,True
+637,sega~645,sega,1937780,Total War: PHARAOH,364360,Total War: WARHAMMER,2023,title_company,0,0.3297046798,0.3951637919,True,True,True
+638,sega~645,sega,1937780,Total War: PHARAOH,594570,Total War: WARHAMMER II,2023,title_company,1,0.3545979802,0.5194863308,False,True,True
+639,sega~645,sega,1937780,Total War: PHARAOH,712100,A Total War Saga: THRONES OF BRITANNIA,2023,title_company,0,0.2679760052,0.1741330359,True,True,True
+640,sega~645,sega,1937780,Total War: PHARAOH,779340,Total War: THREE KINGDOMS,2023,title_company,0,0.2617305662,0.188915728,True,True,True
+726,studiowildcard~645,studiowildcard,2399830,ARK: Survival Ascended,346110,ARK: Survival Evolved,2023,title_company,0,0.2852428176,0.3019790844,True,True,True
+246,bohemiainteractive~646,bohemiainteractive,1874880,Arma Reforger,33930,Arma 2: Operation Arrowhead,2023,title_company,0,0.7440572602,0.6037704815,False,False,True
+247,bohemiainteractive~646,bohemiainteractive,1874880,Arma Reforger,107410,Arma 3,2023,title_company,0,0.4008370046,0.2583454207,True,True,True
+661,skastudios~646,skastudios,1437400,Salt and Sacrifice,283640,Salt and Sanctuary,2023,title_company,0,0.6223714203,0.5249398309,False,False,True
+193,bandainamcoentertainment~646,bandainamcoentertainment,740130,Tales of ARISE,429660,Tales of Berseria™,2023,registry,1,0.4009129479,0.2163131199,False,False,False
+194,bandainamcoentertainment~646,bandainamcoentertainment,1020790,NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS,234670,NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst HD,2023,title_company,0,0.4545835634,0.2652441961,True,True,False
+195,bandainamcoentertainment~646,bandainamcoentertainment,1020790,NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS,272510,NARUTO SHIPPUDEN: Ultimate Ninja STORM Revolution,2023,title_company,0,0.4358896715,0.230365245,True,True,False
+196,bandainamcoentertainment~646,bandainamcoentertainment,1020790,NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS,349040,NARUTO SHIPPUDEN: Ultimate Ninja STORM 4,2023,title_company,0,0.4585482135,0.2650324935,True,True,False
+197,bandainamcoentertainment~646,bandainamcoentertainment,1020790,NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS,495140,NARUTO: Ultimate Ninja STORM,2023,title_company,0,0.4720614279,0.2563912452,True,True,False
+198,bandainamcoentertainment~646,bandainamcoentertainment,1020790,NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS,543870,NARUTO SHIPPUDEN: Ultimate Ninja STORM 2,2023,title_company,0,0.4787946306,0.235614581,True,True,False
+199,bandainamcoentertainment~646,bandainamcoentertainment,1020790,NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS,633230,NARUTO TO BORUTO: SHINOBI STRIKER,2023,title_company,1,0.6273090924,0.6422035496,True,True,False
+458,devolverdigital~646,devolverdigital,835960,The Talos Principle 2,257510,The Talos Principle,2023,title_company,0,0.420322996,0.310428221,True,True,False
+549,nightdivestudios~646,nightdivestudios,1996770,Turok 3: Shadow of Oblivion Remastered,405820,Turok,2023,title_company,1,0.6234381156,0.550279324,True,True,True
+550,nightdivestudios~646,nightdivestudios,1996770,Turok 3: Shadow of Oblivion Remastered,405830,Turok 2: Seeds of Evil,2023,title_company,0,0.5675648867,0.440209554,False,True,True
+660,silverlininginteractive~646,silverlininginteractive,1647920,Valfaris: Mecha Therion,600130,Valfaris,2023,title_company,1,0.7200650576,0.6913759425,True,True,True
+102,activision~646,activision,3595270,Call of Duty®: Modern Warfare® III,209650,Call of Duty®: Advanced Warfare - Gold Edition,2023,title_company,0,0.5065273009,0.3754014521,False,True,False
+103,activision~646,activision,3595270,Call of Duty®: Modern Warfare® III,476600,Call of Duty®: WWII,2023,title_company,0,0.5373765619,0.4567730471,False,True,False
+104,activision~646,activision,3595270,Call of Duty®: Modern Warfare® III,2620,Call of Duty® (2003),2023,title_company,0,0.386649872,0.3053429953,True,True,False
+105,activision~646,activision,3595270,Call of Duty®: Modern Warfare® III,2630,Call of Duty® 2,2023,title_company,0,0.3495934379,0.2886552809,True,True,False
+106,activision~646,activision,3595270,Call of Duty®: Modern Warfare® III,2640,Call of Duty: United Offensive,2023,title_company,0,0.4479198081,0.3932732802,True,True,False
+107,activision~646,activision,3595270,Call of Duty®: Modern Warfare® III,7940,Call of Duty® 4: Modern Warfare® (2007),2023,title_company,0,0.5461569743,0.409562235,False,True,False
+108,activision~646,activision,3595270,Call of Duty®: Modern Warfare® III,10090,Call of Duty: World at War,2023,title_company,0,0.4506369045,0.3832270736,True,True,False
+109,activision~646,activision,3595270,Call of Duty®: Modern Warfare® III,10180,Call of Duty®: Modern Warfare® 2 (2009),2023,title_company,0,0.4278333626,0.3153657638,True,True,False
+110,activision~646,activision,3595270,Call of Duty®: Modern Warfare® III,42700,Call of Duty®: Black Ops,2023,title_company,0,0.5320972439,0.4634067938,False,True,False
+111,activision~646,activision,3595270,Call of Duty®: Modern Warfare® III,202970,Call of Duty®: Black Ops II,2023,title_company,0,0.448125101,0.4098935232,True,True,False
+112,activision~646,activision,3595270,Call of Duty®: Modern Warfare® III,209160,Call of Duty®: Ghosts,2023,title_company,0,0.5188292842,0.3941691032,False,True,False
+113,activision~646,activision,3595270,Call of Duty®: Modern Warfare® III,292730,Call of Duty®: Infinite Warfare,2023,title_company,0,0.5237885225,0.4052560938,False,True,False
+114,activision~646,activision,3595270,Call of Duty®: Modern Warfare® III,311210,Call of Duty®: Black Ops III,2023,title_company,0,0.5164115333,0.5418232189,False,False,False
+115,activision~646,activision,3595270,Call of Duty®: Modern Warfare® III,393080,Call of Duty®: Modern Warfare® Remastered (2017),2023,title_company,0,0.6150874849,0.5122708085,False,False,False
+720,squareenix~646,squareenix,2238900,STAR OCEAN THE SECOND STORY R,609150,STAR OCEAN™ - THE LAST HOPE -™ 4K & Full HD Remaster,2023,title_company,1,0.5003743859,0.4023541367,True,False,True
+498,gearboxpublishing~646,gearboxpublishing,1337520,Risk of Rain Returns,248820,Risk of Rain (2013),2023,registry,0,0.7291370615,0.8101340233,False,False,True
+499,gearboxpublishing~646,gearboxpublishing,1337520,Risk of Rain Returns,632360,Risk of Rain 2,2023,registry,1,0.5302205182,0.4245894365,True,False,True
+914,vertigogames~647,vertigogames,1540210,Arizona Sunshine® VR 2,342180,Arizona Sunshine® VR Legacy,2023,title_company,1,0.1476228027,0.2860175608,False,False,True
+144,arcsystemworks~648,arcsystemworks,2076010,UNDER NIGHT IN-BIRTH II Sys:Celes,801630,UNDER NIGHT IN-BIRTH Exe:Late[cl-r],2024,title_company,0,0.3525042666,0.2981104647,True,True,True
+200,bandainamcoentertainment~648,bandainamcoentertainment,1778820,TEKKEN 8,389730,TEKKEN 7,2024,registry,0,0.3433991794,0.3667820006,True,True,False
+559,playism~648,playism,1747760,Momodora: Moonlit Farewell,428550,Momodora: Reverie Under The Moonlight,2024,title_company,1,0.3699499542,0.3582463583,False,False,True
+721,squareenix~649,squareenix,2436570,DRAGON QUEST BUILDERS,574050,DRAGON QUEST HEROES™ II,2024,registry,0,0.3687205712,0.3570854704,True,True,True
+722,squareenix~649,squareenix,2436570,DRAGON QUEST BUILDERS,410850,DRAGON QUEST HEROES™ Slime Edition,2024,registry,1,0.4109536165,0.4650108848,False,False,True
+23,505games~649,505games,2153350,Brothers: A Tale of Two Sons Remake,225080,Brothers - A Tale of Two Sons,2024,title_company,0,0.3883362993,0.4310588209,True,True,True
+314,capcom~650,capcom,2054970,Dragon's Dogma 2,367500,Dragon's Dogma: Dark Arisen,2024,title_company,0,0.2201235733,0.1612700749,True,True,False
+906,ubisoft~651,ubisoft,2698940,The Crew Motorfest,646910,The Crew™ 2,2024,title_company,1,0.8173321581,0.7799822928,True,True,False
+371,deepsilver~651,deepsilver,934700,Dead Island 2,383150,Dead Island Definitive Edition,2024,registry,0,0.4597097855,0.41440152,True,True,True
+372,deepsilver~651,deepsilver,934700,Dead Island 2,383180,Dead Island: Riptide Definitive Edition,2024,registry,0,0.4830916104,0.5412051662,True,False,True
+494,fulqrumpublishing~652,fulqrumpublishing,1128860,Men of War II,204860,Men of War: Condemned Heroes,2024,registry,0,0.5390788801,0.4780695992,False,True,True
+495,fulqrumpublishing~652,fulqrumpublishing,1128860,Men of War II,244450,Men of War: Assault Squad 2,2024,registry,0,0.4576185934,0.319685592,True,True,True
+517,koeitecmogamescoltd~652,koeitecmogamescoltd,2719200,SAMURAI WARRIORS 4 DX,348470,SAMURAI WARRIORS 4-II,2024,registry,1,0.3771804249,0.4213328734,False,False,True
+680,snkcorporation~653,snkcorporation,2322440,METAL SLUG ATTACK RELOADED,250180,METAL SLUG 3,2024,registry,1,0.5350485367,0.6952293243,True,True,True
+681,snkcorporation~653,snkcorporation,2322440,METAL SLUG ATTACK RELOADED,312610,METAL SLUG X,2024,registry,1,0.6542747873,0.7701044382,True,True,True
+682,snkcorporation~653,snkcorporation,2322440,METAL SLUG ATTACK RELOADED,366260,METAL SLUG 2,2024,registry,1,0.7039422673,0.7880264615,True,True,True
+683,snkcorporation~653,snkcorporation,2322440,METAL SLUG ATTACK RELOADED,366250,METAL SLUG,2024,registry,1,0.5963800957,0.7551561534,True,True,True
+684,snkcorporation~653,snkcorporation,2322440,METAL SLUG ATTACK RELOADED,356310,METAL SLUG DEFENSE,2024,title_company,1,0.2165949098,0.2625809747,False,False,True
+315,capcom~653,capcom,2356560,Monster Hunter Stories,582010,Monster Hunter: World,2024,registry,0,0.235396186,0.2703626488,True,True,False

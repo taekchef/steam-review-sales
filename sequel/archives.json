@@ -1,0 +1,44 @@
+{
+  "replication/第11组-数据和模型复算包.zip": {
+    "size": 19677184,
+    "sha256": "acea68305937c3a840719ee3ad3515525f71a75af67878c43aee589a1e59e9a0",
+    "parts": [
+      "replication/parts/第11组-数据和模型复算包.zip.001",
+      "replication/parts/第11组-数据和模型复算包.zip.002",
+      "replication/parts/第11组-数据和模型复算包.zip.003",
+      "replication/parts/第11组-数据和模型复算包.zip.004"
+    ]
+  },
+  "replication/第11组-多市场研究复算包.zip": {
+    "size": 18818185,
+    "sha256": "9d783b4f270241e4ab3e982d896f539eae71499efa70bc7b6fbdb7a5b0b6791c",
+    "parts": [
+      "replication/parts/第11组-多市场研究复算包.zip.001",
+      "replication/parts/第11组-多市场研究复算包.zip.002",
+      "replication/parts/第11组-多市场研究复算包.zip.003"
+    ]
+  },
+  "replication/第11组-外部训练与真实销量检验.zip": {
+    "size": 10556742,
+    "sha256": "43ed982d1f9b4f843e597d0e045f0f8c0293dcedef56ccbfe933f864a3a7e073",
+    "parts": [
+      "replication/parts/第11组-外部训练与真实销量检验.zip.001",
+      "replication/parts/第11组-外部训练与真实销量检验.zip.002"
+    ]
+  },
+  "archive/销量预测-模型与复算.zip": {
+    "size": 1207460,
+    "sha256": "7046beb4e40452b6cdb6589245801f3b52ee07fb59eed4d4cc8fff7baeca7171",
+    "parts": []
+  },
+  "archive/第11组-扩样补充包.zip": {
+    "size": 4458138,
+    "sha256": "52021e7e538466e7dec91534637c6d8a5f2db9f16d64c38e0a9e8dd8122c679c",
+    "parts": []
+  },
+  "archive/Group11-Supplement.zip": {
+    "size": 802606,
+    "sha256": "99e25f8c0a7ee4d3dd61787a836a764971215a50b502946ed779ac50f7e26f90",
+    "parts": []
+  }
+}
