@@ -1,0 +1,16 @@
+﻿sample,subset,events,publishers,brands,pairs,seen,added,retained,tighter,up,down,unclear,tightup,tightdown,tightunclear
+extended,all,239,43,80,641,75,96,143,47,3,19,217,6,20,213
+extended,prior_full,238,43,79,634,71,95,143,46,4,18,216,7,19,212
+extended,new_events,96,36,56,213,21,96,0,17,0,3,93,2,4,90
+extended,non_nintendo,189,41,72,404,32,82,107,11,0,9,180,1,9,179
+legacy,all,145,24,46,427,54,0,145,30,3,16,126,4,16,125
+legacy,prior_full,145,24,46,422,51,0,145,29,4,16,125,5,16,124
+legacy,non_nintendo,109,22,38,259,23,0,109,7,0,7,102,1,7,101
+mixed,all,202,30,55,583,71,57,145,45,3,18,181,6,19,177
+mixed,prior_full,202,30,55,577,68,57,145,44,4,18,180,7,19,176
+mixed,new_events,57,20,30,155,17,57,0,15,0,2,55,2,3,52
+mixed,non_nintendo,154,28,48,352,29,45,109,11,0,8,146,1,8,145
+ordered,all,226,40,77,609,70,83,143,43,3,18,205,6,18,202
+ordered,prior_full,225,40,76,602,66,82,143,42,4,17,204,7,17,201
+ordered,new_events,83,32,52,181,16,83,0,13,0,2,81,2,2,79
+ordered,non_nintendo,178,38,68,383,29,71,107,9,0,8,170,1,8,169

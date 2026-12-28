@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>一个推荐位，选谁？ · 第 11 组</title>
+<style>
+*{box-sizing:border-box} body{margin:0;color:#113b45;background:#f7f7f2;font:16px/1.55 "Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main,header>div{max-width:1140px;margin:auto;padding:24px 32px}header{background:#07323d;color:white}header>div,.tools,.switch{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header span{color:#ace1db;font-weight:bold}
+h1{font-size:clamp(24px,4vw,38px);line-height:1.2;margin:0 0 8px}p{margin:.25em 0}h2{font-size:clamp(23px,3vw,32px);line-height:1.25;margin:0 0 6px}small,.sub,summary{color:#4d686e}header small{color:#daeaea}button,input,select{font:inherit;color:inherit;background:white;border:1px solid #aebdbb;border-radius:6px;height:44px;padding:7px 12px;max-width:100%;min-width:0}button,select,summary{cursor:pointer}button:hover,button:focus-visible,select:hover{border-color:#00655e;box-shadow:0 0 0 2px #0d807729}button[aria-pressed=true],#reveal{background:#006a65;color:white;border-color:#006a65}button:disabled{opacity:.5}
+.tools{gap:10px;padding-bottom:23px;border-bottom:1px solid #c4d1ce}#filter{flex:1 1 160px}#events{flex:2 1 390px}.switch{gap:8px;margin:20px 0 16px}.pair{display:flex;gap:4px}#model{font-weight:bold}#outcome{font-size:19px;font-weight:bold;color:#9a3f1e}#scene{padding-top:22px;overflow-wrap:anywhere}.meta{font-size:15px;color:#50696d}#bench{margin:.7em 0 0;color:#006a65;font-weight:bold}
+table{border-collapse:collapse;width:100%;background:white;margin:4px 0 16px;text-align:right}th,td{padding:13px 15px;border-bottom:1px solid #dce3e1}th{font-size:15px;color:#496369;font-weight:500;background:#e6efed}
+td:first-child,th:first-child{text-align:left;width:43%}td{font-size:17px}td:first-child{font-weight:600;overflow-wrap:anywhere}td:last-child{font-weight:600}tr.pick{background:#d7efeb;color:#004b48}tr.real td:last-child{color:#983e18;background:#ffe9dc}td .mark{display:block;font-size:13px}
+details{margin-top:24px;border-top:1px solid #c4d1ce;padding:16px 0;font-size:15px}.sub{font-size:15px}.scroll{overflow:auto}summary{font-weight:bold}details p{margin-top:10px}
+@media(max-width:700px){main,header>div{padding:20px 14px}th,td{font-size:14px;padding:10px 6px}.tools>*{flex-grow:1}.switch{align-items:stretch}.switch>*{flex-grow:1}.pair button{flex:1}#events{order:-1;max-width:100%}td:first-child,th:first-child{width:36%}#model{width:100%}.sub{font-size:14px}}
+</style>
+<header><div><div><h1>一个推荐位，选谁？</h1><small>第 11 组　／　同系列旧作的样本外预测　／　2017.01 至 2024.06</small></div><span>446 场上架　·　1,619 款次</span></div></header>
+<main>
+<div class="tools"><input id="filter" type="search" placeholder="搜英文名、编号、厂商或年份" aria-label="筛选上架">
+<select id="events" aria-label="上架列表"></select><button id="random">随机一场</button><button id="default">战地案例</button></div>
+<section id="scene">
+<h2 id="name"></h2><div class="meta" id="meta"></div>
+<div class="switch"><div class="pair"><button id="volume" aria-pressed="true">谁卖得最多</button><button id="gain" aria-pressed="false">谁增量最大</button></div>
+<select id="model" aria-label="预测方法">
+<option>混合模型</option><option>合计乘学习份额</option><option>逐款提升树</option><option>近一年均值</option><option>外部训练</option><option>三路集成</option></select>
+<button id="reveal">揭晓结果</button></div>
+<div class="scroll"><table><thead><tr><th>同系列旧作</th><th>基期份数</th><th id="forecast"></th><th id="observed"></th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+<div aria-live="polite"><p id="outcome"></p><p id="bench"></p></div>
+<p class="sub">每月均折合 30 天。基期取上架前第 4 至第 2 月，结果取随后第 1 至第 3 月。增量等于结果期份数减基期份数。</p>
+</section>
+<p id="empty" hidden>没有匹配的上架。可清空关键词或点“战地案例”。</p>
+<details><summary>模型用到哪些信息？</summary>
+<p>每场留出全部旧作，按年滚动并隔离已知发行标签、游戏编号和登记系列。只用上架前第 2 月及以前的动态数据。这里展示实际留出预测。表格按预测排名，份数取整，冠军按未取整数值判断。若所有旧作都跌，跌得最少的也会是增量冠军。</p>
+<p>分层预测先估旧作合计，再乘以模型分配的份额。三路集成将这一结果、逐款提升树和近一年可用均值各取三分之一。混合模型再将三路集成与外部历史训练树各取一半。下方全样本命中率固定按全部 446 场计算，每场等权，预测并列按等概率折算。</p>
+<p>Steam 上架含移植、衍生作、章节和版本更新等。数值为 Gamalytic 档案估算，无法直接衡量推荐行为的因果收益。数据来自第二版 allocation/results/predictions.csv 与原多市场游戏目录，详见报告第十三至十五节。所有内容保存在本地。</p>
+</details>
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id), data=JSON.parse(el('data').textContent), idx=new Map(data.map(d=>[d.id,d]));
+let gain=false,shown=false,candidates=data;
+const model=()=>4+el('model').selectedIndex;
+const format=n=>((n>=.5&&gain)?'+':'')+Math.round(Math.abs(n)*(n<0?-1:1)||0).toLocaleString('zh-CN').replace(/^-0$/,'0');
+function choices(e){
+ const score=(g,col)=>g[col]-(gain?g[2]:0);
+ const list=e.games.map(g=>({name:g[0],base:g[2],f:score(g,model()),v:score(g,3)})).sort((a,b)=>b.f-a.f);
+ const high=Math.max(...list.map(g=>g.v));
+ list.forEach(g=>{g.pick=g.f>=list[0].f-1e-7;g.win=g.v>=high-1e-7});
+ const selected=list.filter(g=>g.pick);
+ return {list,hit:selected.filter(g=>g.win).length/selected.length};
+}
+function draw(){
+  el('empty').hidden=!!candidates.length;el('scene').hidden=!candidates.length;el('random').disabled=candidates.length<2;
+  if(!candidates.length)return;
+  const e=idx.get(+el('events').value), {list,hit}=choices(e);
+  el('name').textContent=e.name;
+  el('meta').textContent=[e.date,e.pub,'上架编号 '+e.id,'测试第 '+e.fold+' 折',list.length+' 款旧作'].join('　/　');
+  el('gain').setAttribute('aria-pressed',String(gain)); el('volume').setAttribute('aria-pressed',String(!gain));
+  el('reveal').textContent=shown?'隐藏结果':'揭晓结果';
+  el('forecast').textContent=gain?'预测增量':'预测份数';
+  el('observed').textContent=gain?'事后估计增量':'事后估计份数';
+  el('rows').replaceChildren();
+  list.forEach(g=>{
+     const row=el('rows').insertRow();
+     if(g.pick)row.classList.add('pick');
+     if(shown&&g.win)row.classList.add('real');
+     row.insertCell().textContent=g.name;
+     row.insertCell().textContent=Math.round(g.base).toLocaleString('zh-CN');
+     const pred=row.insertCell(),obs=row.insertCell();
+     pred.textContent=format(g.f);obs.textContent=shown?format(g.v):'—';
+     const mark=(cell,name)=>{const s=document.createElement('span');s.className='mark';s.textContent=name;cell.appendChild(s)};
+     if(g.pick) mark(pred,'模型首选');
+     if(shown&&g.win) mark(obs,'实际第一');
+  });
+  const result=hit===1?'命中。':hit===0?'未命中。':'模型首选并列，折算命中 '+(100*hit).toFixed(1)+'%。';
+  el('outcome').textContent=shown?result+(gain&&Math.max(...list.map(g=>g.v))<=0?' 本场没有一款旧作增长。':'')+(list.every(g=>g.v===0)&&!gain?' 全部旧作估销量为零，均为并列第一。':''):'先猜一款，再揭晓结果。切换目标可以对比同一场的两种排名。';
+  const rate=data.reduce((a,d)=>a+choices(d).hit,0)/data.length;
+  el('bench').textContent='全部 446 场　·　'+el('model').selectedOptions[0].textContent+'　·　'+(gain?'增量':'销量')+'冠军命中率 '+(rate*100).toFixed(1)+'%';
+}
+function options(reset=false){
+ const query=el('filter').value.toLowerCase().trim();
+ candidates=data.filter(e=>[e.name,e.date,e.pub,e.id,...e.games.flatMap(g=>g.slice(0,2))].join(' ').toLowerCase().includes(query));
+ el('events').replaceChildren(...candidates.map(e=>new Option(e.date+'　'+e.name,e.id)));
+ if(reset)el('events').value='1517290';
+ shown=false;draw();
+}
+el('filter').oninput=()=>options();
+el('events').onchange=()=>{shown=false;draw()};
+el('random').onclick=()=>{const a=candidates.filter(d=>d.id!==+el('events').value);el('events').value=a[Math.floor(Math.random()*a.length)].id;shown=false;draw()};
+el('default').onclick=()=>{el('filter').value='';gain=false;el('model').selectedIndex=0;options(true)};
+el('volume').onclick=()=>{gain=false;draw()};
+el('gain').onclick=()=>{gain=true;draw()};
+el('model').onchange=draw;
+el('reveal').onclick=()=>{shown=!shown;draw()};
+options(true);
+</script></html>

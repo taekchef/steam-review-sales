@@ -1,0 +1,9 @@
+﻿window,sample,events,observed,brands,buyers,items,cents,prior,joint
+after,all_dated,245,140,145,551,571,2854931,47,4
+after,fresh,183,114,125,472,488,2421853,37,2
+after,new_only,109,70,96,284,291,1617312,15,0
+after,reissue,62,26,47,79,83,433078,10,2
+incl_launch,all_dated,245,187,145,1239,1301,7339555,94,11
+incl_launch,fresh,183,144,125,1047,1099,6216614,71,7
+incl_launch,new_only,109,87,96,751,778,4704412,34,4
+incl_launch,reissue,62,43,47,192,202,1122941,23,4

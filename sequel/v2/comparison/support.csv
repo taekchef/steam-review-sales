@@ -1,0 +1,8 @@
+sample,rows,apps,action,outside,unknown
+estimated_apps,14797,14797,14362,44,391
+active_apps,6729,6729,2697,3347,685
+all_sales_old,2707,1379,2651,5,51
+all_sales_launch,1380,1380,1096,277,7
+matched_launch,379,379,315,62,2
+matched_old,959,383,959,0,0
+matched_peer,959,354,959,0,0
