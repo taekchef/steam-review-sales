@@ -1,0 +1,900 @@
+sku,source,genre,v2_brand,v2_work_key,example_category,example_title
+B00000I1BV,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Jet Moto 2
+B00000J6GR,v2,sport,nhl,nhl_99,PHYSICAL_VIDEO_GAME_SOFTWARE,NHL'99 [Nintendo 64]
+B00000K4MC,v2,simulation,rollercoaster_tycoon,roller_coaster_tycoon,PHYSICAL_VIDEO_GAME_SOFTWARE,Roller Coaster Tycoon - PC
+B00001ZWPM,v2,racing,tokyo_xtreme_racer,tokyo_xtreme_racer,PHYSICAL_VIDEO_GAME_SOFTWARE,Tokyo Xtreme Racer
+B0000296O5,v2,turn_based,final_fantasy,final_fantasy_viii,PHYSICAL_VIDEO_GAME_SOFTWARE,Final Fantasy VIII
+B00002STH0,v2,racing,diddy_kong_racing,diddy_kong_racing,PHYSICAL_VIDEO_GAME_SOFTWARE,Diddy Kong Racing - Nintendo 64
+B00002STHI,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Automobili Lamborghini
+B00002STKF,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Tokyo Highway Battle
+B00002SU0R,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Super Tennis - Super Nintendo SNES
+B00002SVEO,v2,puzzle_table,tetris,tetris,PHYSICAL_VIDEO_GAME_SOFTWARE,Tetris
+B00002SVFQ,added,racing,,,CONSOLE_VIDEO_GAMES,F-Zero
+B000035XLX,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Columns - Sega Genesis
+B000035Y09,v2,turn_based,final_fantasy,final_fantasy_ii,PHYSICAL_VIDEO_GAME_SOFTWARE,Final Fantasy II
+B000035YA0,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Hydro Thunder
+B000038AAT,v2,strategy,command_conquer,command_conquer_red_alert,PHYSICAL_VIDEO_GAME_SOFTWARE,Command & Conquer Red Alert
+B00004TC6E,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Chrono Cross - PlayStation
+B00004U5IF,v2,puzzle_table,pokemon,pokemon_puzzle_challenge,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokemon Puzzle Challenge
+B00004Y57G,v2,turn_based,final_fantasy,final_fantasy_ix,PHYSICAL_VIDEO_GAME_SOFTWARE,Final Fantasy IX
+B00005B5T2,v2,turn_based,pokemon,pokemon_gold_and_silver,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokemon Silver Version Game Boy - New Save Battery
+B00005BJ9L,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Baku Baku - Sega Game Gear
+B00005CBPI,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Fred Couples Golf : Sega Game Gear
+B00005EBAA,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Gladius - Xbox
+B00005LBVS,added,simulation,,,PHYSICAL_SOFTWARE,The Learning Company - Oregon Trail 5th Edition
+B00005ML8I,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Supercar Street Challenge - PC (Jewel case)
+B00005NUJ3,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,SSX Tricky - PlayStation 2
+B00006CRUN,v2,simulation,the_sims,the_sims,PHYSICAL_VIDEO_GAME_SOFTWARE,The Sims Deluxe Edition - PC
+B00006FWTX,v2,simulation,animal_crossing,animal_crossing,CONSOLE_VIDEO_GAMES,Animal Crossing
+B00006LEM8,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Wild Arms 3 - PlayStation 2
+B000077WA5,v2,racing,nascar,nascar_racing_2003_season,PHYSICAL_VIDEO_GAME_SOFTWARE,NASCAR Racing 2003 Season - PC
+B00007KQC1,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Breath of Fire: Dragon Quarter - PlayStation 2
+B00009ECGK,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Warcraft III Battle Chest - PC/Mac
+B00009WAW9,v2,racing,nascar,nascar_thunder_2004,ABIS_VIDEO_GAMES,NASCAR Thunder 2004
+B00009WNZA,v2,simulation,the_sims,the_sims_2,PHYSICAL_VIDEO_GAME_SOFTWARE,The Sims 2 - PC
+B0000A09EI,v2,strategy,yu_gi_oh,yu_gi_oh_falsebound_kingdom,PHYSICAL_VIDEO_GAME_SOFTWARE,Yu-Gi-Oh! Falsebound Kingdom - Gamecube
+B0000ARQMW,v2,simulation,the_sims,the_sims_bustin_out,PHYSICAL_VIDEO_GAME_SOFTWARE,The Sims Bustin' Out
+B0000C0YW2,v2,simulation,simcity,simcity_4,SOFTWARE_GAMES,SimCity 4 Deluxe Edition - PC
+B0000V48G6,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,IndyCar Series 2005
+B0001WN0VI,added,turn_based,,,ABIS_VIDEO_GAMES,Inuyasha: Secret of the Cursed Mask
+B00020LZB6,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Athens 2004 - PlayStation 2
+B00024W1U6,v2,turn_based,shin_megami_tensei,shin_megami_tensei_iii_nocturne,PHYSICAL_VIDEO_GAME_SOFTWARE,Shin Megami Tensei Nocturne
+B00026D13A,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,The Movies - PC
+B00029QOQS,v2,simulation,rollercoaster_tycoon,rollercoaster_tycoon_3,PHYSICAL_VIDEO_GAME_SOFTWARE,Rollercoaster Tycoon 3 - PC
+B0002IQD3I,v2,simulation,the_sims,urbz_sims_in_the_city,PHYSICAL_VIDEO_GAME_SOFTWARE,Urbz: Sims In The City - PlayStation 2
+B000641ZC2,v2,sport,mario_tennis,mario_power_tennis,PHYSICAL_VIDEO_GAME_SOFTWARE,Mario Power Tennis
+B0006IIPUS,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Enthusia Professional Racing - PlayStation 2
+B00097CZ5W,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Juiced - PlayStation 2
+B0009RWHUA,v2,racing,need_for_speed,need_for_speed_most_wanted,PHYSICAL_VIDEO_GAME_SOFTWARE,Need for Speed: Most Wanted (PS2)
+B000AVH2MS,v2,rhythm,taiko_no_tatsujin,taiko_drum_master,PHYSICAL_VIDEO_GAME_SOFTWARE,Taiko Drum Master
+B000B6H21S,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Friends: The One with All the Trivia
+B000BKSGH8,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Grandia III - PlayStation 2
+B000CBZLO2,v2,sport,pes,world_soccer_winning_eleven_9_international,PHYSICAL_VIDEO_GAME_SOFTWARE,World Soccer Winning Eleven 9 International - PlayStation 2
+B000CC3ALM,v2,racing,tokyo_xtreme_racer,tokyo_xtreme_racer_drift,PHYSICAL_VIDEO_GAME_SOFTWARE,Tokyo Xtreme Racer Drift
+B000E36ONK,v2,simulation,harvest_moon,harvest_moon_magical_melody,PHYSICAL_VIDEO_GAME_SOFTWARE,Harvest Moon Magical Melody - Gamecube
+B000EHPQKI,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Rush - Sony PSP
+B000FVA568,v2,turn_based,shin_megami_tensei,shin_megami_tensei_digital_devil_saga,PHYSICAL_VIDEO_GAME_SOFTWARE,Shin Megami Tensei Digital Devil Saga (PS2)
+B000HE9LL8,added,rhythm,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Elite Beat Agents NDS
+B000HKGMKK,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Clue/Mouse Trap/Perfection/Aggravation - Nintendo DS
+B000HKML6E,v2,puzzle_table,uno,uno_52,PHYSICAL_VIDEO_GAME_SOFTWARE,Uno 52 - Nintendo DS
+B000IOM45C,v2,turn_based,etrian_odyssey,etrian_odyssey,PHYSICAL_VIDEO_GAME_SOFTWARE,Etrian Odyssey - Nintendo DS
+B000KKRDBY,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Build-A-Bear Workshop - Nintendo DS
+B000LLUXDW,v2,racing,diddy_kong_racing,diddy_kong_racing,PHYSICAL_VIDEO_GAME_SOFTWARE,Diddy Kong Racing DS
+B000LU9DC0,v2,sport,pes,winning_eleven_pro_evolution_soccer_2007,PHYSICAL_VIDEO_GAME_SOFTWARE,Winning Eleven: Pro Evolution Soccer 2007 - PlayStation 2
+B000MJB0H6,v2,turn_based,pokemon,pokemon_diamond_and_pearl,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokemon - Diamond Version
+B000NA6M2C,v2,puzzle_table,tetris,tetris_evolution,PHYSICAL_VIDEO_GAME_SOFTWARE,Tetris Evolution - Xbox 360
+B000NIJ36G,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,All Pro Football 2K8 - Xbox 360
+B000NW82O6,v2,racing,gran_turismo,gran_turismo_4,PHYSICAL_VIDEO_GAME_SOFTWARE,Gran Turismo 4 PS2 Game
+B000OPOCE6,v2,sport,madden,madden_nfl_08,PHYSICAL_VIDEO_GAME_SOFTWARE,Madden NFL 08 DVD - PC
+B000OY6X3K,v2,sport,mario_sonic,mario_and_sonic_at_the_olympic_games,PHYSICAL_VIDEO_GAME_SOFTWARE,MARIO & SONIC AT THE OLYMPIC GAMES (NINTENDO DS)
+B000P297ES,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Zack & Wiki Quest for Barbaros&#8217; Treasure - Nintendo Wii
+B000PE68OI,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Wario's Woods
+B000Q1OQ1C,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Pocket Bike Racer
+B000Q6J51S,v2,narrative,ace_attorney,phoenix_wright_ace_attorney_trials_and_tribulations,PHYSICAL_VIDEO_GAME_SOFTWARE,Phoenix Wright Ace Attorney: Trials and Tribulations - Nintendo DS
+B000QAY000,v2,simulation,the_sims,the_sims_2_castaway,PHYSICAL_VIDEO_GAME_SOFTWARE,The Sims 2: Castaway - Nintendo DS
+B000SH3XHC,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Indianapolis 500 Evolution - Xbox 360
+B000TEJFK8,v2,sport,tony_hawk,tony_hawk_s_proving_ground,PHYSICAL_VIDEO_GAME_SOFTWARE,Tony Hawk's Proving Ground - PlayStation 2
+B000TT2D0M,v2,rhythm,rock_band,rock_band,PHYSICAL_VIDEO_GAME_SOFTWARE,Rock Band for XBox 360
+B000U5W3IW,v2,narrative,layton,professor_layton_and_the_curious_village,PHYSICAL_VIDEO_GAME_SOFTWARE,Professor Layton and the Curious Village - Nintendo DS
+B000V1OUU4,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,College Hoops 2K8 - Playstation 3
+B000WCCUSQ,v2,strategy,yu_gi_oh,yu_gi_oh_world_championship_tournament_2008,PHYSICAL_VIDEO_GAME_SOFTWARE,Yu-Gi-Oh! World Championship Tournament 2008 - Nintendo DS
+B000ZJVDA2,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Lost Odyssey - Xbox 360
+B00127PZC8,v2,sport,mlb_the_show,mlb_08_the_show,PHYSICAL_VIDEO_GAME_SOFTWARE,MLB 08 The Show - PlayStation 2
+B0012R4X6C,v2,simulation,harvest_moon,innocent_life_a_futuristic_harvest_moon,PHYSICAL_VIDEO_GAME_SOFTWARE,Innocent Life: A Futuristic Harvest Moon Special Edition - PlayStation 2
+B0013B30SE,v2,turn_based,pokemon,pokemon_mystery_dungeon_explorers,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokemon Mystery Dungeon: Explorers of Darkness
+B0014CN2H6,v2,turn_based,persona,persona_3,PHYSICAL_VIDEO_GAME_SOFTWARE,Shin Megami Tensei: Persona 3 FES - PlayStation 2
+B0016HLABO,v2,rhythm,rock_band,rock_band,PHYSICAL_VIDEO_GAME_SOFTWARE,Rock Band - Nintendo Wii (Game only)
+B0018RWMPA,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Blitz: The League II - Playstation 3
+B0018RYC9Y,v2,simulation,harvest_moon,harvest_moon_tree_of_tranquility,PHYSICAL_VIDEO_GAME_SOFTWARE,Harvest Moon: Tree of Tranquility - Nintendo Wii
+B001AIL54G,v2,simulation,simcity,simcity_creator,CONSOLE_VIDEO_GAMES,SimCity Creator - Nintendo DS
+B001APM444,v2,sport,mario_sports,mario_super_sluggers,PHYSICAL_VIDEO_GAME_SOFTWARE,Mario Super Sluggers
+B001B0BB3S,v2,sport,nba_2k,nba_2k9,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K9 - Xbox 360
+B001C4C4KW,v2,strategy,disgaea,disgaea_3_absence_of_justice,PHYSICAL_VIDEO_GAME_SOFTWARE,Disgaea 3 Absence of Justice - Playstation 3
+B001C6GVI6,v2,turn_based,persona,persona_4,CONSOLE_VIDEO_GAMES,Shin Megami Tensei: Persona 4 - PlayStation 2
+B001CM0PR8,v2,simulation,animal_crossing,animal_crossing_city_folk,PHYSICAL_VIDEO_GAME_SOFTWARE,Animal Crossing: City Folk - Nintendo Wii
+B001COD4ZG,added,simulation,,,PHYSICAL_SOFTWARE,Sim City Classic
+B001CPBLLE,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA '09 The Inside - Playstation 3
+B001CRO8U8,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,SimAnimals - Nintendo DS
+B001CSRD22,v2,turn_based,pokemon,pokemon_platinum,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokemon Platinum [Japan Import]
+B001D0I0AI,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Shepherd's Crossing
+B001ELNFEM,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Populous - Nintendo DS
+B001GIUWX0,v2,racing,mario_kart,mario_kart_wii,PHYSICAL_VIDEO_GAME_SOFTWARE,Mario Kart Wii
+B001L8DKKW,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Nobunaga's Ambition: Iron Triangle - PlayStation 2
+B001NJMMHG,v2,turn_based,dragon_quest,dragon_quest_v_hand_of_the_heavenly_bride,PHYSICAL_VIDEO_GAME_SOFTWARE,Dragon Quest V: Hand of the Heavenly Bride - Nintendo DS
+B0029TKMR6,v2,racing,need_for_speed,need_for_speed_nitro,PHYSICAL_VIDEO_GAME_SOFTWARE,Need for Speed: Nitro - Nintendo DS
+B002AU0HZQ,v2,narrative,layton,professor_layton_and_the_diabolical_box,PHYSICAL_VIDEO_GAME_SOFTWARE,Professor Layton and the Diabolical Box
+B002BH3N2C,v2,racing,sonic,sonic_sega_all_stars_racing,PHYSICAL_VIDEO_GAME_SOFTWARE,Sonic & SEGA All-Stars Racing - PlayStation 3
+B002BRYHUY,v2,racing,sonic,sonic_sega_all_stars_racing,PHYSICAL_VIDEO_GAME_SOFTWARE,Sonic & SEGA All-Stars Racing - Xbox 360
+B002BSA2LQ,v2,racing,forza,forza_motorsport_3,PHYSICAL_VIDEO_GAME_SOFTWARE,Forza Motorsport 3 - Xbox 360
+B002EZLP4E,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,"Press Your Luck, 2010 Edition"
+B002FCEVYM,v2,turn_based,pokemon,pokemon_mystery_dungeon_explorers,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokémon Mystery Dungeon: Explorers of Sky
+B002HJYKG2,v2,simulation,harvest_moon,harvest_moon_animal_parade,PHYSICAL_VIDEO_GAME_SOFTWARE,Harvest Moon: Animal Parade - Nintendo Wii
+B002I0H95E,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,MotionSports: Play For Real
+B002MWSY3O,v2,rhythm,just_dance,just_dance,CONSOLE_VIDEO_GAMES,Just Dance - Nintendo Wii
+B002OKUELE,v2,simulation,harvest_moon,harvest_moon_magical_melody,PHYSICAL_VIDEO_GAME_SOFTWARE,Harvest Moon: Magical Melody
+B002QHDKB6,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Skate 3 - Playstation 3
+B002TDIEDG,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Ghost Trick: Phantom Detective - Nintendo DS
+B0037TPGJG,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Brunswick Pro Bowling (Requires Kinect) - Xbox 360
+B0039QWK0A,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Guilty Party for wii
+B003GEDM3E,added,rhythm,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Kidz Bop Dance Party - Nintendo Wii
+B003KM38EK,v2,simulation,the_sims,the_sims_3,PHYSICAL_VIDEO_GAME_SOFTWARE,The Sims 3 - Xbox 360
+B003KMCHTC,v2,simulation,the_sims,the_sims_3,PHYSICAL_VIDEO_GAME_SOFTWARE,The Sims 3 - Playstation 3
+B003M986Z2,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Hasbro Family Game Night 3 - Nintendo Wii
+B003O6E7DI,v2,narrative,layton,professor_layton_and_the_unwound_future,PHYSICAL_VIDEO_GAME_SOFTWARE,Professor Layton and the Unwound Future - Nintendo DS
+B003O6FV8S,v2,rhythm,just_dance,just_dance_2,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2 - Nintendo Wii
+B003S2JI82,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Jeopardy - Nintendo Wii
+B003WY86MK,v2,rhythm,ddr,dancedance_revolution,PHYSICAL_VIDEO_GAME_SOFTWARE,DanceDance Revolution PS3
+B0040546HO,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,High Velocity Bowling (Motion Control)
+B0042YKI3O,added,rhythm,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Michael Jackson The Experience - Nintendo DS
+B00453W1GE,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,I Spy Spooky Mansion - Nintendo Wii
+B0047S4642,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,History Great Battles Medieval - Xbox 360
+B0048C8VKM,v2,racing,nascar,nascar_the_game_2011,PHYSICAL_VIDEO_GAME_SOFTWARE,NASCAR The Game 2011 - Xbox 360
+B004APAEL6,v2,simulation,rollercoaster_tycoon,rollercoaster_tycoon_3,DOWNLOADABLE_VIDEO_GAME,Rollercoaster Tycoon 3: Platinum [Download]
+B004APAELG,v2,simulation,rollercoaster_tycoon,rollercoaster_tycoon_2,DOWNLOADABLE_VIDEO_GAME,Rollercoaster Tycoon 2: Triple Thrill Pack [Download]
+B004EW2PC6,v2,turn_based,pokemon,pokemon_black_and_white,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokémon - Black Version
+B004F14XB2,v2,sport,mlb_the_show,mlb_11_the_show,PHYSICAL_VIDEO_GAME_SOFTWARE,MLB 11 The Show - PlayStation 2
+B004F171W0,v2,sport,mlb_the_show,mlb_11_the_show,PHYSICAL_VIDEO_GAME_SOFTWARE,MLB 11 The Show - Sony PSP
+B004GWWW2W,added,rhythm,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Dance on Broadway - Playstation 3
+B004I5EE46,added,rhythm,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Dance Central - Xbox 360
+B004J30X4W,added,rhythm,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Country Dance Wii
+B004JHY3ZI,v2,racing,mario_kart,mario_kart_7,ABIS_VIDEO_GAMES,Mario Kart 7 /3DS
+B004KKI7XI,v2,simulation,the_sims,the_sims_3,PHYSICAL_VIDEO_GAME_SOFTWARE,The Sims 3 - Nintendo 3DS
+B004M8K9AW,v2,racing,cars,cars_2_the_video_game,PHYSICAL_VIDEO_GAME_SOFTWARE,Cars 2: The Video Game - Nintendo Wii
+B004W1IX1G,v2,sport,wii_sports,wii_sports_resort,PHYSICAL_VIDEO_GAME_SOFTWARE,Wii Sports Resort
+B004WLRR4K,v2,sport,wii_sports,wii_sports,PHYSICAL_VIDEO_GAME_SOFTWARE,Wii Sports (Nintendo Selects)
+B004Y3CXHM,v2,sport,mlb_the_show,mlb_10_the_show,PHYSICAL_VIDEO_GAME_SOFTWARE,NEW MLB 10 PS3 (Videogame Software)
+B0050SVNP8,v2,turn_based,pokemon,pokemon_black_and_white_2,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokemon White Version 2 - Nintendo DS
+B0050SYZ2G,v2,sport,kinect_sports,kinect_sports_season_two,PHYSICAL_VIDEO_GAME_SOFTWARE,Kinect Sports Season Two
+B0053B66KE,v2,turn_based,pokemon,pokemon_x_and_y,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokémon Y
+B0053BCML6,v2,simulation,animal_crossing,animal_crossing_new_leaf,PHYSICAL_VIDEO_GAME_SOFTWARE,Animal Crossing: New Leaf
+B0053BG26C,v2,rhythm,just_dance,just_dance_3,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 3 [Nintendo Wii]
+B0054IUWSI,v2,simulation,the_sims,the_sims_3_pets,PHYSICAL_VIDEO_GAME_SOFTWARE,The Sims 3: Pets - Playstation 3
+B0054IV0Z2,v2,simulation,the_sims,the_sims_3_pets,PHYSICAL_VIDEO_GAME_SOFTWARE,The Sims 3: Pets - Nintendo 3DS
+B0054IZX78,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Trivial Pursuit - Bet You Know It - Nintendo Wii
+B0058CNXGI,v2,simulation,imagine,imagine_fashion_designer,PHYSICAL_VIDEO_GAME_SOFTWARE,Imagine: Fashion Designer - Nintendo 3DS
+B005EZ5GSW,added,rhythm,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Grease Dance - Playstation 3
+B005M0KSIM,v2,strategy,civilization,sid_meier_s_civilization_v,PHYSICAL_VIDEO_GAME_SOFTWARE,Sid Meier's Civilization V Game of the Year - PC
+B005NBP9P2,added,narrative,,,SOFTWARE,Kira Kira (All-Ages Version) English DVD-Rom
+B005ODQC1O,v2,sport,nba_2k,nba_2k12,DOWNLOADABLE_VIDEO_GAME,NBA 2K12 [Download]
+B0062YB1AQ,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Men of War - Condemned Heroes (PC DVD)
+B006R12DZ6,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Bookworm Wordy Wonder Bundle
+B007M6W36Y,v2,sport,nba_2k,nba_2k13,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K13 - Sony PSP
+B007TY88UO,v2,narrative,nancy_drew,nancy_drew_alibi_in_ashes,DOWNLOADABLE_VIDEO_GAME,Nancy Drew: Alibi in Ashes [Mac Download] [Download]
+B007W8S2MG,v2,turn_based,persona,persona_4,PHYSICAL_VIDEO_GAME_SOFTWARE,Persona 4 Golden - PlayStation Vita
+B0086V5UF0,v2,rhythm,just_dance,just_dance_4,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 4 - Nintendo Wii
+B008DDBMSA,v2,simulation,the_sims,the_sims_3,PHYSICAL_VIDEO_GAME_SOFTWARE,The Sims 3 Plus Supernatural
+B0098VNKDQ,added,strategy,,,ABIS_VIDEO_GAMES,Command&Conquer Ultimate Collection (UK)
+B00A39IEME,v2,simulation,the_sims,the_sims_3,SOFTWARE_GAMES,The Sims 3 Plus University Life
+B00AFD0WAU,v2,narrative,zero_escape,999_nine_hours_nine_persons_nine_doors,PHYSICAL_VIDEO_GAME_SOFTWARE,"999: 9 Hours, 9 Persons, 9 Doors (Nintendo DS, 2010) Original Cover"
+B00AKIPBNS,v2,strategy,fire_emblem,fire_emblem_awakening,PHYSICAL_VIDEO_GAME_SOFTWARE,Fire Emblem: Awakening
+B00AY1ALVS,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,NCAA Football 14 - Playstation 3
+B00BMV9GYM,v2,sport,nhl,nhl_slapshot,PHYSICAL_VIDEO_GAME_SOFTWARE,NHL Slapshot
+B00BRKH7OY,v2,racing,mario_kart,mario_kart_double_dash,PHYSICAL_VIDEO_GAME_SOFTWARE,Mario Kart Double Dash
+B00C1ZBFTW,v2,turn_based,shin_megami_tensei,shin_megami_tensei_iv,PHYSICAL_VIDEO_GAME_SOFTWARE,Shin Megami Tensei IV - Nintendo 3DS
+B00C4XJCQE,added,puzzle_table,,,DOWNLOADABLE_VIDEO_GAME,Trivia Machine Reloaded [Download]
+B00CMQTUCE,v2,sport,kinect_sports,kinect_sports_rivals,CONSOLE_VIDEO_GAMES,Microsoft Kinect Sports Rivals Xbox One English US / 5TW-00001
+B00D3RBZHY,v2,racing,need_for_speed,need_for_speed_rivals,PHYSICAL_VIDEO_GAME_SOFTWARE,Need for Speed: Rivals
+B00D4AK5TY,v2,sport,pes,pro_evolution_soccer_2014,PHYSICAL_VIDEO_GAME_SOFTWARE,Pro Evolution Soccer 2014 - Xbox 360
+B00D7UHT0E,v2,rhythm,just_dance,just_dance_2014,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2014 - Nintendo Wii
+B00DJYK8XS,v2,rhythm,zumba,zumba_fitness_world_party,PHYSICAL_VIDEO_GAME_SOFTWARE,Zumba Fitness World Party - Nintendo Wii
+B00ENQXEX2,v2,simulation,the_sims,the_sims_4,DOWNLOADABLE_VIDEO_GAME,The Sims 4 - Limited Edition - Origin PC [Online Game Code]
+B00GV4V8XC,v2,turn_based,bravely,bravely_default,PHYSICAL_VIDEO_GAME_SOFTWARE,Bravely Default - Nintendo 3DS
+B00H7KDPK8,v2,simulation,the_sims,the_sims_4,DOWNLOADABLE_VIDEO_GAME,The Sims 4 [Instant Access]
+B00IA2O0W4,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Xblaze Code:Embryo - PlayStation Vita
+B00INYEA6K,v2,sport,fifa,2014_fifa_world_cup_brazil,PHYSICAL_VIDEO_GAME_SOFTWARE,EA Sports 2014 FIFA World Cup - Brazil (Xbox 360)
+B00IQCRKP2,v2,sport,kinect_sports,kinect_sports_rivals,PHYSICAL_VIDEO_GAME_SOFTWARE,Kinect Sports Rivals - XBOX One
+B00JM3R6M6,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Tomodachi Life
+B00JSSP35C,v2,rhythm,project_diva,hatsune_miku_project_diva_f_2nd,PHYSICAL_VIDEO_GAME_SOFTWARE,Hatsune Miku: Project Diva F 2nd - PlayStation Vita
+B00JXDJVBE,v2,racing,grid,grid_autosport,CONSOLE_VIDEO_GAMES,GRID Autosport: Black Edition - Xbox 360
+B00K2O54V4,v2,narrative,walking_dead,the_walking_dead_the_complete_first_season,CONSOLE_VIDEO_GAMES,The Walking Dead: The Complete First Season - PlayStation 4
+B00KM66UFQ,v2,simulation,story_of_seasons,story_of_seasons,PHYSICAL_VIDEO_GAME_SOFTWARE,Story of Seasons - Nintendo 3DS
+B00KTNSKT6,v2,rhythm,just_dance,just_dance_2015,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2015 - PlayStation 3
+B00KVRK3EU,v2,turn_based,persona,persona_q_shadow_of_the_labyrinth,PHYSICAL_VIDEO_GAME_SOFTWARE,Persona Q: Shadow of the Labyrinth - Nintendo 3DS Standard Edition
+B00MV7KVP4,v2,narrative,until_dawn,until_dawn,CONSOLE_VIDEO_GAMES,Until Dawn - PlayStation 4
+B00MXENX8W,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Monopoly Family Fun Pack - PlayStation 4 Standard Edition
+B00NP8J2LC,v2,racing,need_for_speed,need_for_speed_rivals,PHYSICAL_VIDEO_GAME_SOFTWARE,Need for Speed Rivals (Complete Edition) - PlayStation 4
+B00PDRZG9U,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Code Name: S.T.E.A.M.
+B00QQTXL6E,added,puzzle_table,,,PHYSICAL_SOFTWARE,OTHERWORLD: OMENS OF SUMMER + SPRINGS OF SHADOWS Hidden Object 2 PACK DVD-ROM PC game
+B00QRDQ9HM,v2,turn_based,shin_megami_tensei,shin_megami_tensei_devil_survivor_2_record_breaker,PHYSICAL_VIDEO_GAME_SOFTWARE,Shin Megami Tensei: Devil Survivor 2 Record Breaker - Nintendo 3DS
+B00QU47SJG,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Final Fantasy X X-2 HD Remaster Standard Edition Playstation 4
+B00R10WZHS,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Final Fantasy X/X-2 HD Remaster
+B00RUZPKYY,v2,strategy,disgaea,disgaea_5_alliance_of_vengeance,PHYSICAL_VIDEO_GAME_SOFTWARE,Disgaea 5: Alliance of Vengeance - PlayStation 4
+B00S6HVSV4,added,puzzle_table,,,DOWNLOADABLE_VIDEO_GAME,The Talos Principle [Online Game Code]
+B00S7O6R4Y,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Puzzle & Dragons Z + Puzzle & Dragons Super Mario Bros. - Nintendo 3DS
+B00SCQXVPA,v2,turn_based,pokemon,pokemon_yellow,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokemon Yellow Version Special Pikachu Edition Game [Game Boy] NEW SAVE BATTERY
+B00SVVUOGU,v2,racing,forza,forza_motorsport_6,PHYSICAL_VIDEO_GAME_SOFTWARE,Forza Motorsport 6 – Xbox One
+B00UG4JK0G,v2,simulation,cities_skylines,cities_skylines,DOWNLOADABLE_VIDEO_GAME,Cities: Skylines - DELUXE EDITION [Online Game Code]
+B00VH44ZTA,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Witches Legacy LAIR OF THE WITCH QUEEN + HUNTER & THE HUNTED Hidden Object PC Game
+B00W1KYT2C,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Dungeon Travelers 2: The Royal Library & the Monster Seal - PlayStation Vita
+B00W435BU0,v2,sport,madden,madden_nfl_16,PHYSICAL_VIDEO_GAME_SOFTWARE,Madden NFL 16 - PlayStation 4
+B00W435CPY,v2,sport,madden,madden_nfl_16,PHYSICAL_VIDEO_GAME_SOFTWARE,Madden NFL 16 - Xbox 360
+B00X8Y18U6,v2,turn_based,digimon,digimon_story_cyber_sleuth,PHYSICAL_VIDEO_GAME_SOFTWARE,Digimon Story: Cyber Sleuth - PlayStation 4
+B00YFAIW4C,v2,rhythm,persona,persona_4_dancing_all_night,PHYSICAL_VIDEO_GAME_SOFTWARE,Persona 4: Dancing All Night - PlayStation Vita Standard Edition Edition
+B00ZJBSBD8,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,TrackMania Turbo - PlayStation 4
+B00ZJBSBLK,v2,turn_based,south_park,south_park_the_fractured_but_whole,PHYSICAL_VIDEO_GAME_SOFTWARE,South Park: The Fractured but Whole - PC
+B00ZJBSCJQ,v2,turn_based,south_park,south_park_the_fractured_but_whole,PHYSICAL_VIDEO_GAME_SOFTWARE,South Park: The Fractured but Whole - PlayStation 4
+B00ZJEW57S,v2,turn_based,south_park,south_park_the_fractured_but_whole,CONSOLE_VIDEO_GAMES,South Park: The Fractured but Whole - Xbox One
+B00ZM6HOCO,v2,turn_based,final_fantasy,world_of_final_fantasy,PHYSICAL_VIDEO_GAME_SOFTWARE,World of Final Fantasy - PlayStation 4
+B00ZO1SUSE,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Stella Glow - Nintendo 3DS
+B00ZS1SRO2,v2,strategy,fire_emblem,fire_emblem_fates,PHYSICAL_VIDEO_GAME_SOFTWARE,Fire Emblem Fates: Conquest - Nintendo 3DS
+B00ZV1C600,v2,sport,mario_tennis,mario_tennis_ultra_smash,CONSOLE_VIDEO_GAMES,Mario Tennis: Ultra Smash
+B010E99JWQ,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,LEGENDS OF THE SECRETS Hidden Object Collection 6 Pack
+B010NCWJXK,v2,strategy,fire_emblem,fire_emblem_fates,PHYSICAL_VIDEO_GAME_SOFTWARE,Fire Emblem Fates: Birthright - Nintendo 3DS Birthright Edition
+B010NRO9GA,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Dovetail Games Train Simulator 2015 (PC)
+B011LQGQT0,v2,turn_based,etrian_odyssey,etrian_mystery_dungeon,PHYSICAL_VIDEO_GAME_SOFTWARE,Etrian Mystery Dungeon: First Print Launch Edition With Special Book & Music CD [Nintendo 3DS]
+B0125NDB28,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,King's Quest - PlayStation 4 Standard Edition
+B013GZ67Y8,v2,strategy,halo,halo_wars_2,PHYSICAL_VIDEO_GAME_SOFTWARE,Halo Wars 2 – Xbox One
+B013HMNNI8,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Moco Moco Friends - Nintendo 3DS
+B013IWC612,v2,narrative,steins_gate,steins_gate,PHYSICAL_VIDEO_GAME_SOFTWARE,"Steins; Gate [PlayStation Vita, PS Vita]"
+B013XJ2M8M,v2,sport,rocket_league,rocket_league,DOWNLOADABLE_VIDEO_GAME,Rocket League [Online Game Code]
+B014FZYV3C,v2,simulation,animal_crossing,animal_crossing_new_leaf,DOWNLOADABLE_VIDEO_GAME,Nintendo Selects: Animal Crossing: New Leaf Welcome amiibo - 3DS [Digital Code]
+B014G0ICFE,added,simulation,,,DOWNLOADABLE_VIDEO_GAME,Tomodachi Life - 3DS [Digital Code]
+B0156SMZCQ,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Hasbro Family Fun Pack - PlayStation 4 Standard Edition
+B015GBU1JW,v2,simulation,animal_crossing,animal_crossing_happy_home_designer,DOWNLOADABLE_VIDEO_GAME,Animal Crossing: Happy Home Designer - 3DS [Digital Code]
+B015YO6NAC,v2,turn_based,pokemon,pokemon_super_mystery_dungeon,DOWNLOADABLE_VIDEO_GAME,Pokémon Super Mystery Dungeon - 3DS [Digital Code]
+B017AGIDV4,v2,narrative,life_is_strange,life_is_strange,PHYSICAL_VIDEO_GAME_SOFTWARE,Life is Strange - PlayStation 4
+B017W16ZNA,v2,turn_based,bravely,bravely_second_end_layer,PHYSICAL_VIDEO_GAME_SOFTWARE,Bravely Second: End Layer - Nintendo 3DS
+B017W16ZUI,v2,turn_based,dragon_quest,dragon_quest_viii_journey_of_the_cursed_king,PHYSICAL_VIDEO_GAME_SOFTWARE,Dragon Quest VIII: Journey of the Cursed King - Nintendo 3DS
+B017W175SE,v2,turn_based,dragon_quest,dragon_quest_vii_fragments_of_the_forgotten_past,PHYSICAL_VIDEO_GAME_SOFTWARE,Dragon Quest VII: Fragments of the Forgotten Past - Nintendo 3DS
+B017WJYX3Q,v2,turn_based,dragon_quest,dragon_quest_viii_journey_of_the_cursed_king,DOWNLOADABLE_VIDEO_GAME,Dragon Quest VIII: Journey of the Cursed King - Preload - 3DS [Digital Code]
+B01BI7XY6A,added,narrative,,,DOWNLOADABLE_VIDEO_GAME,Layers of Fear [Online Game Code]
+B01C93CWU6,v2,turn_based,pokemon,pokemon_sun_and_moon,CONSOLE_VIDEO_GAMES,Pokémon Sun - Nintendo 3DS
+B01D9T0BAC,v2,sport,rocket_league,rocket_league,PHYSICAL_VIDEO_GAME_SOFTWARE,WB Games Rocket League: Collector's Edition - Xbox One
+B01DVP2MQU,v2,sport,rocket_league,rocket_league,PHYSICAL_VIDEO_GAME_SOFTWARE,Rocket League Collectors Edition (PS4)
+B01DVP2N32,v2,sport,rocket_league,rocket_league,PHYSICAL_VIDEO_GAME_SOFTWARE,Rocket League Collector's Edition (Xbox One)
+B01EZAYTGG,v2,rhythm,project_diva,hatsune_miku_project_diva_x,PHYSICAL_VIDEO_GAME_SOFTWARE,Hatsune Miku: Project DIVA X - PlayStation Vita
+B01EZAYTLG,v2,rhythm,project_diva,hatsune_miku_project_diva_x,PHYSICAL_VIDEO_GAME_SOFTWARE,Hatsune Miku: Project DIVA X - PlayStation 4
+B01F84ZHMI,v2,sport,madden,madden_nfl_17,PHYSICAL_VIDEO_GAME_SOFTWARE,Madden NFL 17 - Standard Edition - PlayStation 4
+B01F84ZRSW,v2,sport,madden,madden_nfl_17,PHYSICAL_VIDEO_GAME_SOFTWARE,Madden NFL 17 - Standard Edition - Xbox One
+B01FEHJYUU,v2,strategy,civilization,sid_meier_s_civilization_vi,PHYSICAL_VIDEO_GAME_SOFTWARE,Sid Meier's Civilization VI - PC
+B01FT72NOO,v2,racing,gran_turismo,gran_turismo_sport,CONSOLE_VIDEO_GAMES,Gran Turismo Sport - PlayStation 4
+B01FVTE1U4,v2,sport,rocket_league,rocket_league,PHYSICAL_VIDEO_GAME_SOFTWARE,Rocket League: Collector's Edition - PC
+B01FWLGWHQ,v2,racing,gran_turismo,gran_turismo_sport,PHYSICAL_VIDEO_GAME_SOFTWARE,Gran Turismo Sport - Limited Edition - PlayStation 4
+B01FZ8LYO2,v2,simulation,style_savvy,style_savvy_fashion_forward,PHYSICAL_VIDEO_GAME_SOFTWARE,Style Savvy: Fashion Forward - Nintendo 3DS
+B01GGQBVDG,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Tumblestone - PlayStation 4
+B01GJMAOEE,v2,strategy,xcom,xcom_2,PHYSICAL_VIDEO_GAME_SOFTWARE,XCOM 2 - PlayStation 4
+B01GKH5Q82,v2,sport,fifa,fifa_17,PHYSICAL_VIDEO_GAME_SOFTWARE,FIFA 17 - Xbox One
+B01GKHJP4I,v2,turn_based,persona,persona_5,PHYSICAL_VIDEO_GAME_SOFTWARE,Persona 5 - PlayStation 3 Standard Edition
+B01GKHJP98,v2,turn_based,persona,persona_5,PHYSICAL_VIDEO_GAME_SOFTWARE,Persona 5 - PlayStation Hits - PlayStation 4 Standard Edition
+B01GOK4F7S,v2,sport,nhl,nhl_17,PHYSICAL_VIDEO_GAME_SOFTWARE,NHL 17 - Xbox One
+B01GW3LRD2,v2,racing,forza,forza_horizon_3,PHYSICAL_VIDEO_GAME_SOFTWARE,Forza Horizon 3 – Xbox One
+B01GW8XTXS,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Detroit Become Human - PlayStation 4
+B01GW8XYSI,v2,rhythm,just_dance,just_dance_2017,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2017 - Nintendo Switch
+B01GWGX74Q,v2,rhythm,just_dance,just_dance_2017,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2017 - Wii
+B01GWGXBV0,v2,rhythm,just_dance,just_dance_2017,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2017 - Wii U
+B01GWJCFB4,v2,turn_based,south_park,south_park_the_fractured_but_whole,CONSOLE_VIDEO_GAMES,South Park: The Fractured But Whole SteelBook Gold Edition (Includes Season Pass subscription) - Xbox One
+B01GWLIYUI,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Steep - PlayStation 4 Standard Edition
+B01H0TDDUM,v2,turn_based,south_park,south_park_the_fractured_but_whole,DOWNLOADABLE_VIDEO_GAME,South Park: The Fractured but Whole - Xbox One Digital Code
+B01HTRCXBK,v2,sport,nba_2k,nba_2k17,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K17 Standard Edition - Xbox 360
+B01I6RD28K,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Valhalla Hills - Definitive Edition (Xbox One) - Xbox One
+B01IFFA2YU,v2,simulation,story_of_seasons,story_of_seasons_trio_of_towns,CONSOLE_VIDEO_GAMES,Story of Seasons: Trio of Towns - Nintendo 3DS
+B01IW7Z6EM,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Nintendo Selects: Nintendogs + Cats: Golden Retriever and New Friends - Nintendo 3DS
+B01IW7Z7H8,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Nintendo Selects: Tomodachi Life - Nintendo 3DS
+B01J46CF5I,v2,racing,garfield_kart,garfield_kart,DOWNLOADABLE_VIDEO_GAME,Garfield Kart [Online Game Code]
+B01J6FPZZY,added,rhythm,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Sing - PlayStation 4 Standard Edition
+B01JCV1GWI,v2,turn_based,battle_chasers,battle_chasers_nightwar,PHYSICAL_VIDEO_GAME_SOFTWARE,Battle Chaser Nightwar PS4 - PlayStation 4
+B01JLMKJNK,added,simulation,,,DOWNLOADABLE_VIDEO_GAME,This Is the Police [Online Game Code]
+B01LDUYTX4,v2,sport,mario_sports,mario_sports_superstars,CONSOLE_VIDEO_GAMES,Mario Sports Superstars - Nintendo 3DS
+B01LWMKX66,v2,narrative,minecraft,minecraft_story_mode,PHYSICAL_VIDEO_GAME_SOFTWARE,Minecraft: Story Mode- The Complete Adventure - PlayStation 3
+B01LY0OWNZ,v2,narrative,house_of_1000_doors,house_of_1000_doors_serpent_flame,DOWNLOADABLE_VIDEO_GAME,House of 1000 Doors: Serpent Flame [Download]
+B01M0N0FQI,added,narrative,,,DOWNLOADABLE_VIDEO_GAME,Phoenix Wright Ace Attorney Trilogy - 3DS [Digital Code]
+B01M11TRQM,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Hasbro Family Fun Pack Conquest Edition - PlayStation 4
+B01M35Z9VL,added,narrative,,,CONSOLE_VIDEO_GAMES,Zero Escape: The Nonary Games - PlayStation 4
+B01M3XI64W,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Sudden Strike 4 (PS4) - PlayStation 4
+B01M5BXF54,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Rollercoaster Tycoon 9 Game Megapack (PC DVD)
+B01MQA3LZG,v2,sport,mlb_the_show,mlb_the_show_17,PHYSICAL_VIDEO_GAME_SOFTWARE,MLB The Show 17 - Standard Edition - PlayStation 4
+B01MR7GOF0,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Utawarerumono: Mask of Deception - PlayStation 4
+B01MT8L7BX,v2,puzzle_table,puyo_puyo_tetris,puyo_puyo_tetris,CONSOLE_VIDEO_GAMES,Puyo Puyo Tetris - Nintendo Switch
+B01MU9Q16L,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Earthlock : Festival of Magic - PlayStation 4
+B01MU9VV36,v2,turn_based,octopath_traveler,octopath_traveler,PHYSICAL_VIDEO_GAME_SOFTWARE,Octopath Traveler
+B01MUAOE7I,v2,sport,nba_2k,nba_2k18,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K18 Standard Edition - Nintendo Switch
+B01MYAEE7X,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Micro Machines World Series - Xbox One
+B01MYGIPU5,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Stardew Valley: Collector's Edition - Xbox One
+B01MZ0FW3T,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,FlatOut 4 - Xbox One
+B01N1034ZH,v2,sport,fifa,fifa_18,PHYSICAL_VIDEO_GAME_SOFTWARE,FIFA 18 Standard Edition - Nintendo Switch
+B01N1037CV,v2,racing,mario_kart,mario_kart_8,PHYSICAL_VIDEO_GAME_SOFTWARE,Mario Kart 8 Deluxe - Nintendo Switch
+B01N1081RO,v2,racing,mario_kart,mario_kart_8,PHYSICAL_VIDEO_GAME_SOFTWARE,Mario Kart 8 Deluxe (Nintendo Switch)
+B01N12ES3A,v2,strategy,fire_emblem,fire_emblem_echoes_shadows_of_valentia,PHYSICAL_VIDEO_GAME_SOFTWARE,Fire Emblem Echoes: Shadows of Valentia - Nintendo 3DS Standard Edition
+B01N199PG7,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Stardew Valley: Collector's Edition - PlayStation 4
+B01N2GQ54A,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Dark Rose Valkyrie - PlayStation 4
+B01N2VISUC,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Techland Torment: Tides Of Numenera - PlayStation 4
+B01N4SU6W9,v2,racing,dirt,dirt_4,PHYSICAL_VIDEO_GAME_SOFTWARE,DiRT 4 - Day One Edition - Xbox One
+B01N4WQG0L,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Project CARS 2 - Xbox One
+B01N7FT0NW,v2,narrative,danganronpa,danganronpa_v3_killing_harmony,PHYSICAL_VIDEO_GAME_SOFTWARE,Danganronpa V3: Killing Harmony - PlayStation 4
+B01N7RE3HB,v2,turn_based,pokemon,pokemon_let_s_go,PHYSICAL_VIDEO_GAME_SOFTWARE,"Pokémon: Let's Go, Eevee! - Nintendo Switch"
+B01N99QSNF,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,DEPONIA THE COMPLETE JORNEY
+B01NAUMXRC,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,WRC 6: World Rally Championship - Xbox One
+B06VW14Z9Y,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Infinifactory - PlayStation 4
+B06WW86T94,v2,strategy,super_robot_wars,super_robot_wars_v,PHYSICAL_VIDEO_GAME_SOFTWARE,Super Robot Wars V (English Subs) for PlayStation Vita [PS Vita]
+B06X14Q8N3,v2,simulation,story_of_seasons,story_of_seasons_trio_of_towns,PHYSICAL_VIDEO_GAME_SOFTWARE,Story of Seasons: Trio of Towns - Nintendo 3DS
+B06XDT288C,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Industry Giant 2 - PlayStation 4 - PlayStation 4 2017 Edition
+B06XDTXS55,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Shadow Tactics: Blades of the Shogun - PlayStation 4
+B06XH297M5,v2,narrative,minecraft,minecraft_story_mode,PHYSICAL_VIDEO_GAME_SOFTWARE,Minecraft: Story Mode - The Complete Adventure - Nintendo Switch
+B06XNYH6QB,v2,narrative,house_of_1000_doors,house_of_1000_doors_family_secrets,DOWNLOADABLE_VIDEO_GAME,House of 1000 Doors: Family Secrets [Download]
+B06XX5DJQQ,v2,racing,cars,cars_3_driven_to_win,PHYSICAL_VIDEO_GAME_SOFTWARE,WB Games Cars 3: Driven to Win - Playstation 4
+B06Y3BVJ16,v2,turn_based,digimon,digimon_story_cyber_sleuth_hacker_s_memory,PHYSICAL_VIDEO_GAME_SOFTWARE,Digimon Story Cyber Sleuth: Hacker's Memory - PlayStation 4
+B06Y5VQMKK,v2,racing,mario_kart,mario_kart_8,DOWNLOADABLE_VIDEO_GAME,Mario Kart 8 Deluxe - Nintendo Switch [Digital Code]
+B06Y6C39VF,v2,narrative,house_of_1000_doors,house_of_1000_doors_the_palm_of_zoroaster,DOWNLOADABLE_VIDEO_GAME,House of 1000 Doors: The Palm of Zoroaster Collector's Edition [Download]
+B06ZY2129H,v2,turn_based,miitopia,miitopia,PHYSICAL_VIDEO_GAME_SOFTWARE,Miitopia - Nintendo 3DS
+B07145HNFS,v2,sport,madden,madden_nfl_18,PHYSICAL_VIDEO_GAME_SOFTWARE,Madden NFL 18 - Xbox One
+B0716KTMR6,v2,narrative,zero_escape,zero_escape_zero_time_dilemma,PHYSICAL_VIDEO_GAME_SOFTWARE,Zero Escape: Zero Time Dilemma - PlayStation 4
+B071HLGRS9,v2,strategy,fire_emblem,fire_emblem_echoes_shadows_of_valentia,DOWNLOADABLE_VIDEO_GAME,Fire Emblem Echoes: Shadows of Valentia - Nintendo 3DS [Digital Code]
+B071JQQ9PK,v2,turn_based,pokemon,pokemon_ultra_sun_and_ultra_moon,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokémon Ultra Moon - Nintendo 3DS
+B071JQRWJ7,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Radiant Historia: Perfect Chronology - Nintendo 3DS
+B071JQS1MF,v2,turn_based,shin_megami_tensei,shin_megami_tensei_strange_journey_redux,PHYSICAL_VIDEO_GAME_SOFTWARE,Shin Megami Tensei: Strange Journey Redux - Nintendo 3DS
+B071JRMKBH,v2,strategy,mario_rabbids,mario_rabbids_kingdom_battle,DOWNLOADABLE_VIDEO_GAME,Mario + Rabbids Kingdom Battle - Nintendo Switch Standard Edition
+B071P9HFNH,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,"Official Version - X-Plane 11 Global Flight Simulator (PC, MAC & LINUX)"
+B071WNTGFY,v2,turn_based,pokemon,pokemon_ultra_sun_and_ultra_moon,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokémon Ultra Sun - Nintendo 3DS
+B071WQMQCT,v2,sport,fifa,fifa_18,DOWNLOADABLE_VIDEO_GAME,FIFA 18 [Instant Access]
+B071WVXMSL,v2,strategy,mario_rabbids,mario_rabbids_kingdom_battle,PHYSICAL_VIDEO_GAME_SOFTWARE,Mario + Rabbids Kingdom Battle (Nintendo Switch)
+B071XNBL33,v2,racing,mario_kart,mario_kart_8,PHYSICAL_VIDEO_GAME_SOFTWARE,Mario Kart 8 Deluxe
+B071XTQDFF,added,strategy,,,CONSOLE_VIDEO_GAMES,TRIANGLE STRATEGY - Nintendo Switch
+B07214P31Y,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Hidden Agenda - PlayStation 4
+B07219L389,v2,rhythm,just_dance,just_dance_2018,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2018 (Nintendo Switch)
+B072JSM93G,v2,rhythm,just_dance,just_dance_2018,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2018 - Xbox One
+B072JSM93H,v2,rhythm,just_dance,just_dance_2018,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2018 - Wii U
+B072JV3B5L,v2,racing,need_for_speed,need_for_speed_payback,DOWNLOADABLE_VIDEO_GAME,Need for Speed Payback - XBOX One [Digital Code]
+B072K1C5RH,v2,racing,the_crew,the_crew_2,PHYSICAL_VIDEO_GAME_SOFTWARE,The Crew 2 - PlayStation 4
+B072K4GRD6,v2,rhythm,just_dance,just_dance_2018,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2018 (PS3)
+B072K4RBRN,v2,racing,the_crew,the_crew_2,PHYSICAL_VIDEO_GAME_SOFTWARE,The Crew 2 (PS4)
+B072LMWGQS,v2,turn_based,battle_chasers,battle_chasers_nightwar,PHYSICAL_VIDEO_GAME_SOFTWARE,Battle Chaser Nightwar Nintendo Switch - Nintendo Switch
+B072N1VXHZ,v2,turn_based,pokemon,pokemon_ultra_sun_and_ultra_moon,DOWNLOADABLE_VIDEO_GAME,Pokémon Ultra Sun - 3DS [Digital Code]
+B073VY62G9,v2,narrative,minecraft,minecraft_story_mode_season_2,CONSOLE_VIDEO_GAMES,Minecraft: Story Mode - Season 2 - Xbox One Standard Edition
+B0748VH8ZF,v2,simulation,the_sims,the_sims_4,PHYSICAL_VIDEO_GAME_SOFTWARE,The Sims 4 - Xbox One
+B0748XK1KM,v2,simulation,the_sims,the_sims_4,CONSOLE_VIDEO_GAMES,The Sims 4 - PlayStation 4
+B0749QKW74,v2,simulation,the_sims,the_sims_4,PHYSICAL_VIDEO_GAME_SOFTWARE,The Sims 4 (PS4)
+B074RN39MS,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Pure Farming 2018 - PlayStation 4
+B074RNSCDB,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Pure Farming 2018 - Xbox One
+B074ZNXSGP,v2,racing,the_crew,the_crew_2,PHYSICAL_VIDEO_GAME_SOFTWARE,The Crew 2 Gold Edition - Xbox One
+B0752N8NPJ,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Black Mirror - PS4
+B0755KKXRK,v2,narrative,layton,layton_s_mystery_journey_katrielle_and_the_millionaires_conspiracy,PHYSICAL_VIDEO_GAME_SOFTWARE,LAYTON’S MYSTERY JOURNEY: Katrielle and the Millionaires' Conspiracy - Nintendo 3DS
+B075MSKYRK,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,The Alliance Alive - Nintendo 3DS
+B075QNZ1HM,added,simulation,,,DOWNLOADABLE_VIDEO_GAME,Zoo Tycoon 2 Ultimate Collection [Download]
+B075RFRYQ6,added,simulation,,,DOWNLOADABLE_VIDEO_GAME,RollerCoaster Tycoon Mega Pack [Download]
+B075VWFYDR,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,The 25th Ward: The Silver Case - PlayStation 4 Limited Edition
+B075Y1WZFD,v2,simulation,the_sims,the_sims_4,DOWNLOADABLE_VIDEO_GAME,The SIMS 4 - Xbox One [Digital Code]
+B0763VZ7XG,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,This Is The Police Nintendo Switch - Nintendo Switch
+B076T69RMB,v2,sport,rocket_league,rocket_league,PHYSICAL_VIDEO_GAME_SOFTWARE,Rocket League: Collector's Edition - Xbox One
+B076TK4M96,added,simulation,,,DOWNLOADABLE_VIDEO_GAME,Stardew Valley - Nintendo Switch [Digital Code]
+B076ZQ2C1B,v2,strategy,mario_rabbids,mario_rabbids_kingdom_battle,ABIS_VIDEO_GAMES,Mario Plus Rabbids Kingdom Battle (Nintendo Switch)
+B0776222G1,v2,sport,mlb_the_show,mlb_the_show_18,PHYSICAL_VIDEO_GAME_SOFTWARE,Mlb 18 the Show MVP Edition
+B077697JGL,v2,sport,mlb_the_show,mlb_the_show_18,ABIS_VIDEO_GAMES,Sony MLB The Show 18 Video Game for Playstation 4-3002228
+B0779KT7XF,v2,simulation,animal_crossing,animal_crossing_new_leaf,PHYSICAL_VIDEO_GAME_SOFTWARE,Nintendo Selects: Animal Crossing: New Leaf Welcome amiibo (No Card) - Nintendo 3DS
+B077KHY5ND,v2,sport,rocket_league,rocket_league,DOWNLOADABLE_VIDEO_GAME,Rocket League - Nintendo Switch [Digital Code]
+B077QL7M5W,v2,racing,need_for_speed,need_for_speed_payback,PHYSICAL_VIDEO_GAME_SOFTWARE,Need For Speed PayBack (Xbox One)
+B077R2N9VB,added,rhythm,,,PHYSICAL_VIDEO_GAME_SOFTWARE,MUSYNX - Nintendo Switch
+B077R6TC71,v2,simulation,the_sims,the_sims_4,PHYSICAL_VIDEO_GAME_SOFTWARE,The Sims 4 - Playstation 4 PS4
+B077ZQYXY2,v2,sport,rocket_league,rocket_league,PHYSICAL_VIDEO_GAME_SOFTWARE,Rocket League: Collector's Edition - Nintendo Switch
+B07813N19P,v2,sport,fifa,fifa_18,PHYSICAL_VIDEO_GAME_SOFTWARE,FIFA 18 Standard Edition World Cup Update - PlayStation 4
+B07868TXGV,v2,sport,fifa,fifa_18,PHYSICAL_VIDEO_GAME_SOFTWARE,FIFA 18 Nintendo Switch
+B078K1VP7Z,v2,simulation,style_savvy,style_savvy_styling_star,DOWNLOADABLE_VIDEO_GAME,Style Savvy: Styling Star - 3DS [Digital Code]
+B078K46SNS,v2,turn_based,pokemon,pokemon_crystal,DOWNLOADABLE_VIDEO_GAME,Pokémon Crystal - 3DS [Digital Code]
+B078LHP564,added,sport,,,ABIS_VIDEO_GAMES,Konami Jikkyou Powerful Pro Yakyuu 2018 VR SONY PS4 PLAYSTATION 4 JAPANESE VERSION
+B078W93NPV,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,The Banner Saga Collection Bonus Edition PS4 - PlayStation 4
+B078WXCZWY,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,The Raven HD - Xbox One
+B078WYKY7F,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,The Raven HD - PlayStation 4
+B078XYF9SV,v2,sport,mario_tennis,mario_tennis_aces,PHYSICAL_VIDEO_GAME_SOFTWARE,Mario Tennis Aces - Nintendo Switch
+B078YQ866V,v2,narrative,pokemon,detective_pikachu,PHYSICAL_VIDEO_GAME_SOFTWARE,Detective Pikachu - Nintendo 3DS
+B078YRH6XV,v2,turn_based,south_park,south_park_the_stick_of_truth,PHYSICAL_VIDEO_GAME_SOFTWARE,South Park: The Stick of Truth - PlayStation 4 Standard Edition
+B078YS5X59,v2,turn_based,south_park,south_park_the_stick_of_truth,PHYSICAL_VIDEO_GAME_SOFTWARE,South Park: The Stick of Truth - Xbox One Standard Edition
+B0792DY2W3,v2,narrative,life_is_strange,life_is_strange_before_the_storm,PHYSICAL_VIDEO_GAME_SOFTWARE,Life is Strange: Before The Storm - PlayStation 4
+B0792MKTRP,v2,narrative,life_is_strange,life_is_strange_before_the_storm,PHYSICAL_VIDEO_GAME_SOFTWARE,Life is Strange: Before The Storm Limited Edition - PlayStation 4
+B079HFV255,v2,strategy,darkest_dungeon,darkest_dungeon,PHYSICAL_VIDEO_GAME_SOFTWARE,Darkest Dungeon: Ancestral Edition - PlayStation 4
+B079JGHRK3,v2,turn_based,south_park,south_park_the_stick_of_truth,ABIS_VIDEO_GAMES,South Park The Stick Of Truth HD (PS4)
+B079M4FL1D,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Surviving Mars - PlayStation 4
+B079R2HR3J,v2,strategy,darkest_dungeon,darkest_dungeon,PHYSICAL_VIDEO_GAME_SOFTWARE,Darkest Dungeon: Ancestral Edition - Nintendo Switch
+B079Y11QGW,added,racing,,,DOWNLOADABLE_VIDEO_GAME,Burnout Paradise Remastered - PS4 [Digital Code]
+B079YHJS63,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Burnout Paradise Remastered - PlayStation 4
+B079YN39LS,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Burnout Paradise Remastered - Xbox One
+B07B3LLG8M,v2,simulation,the_sims,the_sims_4,DOWNLOADABLE_VIDEO_GAME,The Sims 4 - Plus Cats & Dogs Bundle - Origin PC [Online Game Code]
+B07B3Y426M,v2,strategy,mario_rabbids,mario_rabbids_kingdom_battle,DOWNLOADABLE_VIDEO_GAME,Mario + Rabbids Kingdom Battle Gold Edition - Nintendo Switch [Digital Code]
+B07B45WF41,added,rhythm,,,PHYSICAL_VIDEO_GAME_SOFTWARE,VOEZ - Nintendo Switch
+B07B956T7C,v2,turn_based,persona,persona_5,ABIS_VIDEO_GAMES,Persona 5 (PS4)
+B07BBDZGTN,v2,turn_based,south_park,south_park_the_fractured_but_whole,PHYSICAL_VIDEO_GAME_SOFTWARE,South Park: The Fractured but Whole - Nintendo Switch Standard Edition
+B07BC326XK,v2,turn_based,octopath_traveler,octopath_traveler,PHYSICAL_VIDEO_GAME_SOFTWARE,Octopath Traveler: Wayfarer’s Edition - Nintendo Switch
+B07BHJ1WCS,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Tennis World Tour - Xbox One
+B07BHS4CNQ,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Frost Punk Victorian Edition - PC
+B07BHTWMZ2,v2,turn_based,pokemon,pokemon_gold_and_silver,CONSOLE_VIDEO_GAMES,Pokemon Gold Version (Renewed)
+B07BJ5SVJT,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Riot: Civil Unrest - Nintendo Switch
+B07BKKNRC9,v2,narrative,steins_gate,steins_gate,PHYSICAL_VIDEO_GAME_SOFTWARE,STEINS;GATE ELITE - Nintendo Switch
+B07BKL2TF4,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,428: Shibuya Scramble - PlayStation 4
+B07BLKRN99,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,V-Rally - PlayStation 4
+B07BP3J6RG,v2,turn_based,dragon_quest,dragon_quest_xi_echoes_of_an_elusive_age,PHYSICAL_VIDEO_GAME_SOFTWARE,"Dragon Quest XI Echoes of an Elusive Age, Edition of Light - PlayStation 4"
+B07BS73N8T,v2,turn_based,dragon_quest,dragon_quest_xi_echoes_of_an_elusive_age,DOWNLOADABLE_VIDEO_GAME,DRAGON QUEST XI: Echoes of an Elusive Age - Steam PC [Online Game Code]
+B07BTN9YXB,v2,turn_based,dragon_quest,dragon_quest_xi_echoes_of_an_elusive_age,PHYSICAL_VIDEO_GAME_SOFTWARE,Dragon Quest XI Echoes Of An Elusive Age (PS4)
+B07BVY39ZX,v2,sport,mario_tennis,mario_tennis_aces,DOWNLOADABLE_VIDEO_GAME,Mario Tennis Aces - Nintendo Switch [Digital Code]
+B07BW16JST,v2,turn_based,octopath_traveler,octopath_traveler,DOWNLOADABLE_VIDEO_GAME,Octopath Traveler - Nintendo Switch [Digital Code]
+B07C12TTDV,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Tropico 6 - Xbox One
+B07C4SGGZ2,v2,simulation,jurassic_world_evolution,jurassic_world_evolution,PHYSICAL_VIDEO_GAME_SOFTWARE,Jurassic World Evolution - Xbox One Edition
+B07C65JC3G,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Metal Max Xeno - PlayStation 4
+B07CCBRLJR,v2,simulation,jurassic_world_evolution,jurassic_world_evolution,PHYSICAL_VIDEO_GAME_SOFTWARE,Jurassic World Evolution - PlayStation 4 Edition
+B07CDJ34P4,v2,simulation,harvest_moon,harvest_moon_light_of_hope,PHYSICAL_VIDEO_GAME_SOFTWARE,Harvest Moon: Light of Hope Special Edition - Nintendo Switch
+B07CMVWX43,v2,strategy,super_robot_wars,super_robot_wars_x,PHYSICAL_VIDEO_GAME_SOFTWARE,PS Vita Super Robot Wars X (English) for Playstation Vita
+B07CPWHFT3,added,strategy,,,DOWNLOADABLE_VIDEO_GAME,BATTLETECH - Digital Deluxe Edition [Online Game Code]
+B07D122T41,added,puzzle_table,,,CONSOLE_VIDEO_GAMES,Crystal Crisis - Nintendo Switch
+B07D4YBV7W,added,narrative,,,CONSOLE_VIDEO_GAMES,Jake Hunter Detective Story: Ghost of The Dusk - Nintendo 3DS
+B07D6T4V5Y,v2,turn_based,pokemon,pokemon_crystal,CONSOLE_VIDEO_GAMES,Pokemon Crystal Version - New Save Battery (Renewed)
+B07D77HYR5,v2,sport,madden,madden_nfl_19,PHYSICAL_VIDEO_GAME_SOFTWARE,Madden NFL 19 - PlayStation 4
+B07D85WWNB,v2,simulation,animal_crossing,animal_crossing_new_leaf,PHYSICAL_VIDEO_GAME_SOFTWARE,Nintendo Selects - Animal Crossing New Leaf: Welcome amiibo (Nintendo 3DS)
+B07D886TLW,v2,turn_based,trails,the_legend_of_heroes_trails_of_cold_steel_iv,PHYSICAL_VIDEO_GAME_SOFTWARE,The Legend of Heroes Trails of Cold Steel(Sen no Kiseki) IV ～The End Of Saga～ - PS4 Japanese Ver.
+B07D89KT67,v2,racing,f1,f1_2018,PHYSICAL_VIDEO_GAME_SOFTWARE,F1 2018 Headline Edition – Xbox One
+B07D8KZ5NK,v2,racing,sonic,team_sonic_racing,PHYSICAL_VIDEO_GAME_SOFTWARE,Team Sonic Racing - PlayStation 4
+B07D8LQR6Q,v2,racing,sonic,team_sonic_racing,PHYSICAL_VIDEO_GAME_SOFTWARE,Team Sonic Racing - Nintendo Switch
+B07D8SDG77,v2,strategy,divinity,divinity_original_sin_2,PHYSICAL_VIDEO_GAME_SOFTWARE,Divinity: Original Sin 2 - Xbox One Definitive Edition
+B07D8SF1JS,v2,strategy,divinity,divinity_original_sin_2,PHYSICAL_VIDEO_GAME_SOFTWARE,Divinity: Original Sin 2 - PlayStation 4 Definitive Edition
+B07DD7QTBM,v2,rhythm,just_dance,just_dance_2019,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2019 - Xbox One Standard Edition
+B07DD7T1CS,v2,rhythm,just_dance,just_dance_2019,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2019 - PlayStation 4 Standard Edition
+B07DDD9CPN,v2,rhythm,just_dance,just_dance_2019,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2019 - Wii Standard Edition
+B07DDDB4BK,v2,rhythm,just_dance,just_dance_2019,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2019 - Nintendo Switch Standard Edition
+B07DDHHFV1,v2,rhythm,just_dance,just_dance_2019,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2019 - Xbox 360 Standard Edition
+B07DFKMQWS,v2,racing,sonic,team_sonic_racing,PHYSICAL_VIDEO_GAME_SOFTWARE,Team Sonic Racing (Nintendo Switch)
+B07DFNSHYG,v2,racing,sonic,team_sonic_racing,PHYSICAL_VIDEO_GAME_SOFTWARE,Team Sonic Racing (Xbox One)
+B07DGCBSCY,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Wreckfest - PlayStation 4
+B07DGD7QKJ,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Wreckfest - Xbox One
+B07DHMFZ3B,v2,turn_based,pokemon,pokemon_let_s_go,DOWNLOADABLE_VIDEO_GAME,"Pokémon: Let’s Go, Pikachu! (Switch) - Nintendo Switch [Digital Code]"
+B07DHSD2JD,v2,turn_based,pokemon,pokemon_let_s_go,DOWNLOADABLE_VIDEO_GAME,"Pokémon: Let’s Go, Eevee! (Switch) - Nintendo Switch [Digital Code]"
+B07DJ1SS29,v2,turn_based,pokemon,pokemon_let_s_go,PHYSICAL_VIDEO_GAME_SOFTWARE,"Pokémon: Let’s Go, Eevee! (Nintendo Switch)"
+B07DJ3VQST,v2,sport,nba_2k,nba_2k19,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K19 20th Anniversary Edition - PS4
+B07DJZHQPX,v2,racing,forza,forza_horizon_4,PHYSICAL_VIDEO_GAME_SOFTWARE,Forza Horizon 4: Standard Edition – Xbox One
+B07DK13HKX,v2,strategy,fire_emblem,fire_emblem_three_houses,PHYSICAL_VIDEO_GAME_SOFTWARE,Fire Emblem: Three Houses
+B07DK4T1X1,v2,puzzle_table,tetris,tetris_effect,PHYSICAL_VIDEO_GAME_SOFTWARE,Tetris Effect - PlayStation 4
+B07DKGXLSK,v2,sport,nba_2k,nba_2k19,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K19 (Nintendo Switch)
+B07DKZ9K13,v2,sport,fifa,fifa_19,PHYSICAL_VIDEO_GAME_SOFTWARE,FIFA 19 - Standard - Xbox One
+B07DL2SY2B,v2,sport,fifa,fifa_19,PHYSICAL_VIDEO_GAME_SOFTWARE,FIFA 19 - Standard - PlayStation 4
+B07DLDCVG1,v2,turn_based,pokemon,pokemon_red_and_blue,CONSOLE_VIDEO_GAMES,Pokemon Red Version - Working Save Battery (Renewed)
+B07DLL13RG,v2,sport,fifa,fifa_19,ABIS_DOWNLOADABLE_SOFTWARE,FIFA 19 - Xbox One [Digital Code]
+B07DLTC77X,v2,sport,fifa,fifa_19,DOWNLOADABLE_VIDEO_GAME,FIFA 19 - Standard - PS4 [Digital Code]
+B07DM18JYK,v2,sport,fifa,fifa_19,PHYSICAL_VIDEO_GAME_SOFTWARE,FIFA 19 (Nintendo Switch)
+B07DM28TT5,v2,sport,nba_2k,nba_2k19,DOWNLOADABLE_VIDEO_GAME,NBA 2K19 - PS4 [Digital Code]
+B07DM7KD4W,v2,strategy,fire_emblem,fire_emblem_three_houses,DOWNLOADABLE_VIDEO_GAME,Fire Emblem: Three Houses - Nintendo Switch [Digital Code]
+B07DMB257X,v2,turn_based,pokemon,pokemon_sword_and_shield,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokemon Shield - Nintendo Switch
+B07DMB5DWC,v2,racing,forza,forza_horizon_4,DOWNLOADABLE_VIDEO_GAME,Forza Horizon 4: Standard Edition – Xbox & Windows [Digital Code]
+B07DMDF62Z,v2,racing,trials,trials_rising,PHYSICAL_VIDEO_GAME_SOFTWARE,Trials Rising - PlayStation 4 Gold Edition
+B07DMFDC6W,v2,turn_based,pokemon,pokemon_sword_and_shield,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokemon Sword - Nintendo Switch
+B07DMJ2ML1,v2,sport,fifa,fifa_19,PHYSICAL_VIDEO_GAME_SOFTWARE,FIFA 19 Champions Edition - Nintendo Switch
+B07DN8YCZV,v2,sport,madden,madden_nfl_19,DOWNLOADABLE_VIDEO_GAME,Madden NFL 19: Hall of Fame Edition - Xbox One [Digital Code]
+B07DNJ2VZT,v2,sport,madden,madden_nfl_19,DOWNLOADABLE_VIDEO_GAME,Madden NFL 19 - PS4 [Digital Code]
+B07DNJ4HZ5,v2,sport,madden,madden_nfl_19,DOWNLOADABLE_VIDEO_GAME,Madden NFL 19 - Xbox One [Digital Code]
+B07DNM11PC,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,DriveClub HITS - PlayStation 4
+B07DNZCHJ7,v2,rhythm,just_dance,just_dance_2019,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2019 (PS4) (PS4)
+B07DP1375Z,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Crayola Scoot - Nintendo Switch
+B07DQ43VFQ,v2,sport,nba_2k,nba_2k19,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K19 - Nintendo Switch
+B07DQ99FLC,v2,sport,nba_2k,nba_2k19,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K19 - Xbox One
+B07DQMMPML,v2,sport,nba_2k,nba_2k19,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K19 - PlayStation 4
+B07DX61JTD,v2,sport,mario_tennis,mario_tennis_aces,PHYSICAL_VIDEO_GAME_SOFTWARE,Mario Tennis Aces - Nintendo Switch
+B07F2QF98N,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Space Hulk - PlayStation 4
+B07F6P52NQ,v2,racing,nascar,nascar_heat_3,PHYSICAL_VIDEO_GAME_SOFTWARE,NASCAR Heat 3 - PlayStation 4
+B07FDMY2X5,v2,racing,mudrunner,mudrunner_american_wilds,PHYSICAL_VIDEO_GAME_SOFTWARE,Mudrunner - American Wilds Edition - Nintendo Switch
+B07FDQL2VR,v2,racing,mudrunner,mudrunner_american_wilds,PHYSICAL_VIDEO_GAME_SOFTWARE,Mudrunner - American Wilds Edition - PlayStation 4
+B07FFL9FQX,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Banner Saga Trilogy - Nintendo Switch
+B07FFNHVQB,v2,strategy,xcom,xcom_2,PHYSICAL_VIDEO_GAME_SOFTWARE,XCOM 2 Collection - PlayStation 4
+B07FGCW4YS,v2,simulation,farming_simulator,farming_simulator_19,PHYSICAL_VIDEO_GAME_SOFTWARE,Farming Simulator 19 - PlayStation 4
+B07FJ3ZFG3,v2,racing,nascar,nascar_heat_3,PHYSICAL_VIDEO_GAME_SOFTWARE,NASCAR Heat 3 - Xbox One
+B07FKJG1CJ,v2,turn_based,battle_chasers,battle_chasers_nightwar,DOWNLOADABLE_VIDEO_GAME,Battle Chasers: Nightwar [Download]
+B07G3SRKNY,v2,sport,rocket_league,rocket_league,PHYSICAL_VIDEO_GAME_SOFTWARE,Rocket League Ultimate Edition - Nintendo Switch
+B07G3VX75Y,v2,sport,rocket_league,rocket_league,CONSOLE_VIDEO_GAMES,Rocket League Ultimate Edition - PlayStation 4
+B07G4RKT81,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Punchline - PlayStation 4
+B07G7H3Y6Z,v2,rhythm,persona,persona_5_dancing_in_starlight,PHYSICAL_VIDEO_GAME_SOFTWARE,Persona 5: Dancing In Starlight - PlayStation 4
+B07G7YP27Q,added,rhythm,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Persona Dancing: Endless Night Collection - PlayStation 4
+B07GBZ68ZH,v2,turn_based,etrian_odyssey,etrian_odyssey_nexus,PHYSICAL_VIDEO_GAME_SOFTWARE,Etrian Odyssey Nexus - Nintendo 3DS
+B07GC7WP4Q,v2,narrative,spirit_hunter,spirit_hunter_death_mark,PHYSICAL_VIDEO_GAME_SOFTWARE,Spirit Hunter: Death Mark - PlayStation 4
+B07GCQJPDC,v2,narrative,spirit_hunter,spirit_hunter_death_mark,CONSOLE_VIDEO_GAMES,Spirit Hunter: Death Mark - Nintendo Switch
+B07GCQJPRD,v2,narrative,spirit_hunter,spirit_hunter_death_mark,CONSOLE_VIDEO_GAMES,Spirit Hunter: Death Mark Limited Edition - Nintendo Switch
+B07GVSBQXH,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Nickelodeon Kart Racers - Nintendo Switch
+B07GVWXRBP,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Goosebumps The Game - Nintendo Switch
+B07H2RCLJX,added,strategy,,,DOWNLOADABLE_VIDEO_GAME,Into the Breach - Nintendo Switch [Digital Code]
+B07H7NVG25,v2,racing,trials,trials_rising,DOWNLOADABLE_VIDEO_GAME,Trials Rising - Gold Edition | PC Code - Ubisoft Connect
+B07H82NR7G,v2,racing,trials,trials_rising,DOWNLOADABLE_VIDEO_GAME,Trials Rising | PC Code - Ubisoft Connect
+B07HCT37HS,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Final Fantasy X & X-2 HD Remaster - Xbox One
+B07HGBX9ZS,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Gear Club Unlimited 2 (NSW) - Nintendo Switch
+B07HGVZ5F1,added,sport,,,CONSOLE_VIDEO_GAMES,Sports Party - Nintendo Switch Standard Edition
+B07HH8ZSMM,v2,strategy,civilization,sid_meier_s_civilization_vi,PHYSICAL_VIDEO_GAME_SOFTWARE,Sid Meier's Civilization VI - Nintendo Switch
+B07HLQNJ5F,v2,sport,fifa,fifa_19,PHYSICAL_VIDEO_GAME_SOFTWARE,FIFA 19 (Xbox One)
+B07HNST5QL,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Hasbro Game Night for Nintendo Switch - Nintendo Switch Standard Edition
+B07HNW6XCC,v2,narrative,steins_gate,steins_gate,PHYSICAL_VIDEO_GAME_SOFTWARE,STEINS;GATE ELITE: Limited Edition - Nintendo Switch
+B07HNYB9SJ,v2,narrative,steins_gate,steins_gate,PHYSICAL_VIDEO_GAME_SOFTWARE,STEINS;GATE ELITE: Limited Edition - PlayStation 4
+B07HRHCP11,v2,sport,nba_2k,nba_2k_playgrounds_2,DOWNLOADABLE_VIDEO_GAME,NBA 2K Playgrounds 2 (Pre-Purchase/Launch Day) - Xbox One [Digital Code]
+B07HTFD1SG,v2,simulation,animal_crossing,animal_crossing_new_horizons,PHYSICAL_VIDEO_GAME_SOFTWARE,Nintendo Animal Crossing: New Horizons - Nintendo Switch
+B07HY67GZL,added,puzzle_table,,,CONSOLE_VIDEO_GAMES,America's Greatest Game Shows: Wheel of Fortune & Jeopardy - Nintendo Switch Standard Edition
+B07J31LVZT,v2,simulation,the_sims,the_sims_4,DOWNLOADABLE_VIDEO_GAME,The Sims 4 - Plus Cats and Dogs - Xbox One [Digital Code]
+B07J329666,v2,turn_based,trails,the_legend_of_heroes_trails_of_cold_steel,PHYSICAL_VIDEO_GAME_SOFTWARE,The Legend of Heroes: Trails of Cold Steel - Decisive Edition - PlayStation 4
+B07J3G1Y71,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,ATV Drift & Tricks - Nintendo Switch
+B07J6ZZ83K,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Hasbro Game Night (Nintendo Switch)
+B07JB4ZR2Y,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Final Fantasy X|X-2 HD Remaster - Nintendo Switch
+B07JHKMHL7,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Xenon Racer - Nintendo Switch
+B07JVCK516,v2,turn_based,trails,the_legend_of_heroes_trails_of_cold_steel_ii,PHYSICAL_VIDEO_GAME_SOFTWARE,The Legend of Heroes: Trails of Cold Steel II - Relentless Edition - PlayStation 4
+B07K183G2X,v2,narrative,dark_pictures,the_dark_pictures_anthology_man_of_medan,PHYSICAL_VIDEO_GAME_SOFTWARE,The Dark Pictures Anthology - Man of Medan - Xbox One
+B07K1XLCH5,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Quantic Dream Collection - PlayStation 4
+B07K8QFMQT,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Phoenix Wright Ace Attorney 123 PS4 Naruhodo Selection game Japan
+B07KJZMQPR,v2,narrative,until_dawn,until_dawn,PHYSICAL_VIDEO_GAME_SOFTWARE,Until Dawn Hits - PlayStation 4
+B07KK6D28X,v2,turn_based,trails,the_legend_of_heroes_trails_of_cold_steel,PHYSICAL_VIDEO_GAME_SOFTWARE,The Legend of Heroes: Trails of Cold Steel (PS4)
+B07KMNJXZD,v2,turn_based,trails,the_legend_of_heroes_trails_of_cold_steel_ii,PHYSICAL_VIDEO_GAME_SOFTWARE,The Legend of Heroes: Trails of Cold Steel II (PS4)
+B07KQV9LM7,v2,racing,dirt,dirt_rally_2_0,PHYSICAL_VIDEO_GAME_SOFTWARE,DiRT Rally 2.0 - PlayStation 4
+B07KRZSZDD,v2,sport,nhl,nhl_19,PHYSICAL_VIDEO_GAME_SOFTWARE,NHL 19 - Xbox One
+B07KWP34J2,v2,rhythm,taiko_no_tatsujin,taiko_no_tatsujin_drum_session,DOWNLOADABLE_VIDEO_GAME,Taiko No Tatsujin: Drum Session! - PS4 [Digital Code]
+B07KY4LRXY,v2,strategy,civilization,sid_meier_s_civilization_vi,DOWNLOADABLE_VIDEO_GAME,Sid Meier’s Civilization VI - Nintendo Switch [Digital Code]
+B07KZMX7VG,v2,sport,mlb_the_show,mlb_the_show_19,PHYSICAL_VIDEO_GAME_SOFTWARE,MLB The Show 19 - PlayStation 4
+B07L1C28N9,v2,simulation,rollercoaster_tycoon,rollercoaster_tycoon_adventures,PHYSICAL_VIDEO_GAME_SOFTWARE,Rollercoaster Tycoon: Adventures - Nintendo Switch Standard Edition
+B07LDWXDNJ,v2,simulation,the_sims,the_sims_3,CONSOLE_VIDEO_GAMES,The Sims 3 - Nintendo Wii (Renewed)
+B07LFGRPQY,v2,rhythm,fitness_boxing,fitness_boxing,DOWNLOADABLE_VIDEO_GAME,Fitness Boxing - Nintendo Switch [Digital Code]
+B07LFH6YXG,v2,turn_based,final_fantasy,chocobo_s_mysterious_dungeon_everybody,PHYSICAL_VIDEO_GAME_SOFTWARE,Chocobo's mysterious dungeon Everybody!
+B07MDJNTMQ,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Truberbrook - Nintendo Switch
+B07MJLM32H,v2,narrative,our_world_is_ended,our_world_is_ended,CONSOLE_VIDEO_GAMES,Our World Is Ended. [Day One Edition] (Nintendo Switch)
+B07MK3SVBN,v2,strategy,dragon_ball,super_dragon_ball_heroes_world_mission,CONSOLE_VIDEO_GAMES,Super DRAGON BALL Heroes: World Mission Hero Edition - Nintendo Switch
+B07MVD4FXS,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Pro Yakyuu Spirits 2019 [Japan Import]
+B07MWSVYFR,v2,turn_based,trails,the_legend_of_heroes_trails_of_cold_steel_iii,PHYSICAL_VIDEO_GAME_SOFTWARE,The Legend of Heroes: Trails of Cold Steel III - PlayStation 4
+B07MWVBX1X,v2,strategy,darkest_dungeon,darkest_dungeon,PHYSICAL_VIDEO_GAME_SOFTWARE,Darkest Dungeon: Collector's Edition Console - Nintendo Switch
+B07N3MMK3J,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Prototype Taishou x Alice All in One NINTENDO SWITCH REGION FREE JAPANESE VERSION
+B07N82DY2C,v2,turn_based,persona,persona_q2_new_cinema_labyrinth,PHYSICAL_VIDEO_GAME_SOFTWARE,Persona Q2: New Cinema Labyrinth ''Showtime'' Premium Edition – Nintendo 3DS
+B07N82L98K,v2,turn_based,persona,persona_q2_new_cinema_labyrinth,PHYSICAL_VIDEO_GAME_SOFTWARE,Persona Q2: New Cinema Labyrinth Standard Edition - Nintendo 3DS
+B07N83XVX7,added,rhythm,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Cytus Alpha - Nintendo Switch
+B07NDT3FXD,v2,narrative,our_world_is_ended,our_world_is_ended,PHYSICAL_VIDEO_GAME_SOFTWARE,Our World is Ended Day 1 Edition
+B07NDXFRBT,v2,narrative,our_world_is_ended,our_world_is_ended,PHYSICAL_VIDEO_GAME_SOFTWARE,Our World is Ended Day 1 Edition
+B07NQ24PTK,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,YouTubers Life OMG! (Nintendo Switch)
+B07NQGDXRY,v2,turn_based,dragon_quest,dragon_quest_xi_echoes_of_an_elusive_age,PHYSICAL_VIDEO_GAME_SOFTWARE,Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition - Nintendo Switch
+B07NQJNNM4,v2,strategy,fire_emblem,fire_emblem_three_houses,PHYSICAL_VIDEO_GAME_SOFTWARE,Fire Emblem: Three Houses Seasons of Warfare Edition - Nintendo Switch Seasons of Warfare Edition
+B07P2H1G4S,v2,racing,monster_jam,monster_jam_steel_titans,PHYSICAL_VIDEO_GAME_SOFTWARE,Monster Jam Steel Titans - PlayStation 4 Standard Edition
+B07P5TL4SH,v2,turn_based,pokemon,pokemon_sword_and_shield,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokémon Shield - Nintendo Switch
+B07PC7X38X,v2,turn_based,pokemon,pokemon_sword_and_shield,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokémon Sword - Nintendo Switch
+B07PDNLH8C,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Little Friends: Dogs & Cats - Nintendo Switch
+B07PGX7V1N,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Destiny Connect: Tick-Tock Travelers Time Capsule Edition - Nintendo Switch
+B07PN92ZF7,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Mutant Year Zero: Road to Eden Deluxe Edition (PS4) - PlayStation 4
+B07PQ7B1CP,added,turn_based,,,DOWNLOADABLE_VIDEO_GAME,FINAL FANTASY X/X2 HD Remaster (Pre-Purchase / Launch Day) - Xbox One [Digital Code]
+B07PYT8GK9,v2,narrative,ai_somnium,ai_the_somnium_files,PHYSICAL_VIDEO_GAME_SOFTWARE,AI: The Somnium Files Day One Edition - Nintendo Switch
+B07PZXYCJQ,v2,narrative,ai_somnium,ai_the_somnium_files,PHYSICAL_VIDEO_GAME_SOFTWARE,AI: The Somnium Files Day One Edition - PlayStation 4
+B07Q3ZXTPL,v2,turn_based,dragon_quest,dragon_quest_xi_echoes_of_an_elusive_age,PHYSICAL_VIDEO_GAME_SOFTWARE,Dragon Quest Xi: Echoes of An Elusive Age - PlayStation 4
+B07Q96PY9B,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Kotodama: The 7 Mysteries of Fujisawa - PlayStation 4
+B07QMTSVSP,v2,sport,madden,madden_nfl_20,PHYSICAL_VIDEO_GAME_SOFTWARE,Madden NFL 20 Superstar Edition - PlayStation 4
+B07QPW72CQ,v2,sport,madden,madden_nfl_20,PHYSICAL_VIDEO_GAME_SOFTWARE,Madden NFL 20 - PlayStation 4
+B07QPW7N6M,v2,sport,madden,madden_nfl_20,PHYSICAL_VIDEO_GAME_SOFTWARE,Madden NFL 20 - Xbox One
+B07QRHRBVM,added,sport,,,CONSOLE_VIDEO_GAMES,Instant Sports (Nintendo Switch)
+B07RVHGF3G,v2,racing,f1,f1_2019,PHYSICAL_VIDEO_GAME_SOFTWARE,F1 2019 Anniversary Edition - Xbox One
+B07RXW74N5,added,racing,,,CONSOLE_VIDEO_GAMES,Race with Ryan - Xbox One
+B07RXWV6BD,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Race with Ryan - PlayStation 4
+B07S1DBGMZ,v2,strategy,yu_gi_oh,yu_gi_oh_legacy_of_the_duelist_link_evolution,PHYSICAL_VIDEO_GAME_SOFTWARE,Yu-Gi-Oh! Legacy of the Duelist: Link Evolution - Nintendo Switch
+B07S372R3V,v2,racing,nascar,nascar_heat_4,PHYSICAL_VIDEO_GAME_SOFTWARE,NASCAR Heat 4 - PlayStation 4
+B07SG1521N,v2,rhythm,just_dance,just_dance_2020,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2020 - Nintendo Wii Standard Edition
+B07SGKJHD3,v2,racing,sonic,team_sonic_racing,PHYSICAL_VIDEO_GAME_SOFTWARE,Team Sonic Racing (Nintendo Switch)
+B07SH35NTY,v2,rhythm,just_dance,just_dance_2020,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2020 - PlayStation 4 Standard Edition
+B07SHJ3ZQR,v2,sport,fifa,fifa_20,PHYSICAL_VIDEO_GAME_SOFTWARE,FIFA 20 Standard Edition - PlayStation 4
+B07SJFWCSL,v2,turn_based,dragon_quest,dragon_quest_xi_echoes_of_an_elusive_age,PHYSICAL_VIDEO_GAME_SOFTWARE,Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition - Nintendo Switch
+B07SJHNPPC,v2,sport,fifa,fifa_20,PHYSICAL_VIDEO_GAME_SOFTWARE,FIFA 20 Standard Edition - Xbox One
+B07SK37PK2,v2,rhythm,just_dance,just_dance_2020,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2020 - Nintendo Switch Standard Edition
+B07SK4V2WR,v2,rhythm,just_dance,just_dance_2020,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2020 - Xbox One Standard Edition
+B07SL6ZXBL,v2,simulation,animal_crossing,animal_crossing_new_horizons,PHYSICAL_VIDEO_GAME_SOFTWARE,Animal Crossing: New Horizons - Nintendo Switch
+B07SR1BRN5,v2,simulation,animal_crossing,animal_crossing_new_horizons,DOWNLOADABLE_VIDEO_GAME,Animal Crossings New Horizons - Nintendo Switch [Digital Code]
+B07ST2KZNH,v2,strategy,disgaea,disgaea_4,PHYSICAL_VIDEO_GAME_SOFTWARE,Disgaea 4 Complete+ - PlayStation 4
+B07SV4WDHK,v2,simulation,animal_crossing,animal_crossing_new_horizons,PHYSICAL_VIDEO_GAME_SOFTWARE,Animal Crossing: New Horizons
+B07SXMV8LZ,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Cris Tales (NSW) - Nintendo Switch
+B07SXNKFGS,v2,sport,mario_sonic,mario_sonic_at_the_olympic_games_tokyo_2020,PHYSICAL_VIDEO_GAME_SOFTWARE,Mario & Sonic at the Olympic Games Tokyo 2020 - Nintendo Switch
+B07T2PH7D3,v2,sport,nhl,nhl_20,PHYSICAL_VIDEO_GAME_SOFTWARE,NHL 20 - PlayStation 4
+B07T2PLL6K,v2,sport,nhl,nhl_20,PHYSICAL_VIDEO_GAME_SOFTWARE,NHL 20 - Xbox One
+B07TD6YMJ1,v2,sport,nba_2k,nba_2k20,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K20 Xbox One
+B07TDR2LMJ,v2,simulation,harvest_moon,harvest_moon_light_of_hope,PHYSICAL_VIDEO_GAME_SOFTWARE,Harvest Moon: Light of Hope SE Complete - Nintendo Switch
+B07THWL2DZ,v2,sport,nba_2k,nba_2k20,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K20 - PlayStation 4
+B07TKN9GLV,v2,sport,nba_2k,nba_2k20,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K20 Legend Edition Xbox One
+B07TKNFSKM,v2,sport,pes,konami_efootball_pes_2020,PHYSICAL_VIDEO_GAME_SOFTWARE,Konami eFootball PES 2020 - PlayStation 4
+B07TMNRVP2,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,The Bard's Tale IV: Director's Cut - PlayStation 4
+B07TTCTT9Z,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Reel Fishing: Road Trip Adventure - Nintendo Switch
+B07TW2GC65,v2,narrative,layton,layton_s_mystery_journey_katrielle_and_the_millionaires_conspiracy,PHYSICAL_VIDEO_GAME_SOFTWARE,Layton's MYSTERY JOURNEY: Katrielle and the Millionaires' Conspiracy - Deluxe Edition - Nintendo Switch
+B07TYG7771,added,strategy,,,CONSOLE_VIDEO_GAMES,Digimon Survive - Nintendo Switch
+B07TYJCQVB,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,The Walking Dead: The Telltale Definitive Series - PlayStation 4
+B07V2PFTTQ,v2,strategy,fire_emblem,fire_emblem_three_houses,DOWNLOADABLE_VIDEO_GAME,Fire Emblem: Three Houses + Fire Emblem:Three Houses Expansion Pass Bundle - Nintendo Switch [Digital Code]
+B07V39LMKL,v2,narrative,spirit_hunter,spirit_hunter_ng,PHYSICAL_VIDEO_GAME_SOFTWARE,Spirit Hunter: NG - Nintendo Switch Standard Edition
+B07V3Q279M,v2,narrative,layton,layton_s_mystery_journey_katrielle_and_the_millionaires_conspiracy,PHYSICAL_VIDEO_GAME_SOFTWARE,Layton's Mystery Journey: Katrielle and the Millionaires' Conspiracy (Nintendo Switch)
+B07V42555Q,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Digimon Story Cyber Sleuth: Complete Edition - Nintendo Switch
+B07V6N926V,v2,sport,madden,madden_nfl_20,DOWNLOADABLE_VIDEO_GAME,Madden NFL 20 Standard Edition - Xbox One [Digital Code]
+B07V6P3X1L,v2,rhythm,ddr,dance_dance_revolution_max_2,PHYSICAL_VIDEO_GAME_SOFTWARE,Dance Dance Revolution Max 2 - PlayStation 2 (Renewed)
+B07V6P9WPG,v2,rhythm,ddr,dance_dance_revolution_ddr_max,PHYSICAL_VIDEO_GAME_SOFTWARE,Dance Dance Revolution DDR Max - PlayStation 2 (Renewed)
+B07V7RPZQH,v2,sport,madden,madden_nfl_20,DOWNLOADABLE_VIDEO_GAME,Madden NFL 20: Ultimate Superstar Edition [Xbox One Digital Code]
+B07VFVNWNH,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokemon Platinum (Renewed)
+B07VL5R3D6,v2,simulation,two_point,two_point_hospital,PHYSICAL_VIDEO_GAME_SOFTWARE,Two Point Hospital - PlayStation 4
+B07VMNJV39,v2,rhythm,zumba,zumba_burn_it_up,PHYSICAL_VIDEO_GAME_SOFTWARE,Zumba: Burn It Up! - Nintendo Switch
+B07VPDS5NL,v2,simulation,two_point,two_point_hospital,PHYSICAL_VIDEO_GAME_SOFTWARE,Two Point Hospital - Nintendo Switch
+B07VQD2CD2,v2,racing,garfield_kart,garfield_kart_furious_racing,PHYSICAL_VIDEO_GAME_SOFTWARE,Garfield Kart: Furious Racing (PS4) - PlayStation 4
+B07VYMLMWQ,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Pool Nation - PlayStation 4
+B07VZR9PTM,v2,narrative,ai_somnium,ai_the_somnium_files,PHYSICAL_VIDEO_GAME_SOFTWARE,AI: The Somnium Files
+B07W95HD9T,v2,racing,need_for_speed,need_for_speed_heat,PHYSICAL_VIDEO_GAME_SOFTWARE,Need for Speed Heat - Xbox One
+B07WGJC4VC,v2,racing,need_for_speed,need_for_speed_heat,PHYSICAL_VIDEO_GAME_SOFTWARE,Need for Speed Heat
+B07WPM411R,v2,simulation,animal_crossing,animal_crossing_new_leaf,PHYSICAL_VIDEO_GAME_SOFTWARE,Animal Crossing New Leaf -Nintendo 3DS (World Edition)
+B07WTRXP7Y,v2,turn_based,pokemon,pokemon_sword_and_shield,DOWNLOADABLE_VIDEO_GAME,Pokémon Shield - Nintendo Switch [Digital Code]
+B07WTRY3HN,v2,turn_based,dragon_quest,dragon_quest_xi_echoes_of_an_elusive_age,DOWNLOADABLE_VIDEO_GAME,DRAGON QUEST XI S – Echoes of an Elusive Age – Definitive Edition - [Switch Digital Code]
+B07WTRY78V,v2,turn_based,pokemon,pokemon_sword_and_shield,DOWNLOADABLE_VIDEO_GAME,Pokémon Sword - Nintendo Switch [Digital Code]
+B07WZZWGTS,v2,rhythm,project_diva,hatsune_miku_project_diva_mega_mix,PHYSICAL_VIDEO_GAME_SOFTWARE,Hatsune Miku Project DIVA MEGA39's(Mega Mix) – Switch Japan Version
+B07X1ZKTMW,v2,sport,nba_2k,nba_2k20,DOWNLOADABLE_VIDEO_GAME,NBA 2K20 Standard - [Xbox One Digital Code]
+B07X25XTJN,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Slay The Spire - PlayStation 4
+B07X46SGQ5,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Crazy Machines (PSVR) (PS4) (PS4)
+B07X5GC58X,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Wargroove - Nintendo Switch
+B07XG71C43,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Tokyo Mirage Session #FE Encore - Nintendo Switch
+B07XLTWYFW,v2,strategy,civilization,sid_meier_s_civilization_vi,PHYSICAL_VIDEO_GAME_SOFTWARE,Sid Meier's Civilization VI - Xbox One
+B07XQR6F59,v2,racing,gran_turismo,gran_turismo_sport,PHYSICAL_VIDEO_GAME_SOFTWARE,Gran Turismo Sport Hits - PlayStation 4
+B07XVYYTNB,v2,strategy,civilization,sid_meier_s_civilization_vi,PHYSICAL_VIDEO_GAME_SOFTWARE,Sid Meier's Civilization VI - PlayStation 4
+B07XYHDMJ6,v2,turn_based,pokemon,pokemon_ruby_and_sapphire,PHYSICAL_VIDEO_GAME_SOFTWARE,3DS Pokemon Omega Ruby -- World Edition
+B07Y1WDHH2,added,narrative,,,CONSOLE_VIDEO_GAMES,Raging Loop - Nintendo Switch
+B07Y44TL28,v2,narrative,code_realize,code_realize_guardian_of_rebirth,PHYSICAL_VIDEO_GAME_SOFTWARE,Code: Realize Guardian of Rebirth - Nintendo Switch Standard Edition
+B07YFF2KWG,v2,simulation,the_sims,the_sims_4,PHYSICAL_VIDEO_GAME_SOFTWARE,The Sims 4 Plus Island Living Bundle - PlayStation 4
+B07YQKZZPQ,added,puzzle_table,,,DOWNLOADABLE_VIDEO_GAME,Baba Is You - Nintendo Switch [Digital Code]
+B07YVSJS2X,added,rhythm,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Avicii Invector - PlayStation 4
+B07Z494S63,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Life is Strange 2 - Xbox One
+B07ZD8JTRL,added,turn_based,,,ABIS_VIDEO_GAMES,SWITCH FINAL FANTASY VII AND VIII REMASTERED TWIN PACK
+B07ZGC8X4G,v2,narrative,code_realize,code_realize_future_blessings,PHYSICAL_VIDEO_GAME_SOFTWARE,Code: Realize Future Blessings - Nintendo Switch
+B07ZL7GTPH,v2,strategy,civilization,sid_meier_s_civilization_vi,DOWNLOADABLE_VIDEO_GAME,Sid Meier's Civilization VI (Pre-Purchase / Launch Day) Standard - [Xbox One Digital Code]
+B07ZLJX6CJ,v2,sport,mlb_the_show,mlb_the_show_20,PHYSICAL_VIDEO_GAME_SOFTWARE,MLB The Show 20 MVP Edition for Playstation 4
+B07ZRZLYM6,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Dr Kawashima's Brain Training (Nintendo Switch)
+B07ZZV11K5,v2,puzzle_table,jackbox,the_jackbox_party_pack_6,DOWNLOADABLE_VIDEO_GAME,The Jackbox Party Pack 6 - Nintendo Switch [Digital Code]
+B0814C2B19,v2,narrative,layton,layton_s_mystery_journey_katrielle_and_the_millionaires_conspiracy,DOWNLOADABLE_VIDEO_GAME,LAYTON'S MYSTERY JOURNEY: Katrielle and the Millionaires' Conspiracy - Deluxe Edition - Nintendo Switch [Digital Code]
+B081768W8L,v2,strategy,super_robot_wars,super_robot_wars_x,PHYSICAL_VIDEO_GAME_SOFTWARE,Super Robot Wars X (English) - Nintendo Switch
+B081FRQZYB,v2,racing,monster_jam,monster_jam,PHYSICAL_VIDEO_GAME_SOFTWARE,Monster Jam
+B081W4X9RW,v2,turn_based,persona,persona_5,PHYSICAL_VIDEO_GAME_SOFTWARE,Persona 5 Royal: Phantom Thieves
+B081W5KQVR,v2,turn_based,persona,persona_5,PHYSICAL_VIDEO_GAME_SOFTWARE,Persona 5 Royal: Steelbook Launch Edition - PlayStation 4
+B0829P2YSW,v2,turn_based,persona,persona_5,PHYSICAL_VIDEO_GAME_SOFTWARE,Persona 5 Royal Launch Edition (PS4)
+B082FV1CWP,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Everybody's Golf VR - PlayStation 4 VR Full Game Key Card
+B082MT1PKY,v2,racing,sonic,sonic_riders_zero_gravity,PHYSICAL_VIDEO_GAME_SOFTWARE,Sonic Riders: Zero Gravity - PlayStation 2 (Renewed)
+B082PNF54N,v2,strategy,xcom,xcom_enemy_unknown,PHYSICAL_VIDEO_GAME_SOFTWARE,XCOM: Enemy Unknown - Xbox 360 (Renewed)
+B0833XB257,v2,racing,mudrunner,snowrunner,PHYSICAL_VIDEO_GAME_SOFTWARE,Snowrunner - PlayStation 4
+B083F4P1D5,v2,racing,cars,cars_3_driven_to_win,PHYSICAL_VIDEO_GAME_SOFTWARE,Cars 3: Driven To Win (Nintendo Switch)
+B083PKWHGX,v2,turn_based,pokemon,pokemon_mystery_dungeon_rescue_team,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokemon Mystery Dungeon: Rescue Team DX (Nintendo Switch)
+B083Q4QVXW,v2,turn_based,pokemon,pokemon_mystery_dungeon_rescue_team,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokémon Mystery Dungeon: Rescue Team DX - Nintendo Switch
+B083V9C1NH,v2,turn_based,pokemon,pokemon_sword_and_shield,DOWNLOADABLE_VIDEO_GAME,Pokémon Shield + Pokémon Shield Expansion Pass - [Switch Digital Code]
+B083V9WSHQ,v2,turn_based,pokemon,pokemon_sword_and_shield,DOWNLOADABLE_VIDEO_GAME,Pokémon Sword + Pokémon Sword Expansion Pass - [Switch Digital Code]
+B084295L4W,v2,strategy,fire_emblem,fire_emblem_awakening,CONSOLE_VIDEO_GAMES,3DS Fire Emblem Awakening - World Edition
+B0842BM7JN,v2,turn_based,pokemon,pokemon_x_and_y,PHYSICAL_VIDEO_GAME_SOFTWARE,3DS Pokemon X -- World Edition
+B084DLSPXQ,v2,turn_based,mary_skelter,mary_skelter_2,PHYSICAL_VIDEO_GAME_SOFTWARE,Mary Skelter 2 - Nintendo Switch
+B085M3JRH8,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Monster Truck Championship (NSW) - Nintendo Switch
+B085PS9F4H,v2,turn_based,persona,persona_5,PHYSICAL_VIDEO_GAME_SOFTWARE,Persona 5 Royal: Standard Edition - PlayStation 4
+B085RNLN3P,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,The Dungeon of Naheulbeuk: The Amulet of Chaos (Chicken Edition) - PlayStation 4
+B085RRT5XX,added,strategy,,,CONSOLE_VIDEO_GAMES,The Dungeon of Naheulbeuk: The Amulet of Chaos - Chicken Edition - Nintendo Switch
+B0866VX5KK,v2,narrative,collar_malice,collar_x_malice,PHYSICAL_VIDEO_GAME_SOFTWARE,Collar X Malice - Nintendo Switch
+B0869L7BGP,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Descenders - PlayStation 4
+B086BVMVYW,v2,strategy,xcom,xcom_2,CONSOLE_VIDEO_GAMES,XCOM 2 Collection
+B086G2D8BR,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Clubhouse Games: 51 Worldwide Classics - Nintendo Switch
+B086G788Y2,v2,turn_based,bravely,bravely_default_ii,CONSOLE_VIDEO_GAMES,Bravely Default II - Nintendo Switch
+B086LML1R3,v2,simulation,story_of_seasons,story_of_seasons_friends_of_mineral_town,PHYSICAL_VIDEO_GAME_SOFTWARE,Story of Seasons: Friends of Mineral Town - Nintendo Switch
+B086V43Y87,v2,turn_based,trails,the_legend_of_heroes_trails_of_cold_steel_iv,PHYSICAL_VIDEO_GAME_SOFTWARE,The Legend of Heroes: Trails of Cold Steel IV - Frontline Edition - PlayStation 4
+B086VBLTKW,v2,turn_based,trails,the_legend_of_heroes_trails_of_cold_steel_iv,PHYSICAL_VIDEO_GAME_SOFTWARE,The Legend of Heroes: Trails of Cold Steel IV - Frontline Edition - Nintendo Switch
+B086XSDXMF,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Pqube Aokana - Four Rhythms Across the Blue - Nintendo Switch
+B086Y1HD4C,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,ROBOTICS;NOTES ELITE & DaSH Double Pack - Nintendo Switch
+B086Z9D3TD,added,puzzle_table,,,DOWNLOADABLE_VIDEO_GAME,Clubhouse Games: 51 Worldwide Classics - Nintendo Switch [Digital Code]
+B08746VVF1,v2,narrative,dark_pictures,the_dark_pictures_little_hope,PHYSICAL_VIDEO_GAME_SOFTWARE,The Dark Pictures: Little Hope - PlayStation 4
+B087C75BXW,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,My Baby (NSW) - Nintendo Switch
+B087X7NJR3,v2,turn_based,trails,the_legend_of_heroes_hajimari_no_kiseki,PHYSICAL_VIDEO_GAME_SOFTWARE,The Legend Of Heroes: Hajimari No Kiseki (Japan Import) (RegionFree)
+B087XRPCBD,v2,racing,nascar,nascar_heat_5,PHYSICAL_VIDEO_GAME_SOFTWARE,NASCAR Heat 5 - Xbox One
+B087YNY1ZV,v2,narrative,collar_malice,collar_x_malice_unlimited,PHYSICAL_VIDEO_GAME_SOFTWARE,Collar X Malice Unlimited - Nintendo Switch Standard Edition
+B0882G76YD,added,strategy,,,DOWNLOADABLE_VIDEO_GAME,Command and Conquer Remastered - Steam PC [Online Game Code}
+B0886TTGTK,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Skater XL - PlayStation 4
+B088GDVZXZ,v2,sport,pga_tour_2k,pga_tour_2k21,PHYSICAL_VIDEO_GAME_SOFTWARE,PGA TOUR 2K21 - Xbox One
+B088GF3QZ1,v2,sport,pga_tour_2k,pga_tour_2k21,PHYSICAL_VIDEO_GAME_SOFTWARE,PGA TOUR 2K21 - Nintendo Switch Standard Edition
+B088GFJLVJ,v2,sport,pga_tour_2k,pga_tour_2k21,DOWNLOADABLE_VIDEO_GAME,PGA Tour 2K21 Standard - Nintendo Switch [Digital Code]
+B088GFR26K,v2,sport,pga_tour_2k,pga_tour_2k21,PHYSICAL_VIDEO_GAME_SOFTWARE,PGA TOUR 2K21 - PlayStation 4
+B088HYTLRG,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Tony Hawk's Pro Skater 1 + 2 - Xbox One
+B088J1DJ2G,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Tony Hawk's Pro Skater 1 + 2 - PlayStation 4
+B088LGST76,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Piofiore: Fated Memories - Nintendo Switch
+B088LT5Z3Y,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Café Enchanté - Nintendo Switch
+B088MTC1RV,added,sport,,,CONSOLE_VIDEO_GAMES,Skater XL (PS4)
+B088P2LSCM,v2,racing,f1,f1_2020,PHYSICAL_VIDEO_GAME_SOFTWARE,F1 2020 Deluxe Schumacher Edition - PlayStation 4 Deluxe Schumacher Edition
+B088P36YQJ,v2,racing,f1,f1_2020,PHYSICAL_VIDEO_GAME_SOFTWARE,F1 2020 Standard Edition - PlayStation 4 Standard Edition
+B089D392LW,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Hidden Objects Collection for Nintendo Switch
+B089D4XWWS,v2,sport,madden,madden_nfl_21,PHYSICAL_VIDEO_GAME_SOFTWARE,Madden NFL 21 - Xbox One
+B089DFJJGR,v2,sport,madden,madden_nfl_21,PHYSICAL_VIDEO_GAME_SOFTWARE,Madden NFL 21 - PlayStation 4
+B089F479ZR,v2,sport,fifa,fifa_21,PHYSICAL_VIDEO_GAME_SOFTWARE,FIFA 21 – Xbox One & Xbox Series X
+B089F47Q76,v2,sport,fifa,fifa_21,PHYSICAL_VIDEO_GAME_SOFTWARE,FIFA 21 – PlayStation 4 & PlayStation 5
+B089L7TK1X,v2,racing,dirt,dirt_5,PHYSICAL_VIDEO_GAME_SOFTWARE,DIRT 5 - PlayStation
+B089L7X4ZV,v2,sport,madden,madden_nfl_21,PHYSICAL_VIDEO_GAME_SOFTWARE,Madden NFL 21 (PS4)
+B089M2FPMY,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Nexomon Extinction - Nintendo Switch
+B089RD7KNS,v2,strategy,xcom,xcom_2,DOWNLOADABLE_VIDEO_GAME,XCOM 2 Collection Standard - Nintendo Switch [Digital Code]
+B089X1ZV74,v2,rhythm,just_dance,just_dance_2021,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2021 (Nintendo Switch)
+B08B4SHYNQ,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,13 Sentinels: Aegis Rim - PlayStation 4
+B08B9HLT72,v2,racing,mario_kart,mario_kart_wii,PHYSICAL_VIDEO_GAME_SOFTWARE,Wii Mario Kart - World Edition (by Nintendo)
+B08BD9ZV2R,v2,racing,need_for_speed,need_for_speed_hot_pursuit,PHYSICAL_VIDEO_GAME_SOFTWARE,Need For Speed: Hot Pursuit Remastered (Nintendo Switch)
+B08BHJSG21,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Port Royale 4 - PlayStation 4
+B08BMTDPLG,v2,sport,fifa,fifa_21,DOWNLOADABLE_VIDEO_GAME,FIFA 21: Standard - PC [Online Game Code]
+B08BP9GT7H,v2,sport,nhl,nhl_21,PHYSICAL_VIDEO_GAME_SOFTWARE,NHL 21 - PlayStation 4
+B08BRQKSMB,v2,rhythm,just_dance,just_dance_2021,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2021 - Nintendo Switch Standard Edition
+B08BXHCQKR,v2,sport,nba_2k,nba_2k21,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K21 - Xbox One
+B08BXHGPVB,v2,sport,nba_2k,nba_2k21,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K21 - PlayStation 4
+B08BXHN34V,v2,sport,nba_2k,nba_2k21,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K21 Mamba Forever Edition - Nintendo Switch
+B08C63M3PS,v2,sport,nba_2k,nba_2k21,DOWNLOADABLE_VIDEO_GAME,NBA 2K21 Standard - PC [Online Game Code]
+B08CYQ8BQM,v2,sport,nhl,nhl_21,PHYSICAL_VIDEO_GAME_SOFTWARE,NHL 21 - PlayStation 4
+B08D7DKLPC,v2,sport,nba_2k,nba_2k21,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K21 - PlayStation 5 Standard Edition
+B08D7F6ZX3,v2,sport,nba_2k,nba_2k21,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K21 - Xbox Series X Standard Edition
+B08DHD44XV,v2,rhythm,just_dance,just_dance_2020,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2020 - Nintendo Switch [video game]
+B08DJFQNFL,v2,simulation,flight_simulator,microsoft_flight_simulator,DOWNLOADABLE_VIDEO_GAME,Microsoft Flight Simulator: Premium Deluxe Edition – Windows 10 [Digital Code]
+B08DJXW579,v2,turn_based,dragon_quest,dragon_quest_xi_echoes_of_an_elusive_age,PHYSICAL_VIDEO_GAME_SOFTWARE,Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition
+B08DJZRM5M,v2,turn_based,dragon_quest,dragon_quest_xi_echoes_of_an_elusive_age,PHYSICAL_VIDEO_GAME_SOFTWARE,Dragon Quest XI S: Echoes of An Elusive Age - Definitive Edition
+B08F8KRRGL,added,simulation,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Stardew Valley (Nintendo Switch)
+B08FP5NMQV,v2,simulation,my_universe,my_universe_school_teacher,PHYSICAL_VIDEO_GAME_SOFTWARE,My Universe - School Teacher (NSW) - Nintendo Switch
+B08FT7DY1G,v2,simulation,my_universe,my_universe_cooking_star_restaurant,PHYSICAL_VIDEO_GAME_SOFTWARE,My Universe - Cooking Star Restaurant (NSW)
+B08FTDWKXW,v2,simulation,my_universe,my_universe_cooking_star_restaurant,PHYSICAL_VIDEO_GAME_SOFTWARE,My Universe - Cooking Star Restaurant (PS4) - PlayStation 4
+B08G99WBP9,v2,sport,madden,madden_nfl_21,DOWNLOADABLE_VIDEO_GAME,Madden NFL 21 – Xbox Series X|S – Xbox One [Digital Code]
+B08GMG3CTL,v2,sport,pga_tour_2k,pga_tour_2k21,DOWNLOADABLE_VIDEO_GAME,PGA Tour 2K21 Digital Deluxe - Xbox One [Digital Code]
+B08GQV69PT,v2,rhythm,just_dance,just_dance_2021,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2021 - PlayStation 5 Standard Edition
+B08GQW42QK,v2,rhythm,just_dance,just_dance_2021,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2021 - PlayStation 4 Standard Edition
+B08GQW447N,v2,rhythm,just_dance,just_dance_2021,PHYSICAL_VIDEO_GAME_SOFTWARE,"Just Dance 2021 Xbox Series X|S, Xbox One"
+B08GR2CY9B,v2,puzzle_table,puyo_puyo_tetris,puyo_puyo_tetris_2,PHYSICAL_VIDEO_GAME_SOFTWARE,Puyo Puyo Tetris 2: Launch Edition - PlayStation 4
+B08GR2HYWG,v2,puzzle_table,puyo_puyo_tetris,puyo_puyo_tetris_2,PHYSICAL_VIDEO_GAME_SOFTWARE,Puyo Puyo Tetris 2: Launch Edition - Nintendo Switch
+B08GR3THT9,v2,simulation,the_sims,the_sims_4,PHYSICAL_VIDEO_GAME_SOFTWARE,The Sims 4 Plus Star Wars Journey to Batuu Bundle - Xbox One
+B08HTKPVKV,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,"Riders Republic Xbox Series X|S, Xbox One Standard Edition"
+B08HTP8BKG,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Riders Republic PlayStation 5 Standard Edition
+B08JB1XGBX,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Professor Rubik's Brain Fitness (NSW) - Nintendo Switch
+B08JDTJ9V5,v2,rhythm,fitness_boxing,fitness_boxing_2_rhythm_exercise,PHYSICAL_VIDEO_GAME_SOFTWARE,Fitness Boxing 2: Rhythm & Exercise - Nintendo Switch
+B08JJ17W8F,v2,strategy,disgaea,disgaea_6_defiance_of_destiny,PHYSICAL_VIDEO_GAME_SOFTWARE,Disgaea 6: Defiance of Destiny: Unrelenting Edition - Nintendo Switch
+B08JZN6T9M,v2,rhythm,fitness_boxing,fitness_boxing_2_rhythm_exercise,DOWNLOADABLE_VIDEO_GAME,Fitness Boxing 2: Rhythm & Exercise Standard - Nintendo Switch [Digital Code]
+B08KGSDL1W,v2,turn_based,pokemon,pokemon_sword_and_shield,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokémon Sword + Pokémon Sword Expansion Pass - Nintendo Switch
+B08KHXPSYJ,v2,turn_based,pokemon,pokemon_sword_and_shield,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokémon Shield + Pokémon Shield Expansion Pass - Nintendo Switch
+B08KK28G4M,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Peaky Blinders: Mastermind - PlayStation 4
+B08KWMW7WH,v2,sport,fifa,fifa_21,PHYSICAL_VIDEO_GAME_SOFTWARE,Fifa 21 (Switch) (Nintendo Switch)
+B08L7RXF4T,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Cris Tales (PS5) - PlayStation 5
+B08LB3XQ64,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Final Fantasy VII and Final Fantasy VIII Remastered - Twin Pack (Nintendo Switch)
+B08LK6XPJZ,v2,narrative,code_realize,code_realize_wintertide_miracles,CONSOLE_VIDEO_GAMES,Code: Realize Wintertide Miracles - Nintendo Switch Standard Edition
+B08LPP9YTR,v2,strategy,fire_emblem,fire_emblem_shadow_dragon_and_the_blade_of_light,PHYSICAL_VIDEO_GAME_SOFTWARE,Fire Emblem 30th Anniversary Edition - Nintendo Switch
+B08M1JJMT1,v2,puzzle_table,jackbox,the_jackbox_party_pack_7,DOWNLOADABLE_VIDEO_GAME,The Jackbox Party Pack 7 Standard - Nintendo Switch [Digital Code]
+B08M2CGLLY,v2,simulation,my_universe,my_universe_pet_clinic_cats_dogs,PHYSICAL_VIDEO_GAME_SOFTWARE,My Universe - Pet Clinic: Cats & Dogs (NSW) - Nintendo Switch
+B08M6N24JD,v2,racing,need_for_speed,need_for_speed_hot_pursuit,DOWNLOADABLE_VIDEO_GAME,Need for Speed Hot Pursuit Remastered - Origin PC [Online Game Code]
+B08MLW56J3,v2,strategy,fire_emblem,fire_emblem_shadow_dragon_and_the_blade_of_light,DOWNLOADABLE_VIDEO_GAME,Fire Emblem Shadow Dragon & the Blade of Light - Nintendo Switch [Digital Code]
+B08N38RGR6,v2,narrative,dark_pictures,the_dark_pictures_house_of_ashes,PHYSICAL_VIDEO_GAME_SOFTWARE,The Dark Pictures: House of Ashes - PlayStation 4
+B08N3DCHFB,v2,narrative,dark_pictures,the_dark_pictures_house_of_ashes,PHYSICAL_VIDEO_GAME_SOFTWARE,The Dark Pictures: House of Ashes - PlayStation 5
+B08NDG372S,v2,turn_based,bravely,bravely_default_ii,DOWNLOADABLE_VIDEO_GAME,Bravely Default II Standard - Switch [Digital Code]
+B08PCN2Y3G,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Monster Energy Supercross 4 - PlayStation 5
+B08PMFLB3C,v2,simulation,story_of_seasons,story_of_seasons_pioneers_of_olive_town,PHYSICAL_VIDEO_GAME_SOFTWARE,Story of Seasons: Pioneers of Olive Town - Premium Edition - Nintendo Switch
+B08PMRRN7K,v2,simulation,story_of_seasons,story_of_seasons_pioneers_of_olive_town,PHYSICAL_VIDEO_GAME_SOFTWARE,Story of Seasons: Pioneers of Olive Town - Nintendo Switch
+B08R5DXQD1,v2,sport,mlb_the_show,mlb_the_show_20,PHYSICAL_VIDEO_GAME_SOFTWARE,MLB The Show 20 - Playstation 4
+B08RFVNXRT,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Hotshot Racing - PlayStation 4
+B08TY2H7RW,v2,simulation,two_point,two_point_hospital,PHYSICAL_VIDEO_GAME_SOFTWARE,Two Point Hospital - Jumbo Edition (PS4)
+B08VRMMXXY,v2,sport,mlb_the_show,mlb_the_show_21,PHYSICAL_VIDEO_GAME_SOFTWARE,MLB The Show 21 for PlayStation 5
+B08WDJYQBL,added,puzzle_table,,,DOWNLOADABLE_VIDEO_GAME,Wheel of Fortune (Code In Box) (Nintendo Switch)
+B08WW82716,v2,sport,mario_golf,mario_golf_super_rush,PHYSICAL_VIDEO_GAME_SOFTWARE,Mario Golf: Super Rush - Nintendo Switch
+B08WWGPPW3,v2,turn_based,miitopia,miitopia,CONSOLE_VIDEO_GAMES,Miitopia - Nintendo Switch
+B08X2K5GZ2,v2,turn_based,miitopia,miitopia,PHYSICAL_VIDEO_GAME_SOFTWARE,Miitopia (Nintendo Switch)
+B08X5X34QS,v2,turn_based,miitopia,miitopia,DOWNLOADABLE_VIDEO_GAME,Miitopia Standard - Switch [Digital Code]
+B08X5YCVQJ,v2,sport,mario_golf,mario_golf_super_rush,DOWNLOADABLE_VIDEO_GAME,Mario Golf: Super Rush Standard - Switch [Digital Code]
+B08X638N47,v2,simulation,harvest_moon,harvest_moon_one_world,DOWNLOADABLE_VIDEO_GAME,Harvest Moon: One World Standard - Switch [Digital Code]
+B08X6S3S9L,v2,turn_based,mary_skelter,mary_skelter_finale,PHYSICAL_VIDEO_GAME_SOFTWARE,Mary Skelter Finale - PlayStation 4
+B08X8FDHFN,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Tony Hawk Pro Skater 1+2 - Nintendo Switch Standard Edition
+B08X8NTNYY,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Tony Hawk Pro Skater 1+2 - Xbox Series X Standard Edition
+B08X9TNP5W,v2,puzzle_table,uno,uno,DOWNLOADABLE_VIDEO_GAME,"UNO Ultimate - Xbox One, Xbox Series X [Digital Code]"
+B08XRM361M,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Hot Wheels Unleashed - Xbox One
+B08XRM5YNR,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Hot Wheels Unleashed - Nintendo Switch
+B08XRQCNCJ,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Hot Wheels Unleashed - PlayStation 5
+B08Y6HCHP8,v2,turn_based,pokemon,pokemon_diamond_and_pearl,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokémon Brilliant Diamond - Nintendo Switch
+B08Y74H4PB,v2,turn_based,pokemon,pokemon_diamond_and_pearl,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokémon Shining Pearl - Nintendo Switch
+B08Y78P76T,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Olympia Soiree - Nintendo Switch
+B08Y79BQFK,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Variable Barricade - Nintendo Switch
+B08ZFV5Q7F,v2,narrative,life_is_strange,life_is_strange_true_colors,PHYSICAL_VIDEO_GAME_SOFTWARE,Life is Strange: True Colors (Xbox Series X/)
+B08ZKT36DS,v2,narrative,life_is_strange,life_is_strange_true_colors,PHYSICAL_VIDEO_GAME_SOFTWARE,Life is Strange: True Colors PlayStation 4 with Free Upgrade to the Digital PS5 Version
+B08ZKVZ6CR,v2,narrative,life_is_strange,life_is_strange_true_colors,PHYSICAL_VIDEO_GAME_SOFTWARE,Life is Strange: True Colors - PlayStation 5
+B08ZKW1S2Y,v2,turn_based,shin_megami_tensei,shin_megami_tensei_iii_nocturne,PHYSICAL_VIDEO_GAME_SOFTWARE,Shin Megami Tensei III: Nocturne HD Remaster - Nintendo Switch
+B08ZKWDY3S,v2,turn_based,shin_megami_tensei,shin_megami_tensei_iii_nocturne,PHYSICAL_VIDEO_GAME_SOFTWARE,Shin Megami Tensei III: Nocturne HD Remaster - PlayStation 4
+B08ZKY2SWK,v2,narrative,life_is_strange,life_is_strange_true_colors,PHYSICAL_VIDEO_GAME_SOFTWARE,Life is Strange: True Colors - Xbox Series X
+B091BWBSY2,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Wreckfest - PS5 - PlayStation 5
+B091GLH1XD,v2,racing,mudrunner,snowrunner,PHYSICAL_VIDEO_GAME_SOFTWARE,Snowrunner (NSW) - Nintendo Switch
+B0925HH9YT,v2,racing,f1,f1_2021,CONSOLE_VIDEO_GAMES,F1 2021 - PlayStation 4
+B09341VH7D,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,The Great Ace Attorney Chronicles - Nintendo Switch
+B094JFZW9V,v2,turn_based,dragon_quest,dragon_quest_xi_echoes_of_an_elusive_age,DOWNLOADABLE_VIDEO_GAME,DRAGON QUEST XI S: Echoes of an Elusive Age Definitive - Steam PC [Online Game Code]
+B094XDMGZ2,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Star Renegades - PlayStation 4
+B0958B2DQ9,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Blaze and the Monster Machines Axle City Racers - PlayStation 4
+B0958BW43Q,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Blaze and the Monster Machines Axle City Racers - Nintendo Switch
+B095D634SZ,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,My Friend Peppa Pig - Nintendo Switch
+B095XVZ41W,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokémon Brilliant Diamond & Pokémon Shining Pearl Double Pack - Nintendo Switch
+B0961MZ14M,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Fast & Furious: Spy Racers Rise of SH1FT3R - PlayStation 4
+B096NB1JS9,v2,sport,madden,madden_nfl_22,PHYSICAL_VIDEO_GAME_SOFTWARE,Madden NFL 22 - PlayStation 4
+B096NB311H,v2,sport,madden,madden_nfl_22,PHYSICAL_VIDEO_GAME_SOFTWARE,Madden NFL 22 - Xbox Series X
+B096NCZ9G2,v2,sport,madden,madden_nfl_22,PHYSICAL_VIDEO_GAME_SOFTWARE,Madden NFL 22 - Xbox One
+B096NGLW78,v2,sport,madden,madden_nfl_22,PHYSICAL_VIDEO_GAME_SOFTWARE,Madden NFL 22 - PlayStation 5
+B096W27VNC,v2,turn_based,pokemon,pokemon_diamond_and_pearl,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokemon: Brilliant Diamond (Nintendo Switch)
+B096W29KXB,v2,turn_based,pokemon,pokemon_diamond_and_pearl,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokemon Shining Pearl (Nintendo Switch)
+B0973JSZMH,v2,rhythm,just_dance,just_dance_2022,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2022 - PlayStation 4
+B0973KCGPK,v2,rhythm,just_dance,just_dance_2022,PHYSICAL_VIDEO_GAME_SOFTWARE,"Just Dance 2022 - Xbox Series X, Xbox One"
+B0973KMCFG,v2,rhythm,just_dance,just_dance_2022,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2022 - Nintendo Switch
+B09742GKV8,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Doki Doki Literature Club Plus! Premium Physical Edition – Nintendo Switch
+B09742H73B,v2,strategy,mario_rabbids,mario_rabbids_sparks_of_hope,PHYSICAL_VIDEO_GAME_SOFTWARE,Mario + Rabbids Sparks of Hope – Standard Edition
+B09746SXCX,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Doki Doki Literature Club Plus! Premium Physical Edition – PlayStation 5
+B09762NKNT,added,rhythm,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Knockout Home Fitness - Nintendo Switch
+B0976LH2HG,v2,sport,fifa,fifa_22,PHYSICAL_VIDEO_GAME_SOFTWARE,"Electronic Arts- FIFA 22 Legacy Edition (Nintendo Switch), Packaging may vary"
+B0977FDM6Q,added,rhythm,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Just Dance 2022 (Nintendo Switch)
+B097B186JF,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Advance Wars 1+2: Re-Boot Camp - Nintendo Switch
+B097FQ5ZV4,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Danganronpa Decadence - Nintendo Switch
+B097FQBFJ6,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Danganronpa Decadence Collector's Edition - Nintendo Switch
+B097FR4BGD,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Monark: Deluxe Edition - PlayStation 5
+B097MGZ7MY,v2,racing,forza,forza_horizon_5,PHYSICAL_VIDEO_GAME_SOFTWARE,Forza Horizon 5: Standard Edition – Xbox Series X & Xbox One
+B097PCQ9F9,v2,turn_based,shin_megami_tensei,shin_megami_tensei_v,PHYSICAL_VIDEO_GAME_SOFTWARE,Shin Megami Tensei V: Premium Edition - Nintendo Switch
+B097PJX3Z9,v2,turn_based,shin_megami_tensei,shin_megami_tensei_v,PHYSICAL_VIDEO_GAME_SOFTWARE,Shin Megami Tensei V: Steelbook Launch Edition - Nintendo Switch
+B097Z8991G,v2,simulation,story_of_seasons,story_of_seasons_friends_of_mineral_town,PHYSICAL_VIDEO_GAME_SOFTWARE,Story of Seasons: Friends Of Mineral Town (PS4)
+B0983YMMM9,v2,narrative,ai_somnium,ai_the_somnium_files_nirvana_initiative,PHYSICAL_VIDEO_GAME_SOFTWARE,AI: THE SOMNIUM FILES - nirvanA Initiative Standard Edition for PlayStation 4
+B0983ZZ5NN,v2,narrative,ai_somnium,ai_the_somnium_files_nirvana_initiative,PHYSICAL_VIDEO_GAME_SOFTWARE,AI: THE SOMNIUM FILES - nirvanA Initiative Standard Edition for Nintendo Switch
+B098412TMV,v2,simulation,farming_simulator,farming_simulator_22,PHYSICAL_VIDEO_GAME_SOFTWARE,Farming Simulator 22 - PS4 - PlayStation 4
+B09841F1M8,v2,narrative,ai_somnium,ai_the_somnium_files_nirvana_initiative,PHYSICAL_VIDEO_GAME_SOFTWARE,AI: THE SOMNIUM FILES - nirvanA Initiative COLLECTOR'S EDITION for PlayStation 4
+B09842QK71,added,turn_based,,,CONSOLE_VIDEO_GAMES,Astria Ascending (NSW) - Nintendo Switch
+B098KVCFM8,v2,sport,fifa,fifa_22,PHYSICAL_VIDEO_GAME_SOFTWARE,FIFA 22 - PlayStation 4
+B098KVYWQD,v2,sport,fifa,fifa_22,PHYSICAL_VIDEO_GAME_SOFTWARE,FIFA 22 - Xbox Series X
+B098QQRWNB,v2,sport,madden,madden_nfl_22,DOWNLOADABLE_VIDEO_GAME,Madden NFL 22: [Pre-Purchase] - Dynasty - Xbox [Digital Code]
+B098Y7HQ9T,v2,sport,nba_2k,nba_2k22,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K22 - Xbox Series X
+B098Y8WC15,v2,sport,nba_2k,nba_2k22,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K22 - PlayStation 5
+B098Y92BLD,v2,sport,nba_2k,nba_2k22,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K22 - Xbox One
+B098Y94S29,v2,sport,nba_2k,nba_2k22,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K22 - PlayStation 4
+B0995LW84Y,v2,sport,nba_2k,nba_2k22,DOWNLOADABLE_VIDEO_GAME,NBA 2K22 Standard - Steam PC [Online Game Code]
+B0995MB6KW,v2,sport,nba_2k,nba_2k22,DOWNLOADABLE_VIDEO_GAME,NBA 2K22: 75th Anniversary Edition - Steam PC [Online Game Code]
+B099TL61TZ,v2,turn_based,trails,the_legend_of_heroes_trails_from_zero,PHYSICAL_VIDEO_GAME_SOFTWARE,The Legend of Heroes: Trails From Zero - Nintendo Switch
+B099TPXB8D,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,The Cruel King and the Great Hero: Storybook Edition - Nintendo Switch
+B09B8GWFRD,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Phoenix Point: Behemoth Edition - PlayStation 4
+B09BKJM995,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Where The Heart Leads - PlayStation 4
+B09BKKHK1N,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Cupid Parasite - Nintendo Switch
+B09BNK2B16,v2,turn_based,pokemon,pokemon_diamond_and_pearl,DOWNLOADABLE_VIDEO_GAME,Pokémon Brilliant Diamond: Standard - Switch [Digital Code]
+B09CDGKPTH,v2,sport,madden,madden_nfl_22,DOWNLOADABLE_VIDEO_GAME,Madden 22: Standard - Origin PC [Online Game Code]
+B09CDHG8LY,v2,strategy,civilization,sid_meier_s_civilization_vi,DOWNLOADABLE_VIDEO_GAME,Sid Meier’s Civilization VI Platinum - Nintendo Switch [Digital Code]
+B09CLX3K3Q,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Agatha Christie: Hercule Poirot - The First Cases - Nintendo Switch
+B09D22Q4ZJ,v2,sport,nhl,nhl_22,PHYSICAL_VIDEO_GAME_SOFTWARE,NHL 22 - Xbox Series X
+B09DCMSF6B,v2,simulation,flight_simulator,microsoft_flight_simulator,DOWNLOADABLE_VIDEO_GAME,Microsoft Flight Simulator: Standard Game of the Year Edition – Xbox & Windows [Digital Code]
+B09DCTNJWN,v2,racing,forza,forza_horizon_5,DOWNLOADABLE_VIDEO_GAME,Forza Horizon 5: Standard Edition – Xbox & Windows [Digital Code]
+B09DJ9WYG2,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Monster Crown - Nintendo Switch
+B09FCXXGT5,added,puzzle_table,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Big Brain Academy: Brain vs. Brain - Nintendo Switch
+B09FJ55Q5N,v2,racing,nascar,nascar_21_ignition,PHYSICAL_VIDEO_GAME_SOFTWARE,NASCAR 21: Ignition - Day 1 - Xbox One
+B09FKG4CPB,v2,sport,nba_2k,nba_2k22,DOWNLOADABLE_VIDEO_GAME,NBA 2K22: Standard - Xbox Series X|S [Digital Code]
+B09FM56TP9,added,puzzle_table,,,DOWNLOADABLE_VIDEO_GAME,Big Brain Academy: Brain vs. Brain - Standard - Switch [Digital Code]
+B09G5F418Q,v2,sport,fifa,fifa_22,DOWNLOADABLE_VIDEO_GAME,FIFA 22 Ultimate - Steam PC [Online Game Code]
+B09GJM8LJX,v2,simulation,jurassic_world_evolution,jurassic_world_evolution_2,PHYSICAL_VIDEO_GAME_SOFTWARE,Jurassic World Evolution 2 - PlayStation 4
+B09GJP4XMM,v2,simulation,jurassic_world_evolution,jurassic_world_evolution_2,PHYSICAL_VIDEO_GAME_SOFTWARE,Jurassic World Evolution 2 - Xbox Series X
+B09GKVX5LD,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Disco Elysium: The Final Cut - PlayStation 4
+B09GQRLTCH,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Beyond A Steel Sky: Beyond A SteelBook Edition (XSX)
+B09GSQ99TC,v2,racing,gran_turismo,gran_turismo_7,PHYSICAL_VIDEO_GAME_SOFTWARE,Gran Turismo 7 25th Anniversary Edition - PS5 Disc & PS4 Entitlement
+B09GXL31GH,v2,simulation,my_universe,my_universe_doctors_and_nurses,PHYSICAL_VIDEO_GAME_SOFTWARE,My Universe: Doctors and Nurses (NSW) - Nintendo Switch
+B09HVSDKWJ,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Disco Elysium: The Final Cut - Xbox One
+B09HYJ8YLW,v2,turn_based,shin_megami_tensei,shin_megami_tensei_v,PHYSICAL_VIDEO_GAME_SOFTWARE,Shin Megami Tensei V: Standard Edition - Nintendo Switch
+B09KRK6C82,v2,sport,wii_sports,nintendo_switch_sports,CONSOLE_VIDEO_GAMES,Nintendo Switch Sports - Nintendo Switch
+B09M6L7ZFN,v2,racing,grid,grid_legends,PHYSICAL_VIDEO_GAME_SOFTWARE,Grid Legends - PlayStation 4 Standard Edition
+B09NWW99DC,added,sport,,,DOWNLOADABLE_VIDEO_GAME,OlliOlli World Standard - Steam PC [Online Game Code]
+B09P49J5CW,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Martha is Dead - PlayStation 5
+B09RH1969D,v2,simulation,two_point,two_point_campus,PHYSICAL_VIDEO_GAME_SOFTWARE,Two Point Campus: Enrollment Launch Edition - Nintendo Switch
+B09RLGS7F5,v2,racing,mudrunner,snowrunner,CONSOLE_VIDEO_GAMES,SnowRunner (PS5) - PlayStation 5
+B09S79RJN2,v2,sport,wii_sports,nintendo_switch_sports,CONSOLE_VIDEO_GAMES,Nintendo Switch Sports (Nintendo Switch)
+B09SP4KLMD,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,13 Sentinels: Aegis Rim - Nintendo Switch
+B09T1D8JJ5,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,LIVE A LIVE - Nintendo Switch
+B09T7B6GGL,added,narrative,,,CONSOLE_VIDEO_GAMES,Road 96 - PlayStation 5
+B09TGLFJQH,v2,sport,wii_sports,nintendo_switch_sports,DOWNLOADABLE_VIDEO_GAME,Nintendo Switch Sports Standard - Nintendo Switch [Digital Code]
+B09TGLHW7C,added,turn_based,,,DOWNLOADABLE_VIDEO_GAME,LIVE A LIVE Standard - Nintendo Switch [Digital Code]
+B09TM8XRND,v2,turn_based,pokemon,pokemon_scarlet_and_violet,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokémon Scarlet - Nintendo Switch
+B09TMHDVLD,v2,turn_based,pokemon,pokemon_scarlet_and_violet,PHYSICAL_VIDEO_GAME_SOFTWARE,Pokémon Violet - Nintendo Switch
+B09TS23S2P,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,CHAOS;HEAD NOAH / CHAOS;CHILD DOUBLE PACK-STEELBOOK LAUNCH EDITION for Nintendo Switch
+B09VCSX1GS,v2,narrative,the_quarry,the_quarry,PHYSICAL_VIDEO_GAME_SOFTWARE,The Quarry - PlayStation 5
+B09WK57KBH,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,One Piece Odyssey - PlayStation 4
+B09X5NDR41,v2,narrative,the_quarry,the_quarry,DOWNLOADABLE_VIDEO_GAME,The Quarry: Standard - Steam PC [Online Game Code]
+B09X5NJWBS,v2,narrative,the_quarry,the_quarry,DOWNLOADABLE_VIDEO_GAME,The Quarry: Deluxe - Steam PC [Online Game Code]
+B0B1HVLNNV,added,puzzle_table,,,CONSOLE_VIDEO_GAMES,Puzzle Bobble 3D Vacation Odyssey - PlayStation 4
+B0B1VMNV6M,added,racing,,,PHYSICAL_VIDEO_GAME_SOFTWARE,MX vs ATV Legends - PlayStation 5
+B0B2KRLWH3,v2,sport,madden,madden_nfl_23,CONSOLE_VIDEO_GAMES,Madden NFL 23 – Xbox Series X
+B0B2KRMRFC,v2,sport,madden,madden_nfl_23,CONSOLE_VIDEO_GAMES,Madden NFL 23 – Xbox One
+B0B2KSPC2W,v2,sport,madden,madden_nfl_23,CONSOLE_VIDEO_GAMES,Madden NFL 23 – PlayStation 4
+B0B2KSTXWF,v2,sport,madden,madden_nfl_23,CONSOLE_VIDEO_GAMES,Madden NFL 23 – PlayStation 5
+B0B2QDQQ32,v2,racing,f1,f1_2022,DOWNLOADABLE_VIDEO_GAME,F1 2022: Champions - Steam PC [Online Game Code]
+B0B2TY72KQ,added,turn_based,,,CONSOLE_VIDEO_GAMES,Temtem - Nintendo Switch
+B0B2X1YX72,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Nintendo Switch: Pokemon Scarlet Video Game - Region Free
+B0B324SSTJ,added,turn_based,,,CONSOLE_VIDEO_GAMES,Pokémon Scarlet & Pokémon Violet Double Pack - Nintendo Switch
+B0B5B7BMSP,v2,sport,nba_2k,nba_2k23,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K23 - PlayStation 5
+B0B5B81PWF,v2,sport,nba_2k,nba_2k23,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K23 - Xbox Series X
+B0B5BBJ6NK,v2,sport,nba_2k,nba_2k23,PHYSICAL_VIDEO_GAME_SOFTWARE,NBA 2K23 - PlayStation 4
+B0B61Y4GB4,added,strategy,,,CONSOLE_VIDEO_GAMES,The Diofield Chronicle - PlayStation 5
+B0B8T7GBCT,added,strategy,,,CONSOLE_VIDEO_GAMES,Tactics Ogre: Reborn - Nintendo Switch
+B0B9SZJ4PW,v2,sport,pga_tour_2k,pga_tour_2k23,CONSOLE_VIDEO_GAMES,PGA Tour 2K23 - Xbox Series X
+B0BB8P1F71,v2,sport,nhl,nhl_23,CONSOLE_VIDEO_GAMES,NHL 23 - PlayStation 5
+B0BCCM571K,v2,sport,nba_2k,nba_2k23,DOWNLOADABLE_VIDEO_GAME,NBA 2K23 Michael Jordan - PC [Online Game Code]
+B0BCHP569Q,added,turn_based,,,DOWNLOADABLE_VIDEO_GAME,Pokémon Scarlet & Pokémon Violet Double Pack Standard - Nintendo Switch [Digital Code]
+B0BDPX9QF1,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,GrimGrimoire OnceMore: Deluxe Edition - PlayStation 5
+B0BDWYGB4K,v2,rhythm,just_dance,just_dance_2023,DOWNLOADABLE_VIDEO_GAME,"Just Dance 2023 Edition - Code in box, Nintendo Switch"
+B0BF1W7K23,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Fire Emblem™ Engage - Nintendo Switch
+B0BF61VZPM,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Octopath Traveler II - PlayStation 5
+B0BF66G8F9,added,turn_based,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Octopath Traveler II - Nintendo Switch
+B0BF9L5CK8,v2,turn_based,persona,persona_5,CONSOLE_VIDEO_GAMES,Persona 5 Royal: Standard Edition - Nintendo Switch
+B0BFCS1Y59,v2,strategy,fire_emblem,fire_emblem_engage,PHYSICAL_VIDEO_GAME_SOFTWARE,Fire Emblem™ Engage: Divine Edition
+B0BFDZDTJ7,v2,turn_based,persona,persona_5,CONSOLE_VIDEO_GAMES,Persona 5 Royal: Steelbook Launch Edition - Nintendo Switch
+B0BFDZDTJ8,v2,turn_based,persona,persona_5,PHYSICAL_VIDEO_GAME_SOFTWARE,Persona 5 Royal: Standard Edition - PlayStation 5
+B0BFHY5FCP,v2,turn_based,persona,persona_5,CONSOLE_VIDEO_GAMES,Persona 5 Royal: Steelbook Launch Edition - PlayStation 5
+B0BFYDDFP7,v2,turn_based,pokemon,pokemon_scarlet_and_violet,DOWNLOADABLE_VIDEO_GAME,Pokémon Violet Standard - Nintendo Switch [Digital Code]
+B0BFYN4FJC,v2,turn_based,pokemon,pokemon_scarlet_and_violet,DOWNLOADABLE_VIDEO_GAME,Pokémon Scarlet Standard - Nintendo Switch [Digital Code]
+B0BGJZ9WZW,v2,sport,fifa,fifa_23,DOWNLOADABLE_VIDEO_GAME,FIFA 23 - Origin PC Standard - PC [Online Game Code]
+B0BGJZFRH7,v2,sport,fifa,fifa_23,DOWNLOADABLE_VIDEO_GAME,FIFA 23 - Steam PC Ultimate - PC [Online Game Code]
+B0BGZDDZFX,v2,sport,fifa,fifa_23,DOWNLOADABLE_VIDEO_GAME,FIFA 23 STANDARD - Xbox Series X|S [Digital Code]
+B0BHHN3X5V,added,simulation,,,DOWNLOADABLE_VIDEO_GAME,Disney Dreamlight Valley Standard - Nintendo Switch [Digital Code]
+B0BL5XBFHJ,added,narrative,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Witch on the Holy Night: Limited Edition - Nintendo Switch
+B0BLP9DFRN,added,strategy,,,DOWNLOADABLE_VIDEO_GAME,Fire Emblem Engage Standard - Nintendo Switch [Digital Code]
+B0BMB9DBYD,added,sport,,,PHYSICAL_VIDEO_GAME_SOFTWARE,SkateBIRD - Nintendo Switch
+B0BNWDMCJ6,added,strategy,,,PHYSICAL_VIDEO_GAME_SOFTWARE,Record of Agarest War Limited Edition
+B0BQJY4LC1,v2,simulation,story_of_seasons,story_of_seasons_a_wonderful_life,PHYSICAL_VIDEO_GAME_SOFTWARE,Story of Seasons: A Wonderful Life - Premium Edition - Nintendo Switch

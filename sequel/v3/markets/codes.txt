@@ -1,0 +1,297 @@
+# series genre inventory groups. + addon, * bundle or reissue, ~ addon per item, ! unmatched singletons per item
+storybook101 education 68
+europa strategy +105 +3228 *3230 *3231
+hoi strategy +106
+lockon flight 499 +4483
+bob flight 500
+bolek education 501
+brigade strategy 502 1100
+mow strategy 503 504 505 506
+luntik education 508
+rex education 512 513 514 517
+bogatyr adventure 520 521
+20k adventure 943
+puppy education 963
+count education 1117
+adidas sports 1358-1359
+advpark sim 1360
+ageofwonders strategy 1364-1366
+aircon flight *1367
+airline sim 1374
+angrybirds puzzle 1412-1415,1421 *1416-1417 1418 1419 1420
+anno strategy +1422 1423-1424,1429-1430,1432 +1425,1438 +1426 +1427 +1428 *1431 1435-1437
+asphalt race 1463
+banner strategy 1783
+chess strategy 1821
+battleforge strategy 1822
+bejeweled puzzle 1888
+benkart race 1891
+rig sim 1923
+bigleague sports 1928
+blur race 1972
+bridge puzzle 2051
+brokensword adventure 2058,2060 2059 2061
+burnout race 2074 2075
+csi adventure 2238
+carnival party 2348
+childtopia education 2370 2371 2372
+chronostorm strategy 2373
+citadels strategy 2374
+skylines sim 2378,2380 +2379
+civ strategy ~2381-2388
+dirt race 2391 2805,2820-2821,13143 2822-2824
+cnc strategy 2393-2394 +2395 2396
+coh strategy +2402,2405 *2403 +2404
+crashtime race 2420
+sims sim +2421,6988 4967
+crew race 2422-2425,2429-2431,6938,6940 *2426-2427 +2428 +6942 +6943
+crusaderkings strategy 2433 *2434 2435
+dcs flight 2495,2499-2500 +2496 2498 +2497,2501-2502
+dancecentral music 2676 2677-2678 4240
+danceevolution music 2679
+dancestar music 2680-2681 2682
+darknesswithin adventure 2713-2714
+defjam music 2774-2775
+disciples strategy 2825 2826 2827-2828
+disgaea strategy 2829
+splitsecond race 2921,6712,14230
+disneycars race 2931,2950,2958-2959,14229,19929-19935 2957 19936
+kawashima puzzle 2981
+dreamkart race 3052-3053
+driveclub race 3054
+driver race 3055-3060
+create puzzle 3074-3075
+eafit sports 3078
+echoshift puzzle 3177
+elemental strategy 3189-3190
+elementsofwar strategy 3191
+endless strategy 3193
+etherium strategy 3221-3222
+eurotruck sim 3223-3224 +3225
+golf sports 3232
+expeditions strategy 3251-3252
+eyepet sim 3253
+f1 race 3265-3266
+flatout race 3525 3526,13145
+fm sim 3538 =3534:3539
+fritz strategy 3561
+fromdust sim 3562
+gmrally race 3601-3602
+gemini adventure 3679
+melb sports 3680
+graymatter adventure 3748-3750
+greygoo strategy 3753-3754
+guitarhero music 3755-3758 3761
+hasbro party 3849
+heavyrain adventure 3851-3852
+hegemony strategy +3854
+jagged strategy +4025 +4026 *4027 4028,4031 4029-4030
+julia adventure 4043
+jd music 4059-4060 *4061
+kraz race 4122
+kinect sports *4248
+kinectimals sim 4250
+kb strategy +4255 +4256 +4270
+kingscrusade strategy 4269
+lemmings puzzle 4468
+letscheer music 4469
+london sports 4488-4489
+losthorizon adventure 4496
+lumines puzzle 4503
+mahjong puzzle 4738
+majesty strategy 4739 ~4740-4764 +4765 +4766
+makinghistory strategy 4767-4768
+memoria adventure 4821
+michael music 4849
+heroes strategy +4864
+modnation race 4879 4880
+monopoly strategy 4882-4883
+motorstorm race 4908-4909 4910 4911
+move sports 4960-4961
+nascar race 4969-4971
+nbajam sports 5007-5008
+naild race 5072-5073
+nfs race 5268-5269 =5270:5229,5230
+nike sports 5288
+omerta strategy 5393,5395-5397 +5394
+panzer strategy 5723
+patapon music 5734 5735
+perfectace sports 5744
+pets sim 5747
+poleposition sim 5846
+portroyale sim 5847-5849
+portal puzzle 5850-5851,13147
+projectcars race 5910-5914
+purefootball sports 5923
+ruse strategy 5984,6061,13148
+rabbids party 6062-6064 6079-6080
+railworks sim 6067
+rapala sports 6069
+ridge race 6146,6148 6147
+venice sim 6150 +6151
+rockband music 6169
+rocksmith music 6170-6172
+runaway adventure 6178-6180
+rurally race 6182
+ssx sports 6326-6327
+scania sim 6406
+screamride sim 6407-6408
+sesame education 6416
+settlers strategy 6417,6965
+shapeup sports 6426
+acepatrol strategy 6428
+civ strategy +6430,6433 +6431 +6432,6443
+railroads sim 6439
+starships strategy 6440
+simcity sim +6458 +6459-6460 +6461 +6462 +6463
+sims sim +6467,6983 +6470 +6471-6472,6987 +6473,6968 +6474,6986 +6475,6977 +6476 +6477 +6478,6967 +6479 +6480,6969 +6481,6495,6971 +6482,6972 +6483,6973 +6484,6974 +6485,6989 +6486-6488,6978 +6489-6490,6980 +6491,6982 +6492-6494,6985 +6496 +6498-6499,6979,6990 +6500-6501,6984 +6505 +6506 +6507 6508-6510 +6511,6992
+singstar music 6512-6513
+sonickart race 6650-6653,6655 +6654
+spintires sim 6709-6710
+spore sim 6717,6720 +6718 +6719
+sportsisland sports 6721
+starcraft strategy *6737 +6738-6739 6740 +6742-6743
+startparty party 6745-6746
+stormrise strategy 6749
+collection puzzle !3198,3200,3206,3208,3211,7150-7152,11310,11384,13082,13083,14154,15002,15145,15211,17698,19260-19261,19264-19266,19269-19270,19274,19276,19918,20149
+casefiles puzzle 3199 3207 19262 19263
+pharaoh puzzle 3201 3202
+darkparables puzzle 3203 3204 3205
+shophorror puzzle 3209 3210
+hiddenexpedition puzzle 3212 19273
+flux puzzle 3213 19275
+poe puzzle 3214 19277
+drawn puzzle 19267 19268
+hauntedhotel puzzle 19271 19272
+aesthetic puzzle 19278 19279
+civ strategy +6437 +6445 *6446
+stronghold strategy 6764 *6765
+monkeyball puzzle 6771
+takeon sim 6898
+monkeyisland adventure *6899
+tengami puzzle 6920
+testdrive race 6922 6923-6924
+cave puzzle 6936
+rabbit adventure 6961-6962
+sims sim +6975 +6976 +6981 *9179 *13417 *13418 *13419
+talos puzzle 6996
+ethan adventure 6997
+tigerwoods sports 7012-7015
+endwar strategy 7027
+tonyhawk sports 7080
+totalwar strategy 7084 ~7089-7094 *7095 +7099 ~7101-7105 +7107 +7108 ~7110-7114 +7117-7119,7121
+katamari puzzle 7125
+railworks sim 7129
+trainz sim 7130-7131
+trials race *7146-7147
+fifa sports +7164
+trainer sports 7165-7166
+ufo strategy 7174
+uktruck sim 7175
+unmechanical puzzle 7236
+valiant adventure 7541
+valkyria strategy 7542
+virtuatennis sports 7550 7551-7552
+warcraft strategy *7736 7737 +7738
+dow strategy 7745-7746,13153 +7747 +7748,7777-7778,13154 ~7749-7768 *7770 +7779 *19296
+wildlife sim 7811
+wipeout race 7832
+worldconflict strategy +7844-7845
+worms strategy 7865 7866 7867 7868 7869 7870
+xcom strategy +7909 +7914 +7917-7921
+xiii strategy 7922-7923
+yesterday adventure 8004
+yoostar party 8005-8006
+yourshape sports 8007
+zoo sim 8043-8044
+aggression strategy 8440
+commandos strategy *8535 12136
+babajaga education 9168
+barboskin education 9181 9182 9183 9184
+offroad race 9276
+bolek education 9278-9279 10232
+pilots adventure 9309 9310 9311
+nemo education 9522
+mow strategy +9528 +9529 11344 11345-11346
+fair party 10235
+wwii strategy +10278
+election sim 10279
+geo education 10577
+heroes strategy +10581 +10582 +10584 +10585 +10587 +10588 *10589 *10590 *10591,13158 *13159 +15063,15072 *15065-15066 +15070 +15074
+rig sim 11272 +11269 +11270,11285 ~11271,11273-11284 *11286
+deponia adventure 11304
+diggs adventure 11311 *13509
+zil race 11721-11722
+work2 puzzle 11821
+ivan adventure 12102 12103
+got strategy 12109,12115
+traffic education 12111
+dreamfall adventure *12138
+orderwar strategy *12142
+riseofnations strategy *12143
+afterwork party 12188
+ilsturmovik flight =12193:12192 *12189
+empire strategy 12201
+artwar strategy 12225 +12226 12227 12228
+historywar strategy 12237
+neighbours puzzle 13077 *13078
+silent flight 13150
+unwritten adventure 13179-13180
+fantasywars strategy 13191 +13192 *13193
+commander strategy 13207
+eyepet sim *13453-13455
+dino education *13518 17746
+forza race *13520
+horse sim 13537
+arthur strategy 13563
+predator flight 13734
+tycoon sim 13750
+iceage party 14157-14160,14228
+frontline strategy 14168 +14169
+luntik education 14195 14196-14197 14198 14199 14200 14201 14202 14203 14204 14205 14206-14207 14208
+machinarium adventure 15016
+mashatales puzzle 15022
+clashheroes puzzle 15058-15059
+mystic puzzle 15141-15142 15143-15144
+airport sim 15184
+doll sim 15190
+backfuture adventure *15968
+nancydrew adventure 16367 16368 *16390
+bagration strategy 16821
+daddy puzzle 17585 17586
+patrician sim 17590
+perimeter strategy 17605 17606
+petka adventure 17612 17613 17614 17615 17616 *17617 *17618
+chebu education 17627 21778 21779
+pony sim 17639
+fourwheel race *17674 17675 +17676
+sherlock adventure 17695-17697 21986 *21987
+jungle party 17706
+sportschamp sports 17707-17708 17709-17710
+amusement party 17753
+rex education 18053 18054 18055
+emergency sim 19377
+deathart puzzle 19378 19379
+smesha education 19382 19383 *19384 19385 19386 *19387 *19388 *19389 *19390 *19391 19392 19393 19394 19395 19396 19397 19398 19399 19400 19401
+goodnight education 19434
+steel strategy 19451
+past puzzle 19919 19920 19921
+teutonic strategy 19941-19942
+tiny puzzle 19949
+transport sim 19984
+bogatyr adventure 20007-20009
+mice education 20010 20011 20012
+prostok education 20013
+tropico sim 20016-20018
+turbo race 20024
+whispered adventure 20190
+sonickart race *21491
+sins strategy *21492
+dcs flight *21493
+chessclub strategy 21494 21495
+blackcoats strategy 21499,21803
+heroes strategy *21504 *21505 *21506
+chugg education 21768 21769
+penal strategy 21995-21996
+eureka puzzle 22079-22080
+chipmunks music 22083

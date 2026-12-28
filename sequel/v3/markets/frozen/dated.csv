@@ -1,0 +1,64 @@
+﻿ip,event,anchor,new,kind,in_v2pairs,in_v2cohort
+fifa,3329,2013-09-26,FIFA 14,A,1,1
+fifa,948,2014-04-17,2014 FIFA World Cup,S,1,1
+fifa,3338,2014-09-25,FIFA 15,A,1,1
+fifa,3349,2015-09-24,FIFA 16,A,0,0
+fifam,3363,2013-10-24,FIFA Manager 14,A,1,1
+fm,3534,2013-10-31,Football Manager 2014,A,1,1
+fm,3536,2014-11-07,Football Manager 2015,A,0,1
+f1,3543,2013-10-04,F1 2013,A,1,1
+f1,3262,2014-10-17,F1 2014,A,1,1
+f1,3263,2015-07-10,F1 2015,A,1,1
+nba,4991,2013-10-04,NBA 2K14,A,0,0
+nba,4995,2014-10-10,NBA 2K15,A,1,1
+nba,5000,2015-09-29,NBA 2K16,A,0,0
+nbalive,5010,2014-10-28,NBA Live 15,A,1,1
+nhl,5035,2013-09-13,NHL 14,A,1,1
+nhl,5037,2014-09-12,NHL 15,A,1,1
+nhl,5041,2015-09-17,NHL 16,A,0,0
+pes,5896,2013-09-20,PES 2014,A,1,1
+pes,5900,2014-11-13,PES 2015,A,1,1
+pes,5905,2015-09-17,PES 2016,A,0,0
+ufc,7172,2014-06-20,EA Sports UFC,M,0,0
+wwe,7720,2013-11-01,WWE 2K14,A,1,1
+wwe,7722,2014-10-31,WWE 2K15,A,0,0
+wwe,7727,2015-10-30,WWE 2K16,A,0,0
+gt,3707,2013-12-06,Gran Turismo 6,M,1,1
+forza,3552,2014-10-03,Forza Horizon 2,M,1,1
+forza,3558,2015-09-18,Forza Motorsport 6,M,0,0
+grid,3629,2013-05-31,GRID 2,M,1,1
+grid,3632,2014-06-27,GRID Autosport,M,1,1
+jd,4046,2013-10-04,Just Dance 2014,A,0,0
+jd,4049,2014-10-23,Just Dance 2015,A,1,1
+jd,4053,2015-10-22,Just Dance 2016,A,0,0
+kb,4260,2014-08-14,Dark Side,M,1,1
+nfs,5232,2013-11-21,Rivals,M,1,1
+coh,2397,2013-06-25,Company of Heroes 2,M,0,0
+totalwar,7085,2013-09-03,Rome II,M,1,1
+totalwar,7086,2015-02-17,Attila,M,1,1
+civ,6436,2014-10-24,Beyond Earth,S,1,1
+sims,6502,2014-09-04,The Sims 4,M,1,1
+farm,3472,2014-10-30,Farming Simulator 15,A,0,1
+stronghold,6763,2014-09-23,Crusader II,S,0,1
+trials,7142,2014-04-16,Trials Fusion,M,0,0
+wargame,7739,2013-05-30,AirLand Battle,M,1,1
+wargame,7741,2014-04-17,Red Dragon,M,1,1
+heroes,4865,2015-09-29,Heroes VII,M,0,0
+mow,9532,2014-05-15,Assault Squad 2,M,1,1
+aircon,1369,2013-10-02,Air Conflicts Vietnam,M,0,1
+bloodbowl,1963,2015-09-22,Blood Bowl 2,M,0,0
+citiesxl,2376,2015-02-05,Cities XXL,M,0,0
+divinity,2968,2013-08-06,Dragon Commander,S,1,1
+europa,3227,2013-08-13,Europa Universalis IV,M,0,0
+farmfrenzy,10233,2013-07-21,Farm Frenzy 4,M,0,0
+kinect,4247,2014-04-11,Kinect Sports Rivals,M,1,1
+simcity,6455,2013-03-05,SimCity,M,0,0
+wrc,7717,2015-10-08,WRC 5,A,0,0
+nancydrew,16397,2013-03-25,Tomb of the Lost Queen,M,1,1
+hegemony,3853,2014-05-15,Hegemony Rome The Rise of Caesar,M,0,0
+ilsturmovik,12193,2014-11-19,IL-2 Sturmovik Battle of Stalingrad,M,1,1
+wonderpotter,13178,2013-11-13,Wonderbook Book of Potions,M,1,1
+masha,15004,2013-04-12,Маша и Медведь Активные игры,M,1,1
+mashatales,15020,2013-03-04,Машины сказки 2,M,0,0
+mashatales,15021,2013-06-24,Машины сказки 3,M,1,1
+mashatales,15023,2013-12-16,Машины сказки 5 Зимний выпуск,M,1,1

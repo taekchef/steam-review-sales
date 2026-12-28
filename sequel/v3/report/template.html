@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>系列关系何时能帮你选对游戏？ · 第 11 组</title>
+<style>
+*{box-sizing:border-box} body{margin:0;color:#113b45;background:#f7f7f2;font:16px/1.55 "Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main,header>div{max-width:1140px;margin:auto;padding:24px 32px}header{background:#07323d;color:white}header>div,.tools,.switch{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header span{color:#ace1db;font-weight:bold}
+h1{font-size:clamp(24px,4vw,38px);line-height:1.2;margin:0 0 8px}p{margin:.25em 0}h2{font-size:clamp(23px,3vw,32px);line-height:1.25;margin:0 0 6px}small,.sub,summary{color:#4d686e}header small{color:#daeaea}button,input,select{font:inherit;color:inherit;background:white;border:1px solid #aebdbb;border-radius:6px;height:44px;padding:7px 12px;max-width:100%;min-width:0}button,select,summary{cursor:pointer}button:hover,button:focus-visible,select:hover{border-color:#00655e;box-shadow:0 0 0 2px #0d807729}button[aria-pressed=true],#reveal{background:#006a65;color:white;border-color:#006a65}button:disabled{opacity:.5}
+.tools{gap:10px;padding-bottom:23px;border-bottom:1px solid #c4d1ce}#filter{flex:1 1 160px}#events{flex:2 1 390px}.switch{gap:8px;margin:20px 0 16px}.pair{display:flex;gap:4px}#model{font-weight:bold}#outcome{font-size:19px;font-weight:bold;color:#9a3f1e}#scene{padding-top:22px;overflow-wrap:anywhere}.meta{font-size:15px;color:#50696d}#bench{margin:.7em 0 0;color:#006a65;font-weight:bold}
+table{border-collapse:collapse;width:100%;background:white;margin:4px 0 16px;text-align:right}th,td{padding:13px 15px;border-bottom:1px solid #dce3e1}th{font-size:15px;color:#496369;font-weight:500;background:#e6efed}
+td:first-child,th:first-child{text-align:left;width:43%}td{font-size:17px}td:first-child{font-weight:600;overflow-wrap:anywhere}td:last-child{font-weight:600}tr.pick{background:#d7efeb;color:#004b48}tr.real td:last-child{color:#983e18;background:#ffe9dc}td .mark{display:block;font-size:13px}
+details{margin-top:24px;border-top:1px solid #c4d1ce;padding:16px 0;font-size:15px}.sub{font-size:15px}.scroll{overflow:auto}summary{font-weight:bold}details p{margin-top:10px}
+@media(max-width:700px){main,header>div{padding:20px 14px}th,td{font-size:14px;padding:10px 6px}.tools>*{flex-grow:1}.switch{align-items:stretch}.switch>*{flex-grow:1}.pair button{flex:1}#events{order:-1;max-width:100%}td:first-child,th:first-child{width:36%}#model{width:100%}.sub{font-size:14px}}
+</style>
+<header><div><section><h1>如果只有一个推荐位</h1><small>经济金融机器学习　/　第 11 组　/　配对样本外实验</small></section><span>287 个发行商月　·　4,715 条预测</span></div></header>
+<main>
+<div class="tools">
+<select id="period" aria-label="时期"><option>全时期</option><option>2017 至 2020 年</option><option>2021 年起</option></select>
+<input id="filter" placeholder="搜索游戏或发行商" aria-label="搜索游戏或发行商">
+<select id="events" aria-label="场次"></select>
+<button id="rand">随机抽取</button></div>
+<div id="scene"><h2 id="title"></h2><p class="meta" id="info"></p></div>
+<div class="switch"><div class="pair"><button id="act">在线增长</button><button id="sale">估销量增长</button></div>
+<div class="pair"><button id="hist">只看历史</button><button id="series">加系列关系</button></div>
+<button id="reveal">揭晓结果</button></div>
+<p id="outcome" aria-live="polite"></p><div class="scroll"><table><thead><tr><th>旧作</th><th>系列关系</th><th>历史概率</th><th>加系列后</th><th>实际增长</th></tr></thead><tbody id="list"></tbody></table></div>
+<p id="bench"></p><p class="sub">每列给出这款游戏超过自身基期的概率。表格按所选模型从高到低排列，深色行标出首选。两列使用同一批游戏。</p>
+<details><summary>怎样复核结果</summary><p>本页收录月均在线新档与估销量都有记录的全部 287 个完整测试组。基期是上架前第 4 到第 2 个月的均值。按年向前训练，留出同折发行商与已知关联实体。标题、发行标签和档案收录范围来自回溯资料。</p>
+<p>每个发行商月可以有不止一部新作，上方列出与候选旧作有系列联系的代表新作。选择的旧作在上架月高于自身基期即算命中。这个实验检验选款能力，不能测量推荐曝光带来的新增收入。可用同目录的逐款预测表复核。</p></details>
+</main>
+<script>
+const data=__DATA__;
+const id=x=>document.getElementById(x);
+let menu=[],task=0,fam=1,actual=false;
+function draw(){
+ const set=menu[id('events').selectedIndex];id('list').replaceChildren();
+ for(const [key,pick] of [['act',!task],['sale',!!task],['hist',!fam],['series',!!fam]])id(key).setAttribute('aria-pressed',pick);
+ id('rand').disabled=!menu.length;id('reveal').disabled=!menu.length;
+ id('reveal').textContent=actual?'再猜一次':'揭晓结果';
+ if(!set){id('title').textContent='没有匹配的游戏';for(const k of ['outcome','info','bench'])id(k).textContent='';return}
+ id('title').textContent=set.titles;id('info').textContent=set.date+'　/　'+set.pub+'　/　第 '+set.fold+' 折　/　'+set.games.length+' 款候选';
+ const h=task?4:2,y=task?7:6,idx=h+fam;
+ const sortBy=(v,i)=>v.games.slice().sort((a,b)=>b[i]-a[i]);
+ const best=(v,i)=>sortBy(v,i)[0];
+ const percent=x=>(x*100).toFixed(1)+'%';
+ const show=(text)=>{let cell=document.createElement('td');cell.textContent=text;return cell};
+ sortBy(set,idx).forEach((row,j)=>{
+ let tr=document.createElement('tr');if(!j)tr.className='pick';
+ tr.append(show((j?'':'首选　')+row[0]),show(row[1]?'同系列':'其他旧作'),show(percent(row[h])),show(percent(row[h+1])),show(actual?(row[y]?'是':'否'):'—'));
+ id('list').append(tr)});
+ const hits=i=>menu.reduce((s,e)=>s+best(e,i)[y],0);
+ const h0=hits(h),h1=hits(h+1);
+ id('bench').textContent='当前筛选共 '+menu.length+' 组。历史模型命中 '+h0+' 次，加系列后 '+h1+' 次，命中率变化 '+((h1-h0)*100/menu.length).toFixed(2)+' 个百分点。';
+ const a=best(set,h),b=best(set,h+1);
+ id('outcome').textContent=actual?(a[8]===b[8]?'两种模型选了同一款。': '加入系列后换了首选。')+'历史模型'+(a[y]?'命中':'未中')+'，加系列后'+(b[y]?'命中':'未中')+'。':'试着切换预测目标，再比较两个模型的首选。';
+}
+function choose(){actual=false;draw()}
+function filter(){
+ const q=id('filter').value.trim().toLowerCase(),p=id('period').selectedIndex;
+ menu=data.filter(v=>(!p||(p===1)===(v.date<'2021'))&&[v.titles,v.pub,...v.games.map(x=>x[0])].join(' ').toLowerCase().includes(q));
+ id('events').replaceChildren(...menu.map(x=>new Option(x.date+'　'+x.titles)));choose()
+}
+id('act').onclick=()=>{task=0;choose()};id('sale').onclick=()=>{task=1;choose()};
+id('hist').onclick=()=>{fam=0;draw()};id('series').onclick=()=>{fam=1;draw()};
+id('period').onchange=id('filter').oninput=filter;id('events').onchange=choose;
+id('rand').onclick=()=>{id('events').selectedIndex=Math.floor(Math.random()*menu.length);choose()};
+id('reveal').onclick=()=>{actual=!actual;draw()};filter();
+</script></html>
