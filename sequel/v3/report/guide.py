@@ -28,6 +28,9 @@ for n,file in enumerate(('00队友交接.md','答辩速查.md')):
         elif t.startswith('## '):
             if n:add('答辩速查　'+t[3:],20,32,12,heading=True,new=True)
             else:add(t[3:],14,25,6,2,True,c='006D70')
+        elif t.startswith('《') and '——' in t:
+            add(t.replace('——', '\n——', 1),12,20,8,c='43606C')
         elif t.startswith('### '):add(t[4:],13,22,4,4,True,c='006D70')
         else:add(t.removeprefix('- '),11 if not n else 11.5,19 if not n else 20)
+(root/'.cache').mkdir(exist_ok=True)
 d.save(root/'.cache/三人排练与答辩.docx')

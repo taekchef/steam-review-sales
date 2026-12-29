@@ -224,6 +224,6 @@ await finalizePresentation({
 });
 console.log('FINAL',finalPath);
 if(num>18){
- await fs.copyFile(finalPath,'delivery/第11组课堂展示V3.pptx');
- await fs.writeFile('delivery/逐页讲稿.md','# '+title+'\n\n第 11 组　课堂讲稿　　1 至 20 页为主讲，第 21 页起备查。\n\n'+script.join('\n\n')+'\n');
+ // Retain the historical 26-slide build separately from the editable 29-slide edition.
+ await fs.writeFile(path.join(base,'slideout','逐页讲稿-26页.md'),'# '+title+'\n\n第 11 组　课堂讲稿　　1 至 20 页为主讲，第 21 页起备查。\n\n'+script.join('\n\n')+'\n');
 }

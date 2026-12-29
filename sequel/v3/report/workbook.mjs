@@ -43,17 +43,20 @@ band(a,14,9,'如何复核',bold,dark);
 band(a,15,9,'每一行先算在线与估销量各多命中多少次，分别除以组数。用前者减后者，得到最后一列。',white,grey,11,31,false);
 band(a,16,9,'全期包括早期和后期。两份档案有重叠，跨档不能相加。成对排序和长期结果另见论文表 12、17。',white,grey,11,31,false);
 band(a,17,9,'课件图表页提供可复制的数值，论文各表页保留正文精度。修改此表不会同步改动 Word 或 PowerPoint。',white,grey,11,31,false);
-const c=sheet('课件图表',[358,256,260],'课堂展示的八张图','按课件顺序排列。带百分号的图使用百分数本身，粘贴到 PowerPoint 时无需再乘 100。',teal);
+const c=sheet('课件图表',[330,240,218,220],'课堂展示的 18 张图','按 29 页课件顺序排列。比例以百分数显示，百分点以数值显示。所有数据取自可编辑图表。',teal);
 const p=sheet('论文各表',[334,235,245,212,185],'论文的二十一张表','保留论文里的原始表述、区间和精度。表头上方列出可复查的文件，上版指第二版研究目录。',teal);
-for(const [s,src,n] of [[c,charts,3],[p,tables,5]]){
+for(const [s,src,n] of [[c,charts,4],[p,tables,5]]){
  let i=5;
  for(const [title,ref,values] of src){
    band(s,i,n,title,bold,dark,12,35);
    band(s,i+1,n,'来源　'+ref,white,grey,10,28,false);
    grid(s,i+2,values,s===c?32:47);
    if(s===c){
-     const prec=title.startsWith('第 12 ')?'0.000':title.startsWith('第 4 ')||title.startsWith('第 8 ')?'0.00':title.startsWith('第 18 ')?'0.0':'#,##0';
-     s.getRangeByIndexes(i+2,1,values.length-1,values[0].length-1).setNumberFormat(prec);
+     const page=Number(title.split(' ')[1]);
+     const prec=[3,6,8,20,27,29].includes(page)?'0.0%':[16,25].includes(page)?'0.00%':
+       [5,12,19].includes(page)?'#,##0': [17,18].includes(page)?'0.000':'0.00';
+     const start=page===16?0:1;
+     s.getRangeByIndexes(i+2,start,values.length-1,values[0].length-start).setNumberFormat(prec);
    }
    i+=values.length+3;
  }
@@ -66,7 +69,7 @@ if(Math.abs(a.getRange('I10').values[0][0]-14/287*100)>1e-8)throw Error('Recalcu
 a.getRange('D10').values=[[167]];wb.recalculate();
 const errors=await wb.inspect({kind:'match',searchTerm:'#REF!|#DIV/0!|#VALUE!|#NAME[?]|#N/A|#NUM!|#NULL!|#SPILL!|#CALC!',options:{useRegex:true,maxResults:10}});
 console.log(errors.ndjson,a.getRange('I10').values);
-for(const [s,k,idx] of [[a,'A1:I17',1],[c,'A1:C21',2],[p,'A1:E22',3]]){
+for(const [s,k,idx] of [[a,'A1:I17',1],[c,'A1:D21',2],[p,'A1:E22',3]]){
  const blob=await wb.render({sheetName:s.name,range:k,scale:.93,format:'png'});
  await fs.writeFile(path.join(root,'.cache','sheet'+idx+'.png'),new Uint8Array(await blob.arrayBuffer()));
 }

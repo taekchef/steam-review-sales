@@ -27,7 +27,7 @@ def main():
         for script in ['policy/evaluate','policy/bridge','policy/factor','policy/complement','policy/scale',
                        'drift/run','mechanisms/run','markets/run','usa/run','report/demo']:
             run(script+'.py')
-    for script in ['policy/verify','drift/audit','mechanisms/verify','markets/verify','verify']:
+    for script in ['policy/verify','drift/audit','mechanisms/verify','markets/verify','verify','report/check_charts']:
         run(script+'.py')
     print('Completed V3. The primary snapshot and V2 were read only.')
 if __name__=='__main__':main()

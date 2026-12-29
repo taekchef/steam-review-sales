@@ -1,38 +1,64 @@
-# 表面好评率会骗人吗？
+# 续作是前作最好的广告，还是最大的对手？
+**——剧情延续、玩法替代与系列游戏的长尾销量研究**
 
-经济金融机器学习期末小组项目 · 2026 年 12 月
+经济金融机器学习 · 第 11 组 · V3
 
-拿到一款 Steam 游戏的首周评论数和好评率后，再看给差评的玩家玩了多久、抱怨了什么，能否更准确地预测第 8–60 天的销量？
+[**下载队友交接包**](sequel/v3/第11组-队友交接包V3.zip?raw=true)　[29 页可编辑 PPT](sequel/v3/delivery/第11组课堂展示V3.pptx?raw=true)　[课堂预览](sequel/v3/delivery/第11组课堂主讲V3.pdf)　[论文 PDF](sequel/v3/delivery/第11组研究报告V3.pdf)　[论文 Word](sequel/v3/delivery/第11组研究报告V3.docx?raw=true)　[数据与复算](sequel/v3/README.md)
 
-**在 2,281 款较晚发售的测试游戏中，新增信息只让第三方销量估计区间的拟合略有改善。** 发行商披露的收入和净销量案例还不足以证明，这些信息能稳定提高对真实销量的预测能力。
+新作上架，发行商只有一个推荐位。知道哪些旧作与新作同属一个系列，能否更准确地选出当月会增长的那一款？
 
-[阅读正式报告](completion_work/deliverables/steam_research_full_report_20261209.md) · [Word 报告](completion_work/deliverables/steam_research_full_report_20261209.docx) · [答辩演示文稿](completion_work/deliverables/steam_research_defense_20261209.pptx) · [下载复算数据和原始证据](https://github.com/taekchef/steam-review-sales/releases/tag/data-20261209) · [小组空间与 PDF](https://chatgpt.com/space/page_68c9b73b9928819185fa3cb4a433e915)
+**在 287 次样本外选择中，加入系列信息让模型多选对 14 次在线增长，只多选对 1 次估销量增长。** 已经拥有游戏的玩家可以直接重玩，新买家则可以选择新版。两种需求值得分开预测。
 
-## 正式研究 · 12 月 9 日
+<a href="sequel/v3/report/preview/slide10.png"><img src="sequel/v3/report/preview/slide10.png" width="49%" alt="同发行商配对的月度增长概率差，上架当月在线为 22.31 个百分点，估销量为 2.39 个百分点"></a>
+<a href="sequel/v3/report/preview/slide16.png"><img src="sequel/v3/report/preview/slide16.png" width="49%" alt="样本外 ROC 曲线，等权集成的 AUC 较高，成对排序选对第一名的次数较多"></a>
 
-| 要查看的内容 | 文件 |
-| --- | --- |
-| 如何划分样本、构建模型和比较预测 | [分析代码](completion_work/analysis/) · [研究设计](completion_work/analysis/ANALYSIS_PLAN.md) · [主要结果](completion_work/analysis/RESEARCH_RESULTS_ZH.md) |
-| 11,398 款游戏的解释变量、销量区间和样本划分 | [建模数据](completion_work/deliverables/game_level_model_data_20261209.csv) · [字段说明](completion_work/deliverables/MODEL_DATA_README_ZH.md) |
-| 14,958 款游戏的首周评论汇总和各阶段样本量 | [首周评论](completion_work/reviews/firstweek_counts.csv) · [样本覆盖](completion_work/registry/coverage_summary.csv) |
-| 收集过程与结果核查 | [评论采集](completion_work/reviews/) · [销量证据](completion_work/targets/) · [核查脚本](completion_work/qa/) · [AI 辅助记录](completion_work/AI_ASSISTANCE_RECORD.md) |
+## 系列信息有多大用处？
 
-### 离线复算
+| 问题 | 月均在线增长 | 估销量增长 |
+|---|---:|---:|
+| 系列旧作相对同厂对照的增长概率差（959 对） | +22.31 个百分点 | +2.39 个百分点 |
+| 基准模型首选命中次数（287 组） | 153 | 155 |
+| 加入系列标记后的首选命中次数（同一批候选） | **167** | **156** |
+| 首选命中率增益（95% 置信区间，百分点） | **+4.88** [1.16, 8.75] | **+0.35** [−0.73, 1.58] |
 
-登录有本仓库读取权限的 GitHub 账号，下载[核心包 01](https://github.com/taekchef/steam-review-sales/releases/download/data-20261209/steam_research_replay_core_01_20261209.zip) 和[核心包 02](https://github.com/taekchef/steam-review-sales/releases/download/data-20261209/steam_research_replay_core_02_20261209.zip)（共 532.54 MiB）。这两包已包含复算所需的代码、输入和对照结果。
+[同厂配对](sequel/v3/report/论文.md)衡量同期差异。[样本外预测](sequel/v3/policy/paired.csv)衡量模型提前选款的能力。两项预测增益相差 **4.53 个百分点**，按发行标签整组重抽的 95% 区间为 [0.66, 8.65]。这些结果无法直接换算成购买转化率或推荐位带来的增收。
 
-1. 把两份 ZIP 原名放进同一个空文件夹，分别解压到该文件夹并保留原压缩包。确认 `completion_work/` 与 `fullscale_work/` 并列。
-2. 激活 Python 3.12 虚拟环境，在上述文件夹中执行以下命令。验证脚本会另建副本，重跑六组分析，并与交付结果比较。
+## 数据从哪里来？
 
-```sh
-python -m pip install -r completion_work/analysis/requirements.txt
-python completion_work/verify_offline_replay.py --packages .
+| 数据 | 覆盖与用途 |
+|---|---|
+| [Steam 上架与系列关系](sequel/v3/report/论文.md) | 2015 年 5 月至 2024 年 6 月的原始样本含 **1,380** 次相关上架、**2,707** 对新旧作、**622** 个发行标签，涵盖续作、重制、移植和章节。 |
+| [在线与估销量](sequel/v3/policy/README.md) | Steam Charts 提供同时在线人数。Gamalytic 累计估销量按月差分，折算为 30 天销量。更新档双任务测试覆盖 78 个发行标签、4,715 条候选记录，均带 Action 标签。 |
+| [价格与折扣](sequel/v3/policy/quote_support.csv) | 美国、加拿大合计 6,491,198 条游戏月报价，用于区分价格变化与系列关系。 |
+| [俄罗斯零售](sequel/v3/markets/README.md) · [美国购买记录](sequel/v3/usa/README.md) | 俄罗斯 1C 广义非动作类有价成交 357,450 件，去重后较前版新增 114,342 件。美国同期新增 476 件。各渠道独立检验。 |
+
+## 如何做样本外预测？
+
+1. **定义增长。** 以发行商和上架月分组。旧作当月指标超过自身上架前第 4 至第 2 月均值即算增长。前一个月单独观察预热。
+2. **只改变系列信息。** 对同一批候选分别预测在线和估销量。基准模型等权合并逻辑回归与梯度提升树的预测概率，加入系列标记后重新训练，比较每组首选。
+3. **隔离时间和发行商。** 从 2017 年起逐年向前测试，训练标签最晚到上年 11 月。发行商分五折，剔除与测试集重叠的已知系列及游戏编号。
+4. **按决策评价模型。** 另在 903 组月均在线任务中，成对排序比等权集成多选对 14 组，差异的置信区间包含零。等权集成的整体区分能力更好，AUC 为 0.695，成对排序为 0.656。
+
+在[俄罗斯非动作类实付样本](sequel/v3/markets/results/ranking.csv)中，先预测是否成交，再预测成交后是否增长。按时间和系列双重留出 6,116 条记录，模型排名前 10% 中有 **47.0%** 实现增长，随机选择为 27.3%。相比直接预测增长的树模型，概率误差的改善仍有不确定性。
+
+## 什么条件会改变结论？
+
+- **[2021 年后的变化](sequel/v3/policy/joint_bridge.csv)**　更新档的在线预测增益从 7.75 降至 2.53 个百分点，变化区间包含零。原档候选老化，其他旧作也更有竞争力。在两档共有的 203 组中，仅统一候选名单就让原档降幅从 17.79 缩至 8.77 个百分点。
+- **[剧情与玩法](sequel/v3/mechanisms/README.md)**　剧情直连没有稳定预示补购。在新版能接替旧版核心用途的 12 场可比上架中，被接替旧作的相对在线优势随后全部减弱。进一步扣除往年同期变化后，证据变弱。
+- **[提前购买与折扣](sequel/v3/mechanisms/volume.csv)**　383 对早期估销量领先的旧作中，一年后 247 对仍领先，120 对累计转负，16 对接近抵消。事后加入同期价格和促销，短期估销量对数变化的平均绝对误差下降 20.5%，这部分信息在预测时尚不可知。
+- **[系列内部的需求分配](sequel/v3/markets/results/allocation.csv)**　俄罗斯 16 场年度换代中有 14 场出现系列总销量上升、旧作销量下降。做收入预算时，应同时估计系列总量与各款份额。
+
+## 复核与协作
+
+下载完整仓库，在根目录使用 Python 3.12 运行以下命令。安装依赖后可离线核验，无需重新训练。
+
+```bash
+cd sequel/v3
+python -m pip install -r requirements.txt
+python -B check_files.py
+python -B run.py --check
 ```
 
-运行成功时终端显示 `PASS`，核对记录保存在 `completion_work/qa/offline_replay_qa.json`。需要追溯原始数据时，见[发布页的来源证据、评论包和校验清单](https://github.com/taekchef/steam-review-sales/releases/tag/data-20261209)。分项分析和报告重建见[复算说明](completion_work/RUN_ALL.md)。
+[完整重训与证据索引](sequel/v3/README.md) · [三人排练](sequel/v3/delivery/00队友交接.md) · [逐页讲稿](sequel/v3/delivery/逐页讲稿.md) · [图表底数](sequel/v3/delivery/图表底数与核对V3.xlsx?raw=true) · [逐款预测](sequel/v3/delivery/287组逐款预测.csv)
 
-## 早期试验 · 12 月 8 日
-
-[38 款游戏的试验记录](PILOT.md)使用逐日销量估计。对应的代码、数据和输出留在根目录的 [Code](Code/)、[data](data/)、[expansion](expansion/) 和 [results](results/) 中，`pilot-20261208` 分支保留当时的版本。
-
-两轮研究的原始提交均已保留。正式版归档中的作者标识记录 AI 辅助研究过程，组员贡献以实际分工为准。
+历史版本　[V2](sequel/v2/README.md) · [初版交接](sequel/HANDOFF.md) · [早期项目《表面好评率会骗人吗？》](README-reviews.md)
