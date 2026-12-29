@@ -12,7 +12,8 @@ from fit import fit
 from sklearn.metrics import roc_auc_score, roc_curve
 
 
-def monthly(z):
+def monthly_gaps():
+    """Return group-weighted differences in growth rates, months -1 through +12, in pp."""
     with ZipFile(ORIG) as original:
         path, = (p for p in original.namelist() if p.endswith('/results/joint_matches.csv'))
         pairs = pd.read_csv(original.open(path))
@@ -36,7 +37,11 @@ def monthly(z):
         if k == 0:
             assert (ok.sum(), len(grouped)) == (959, 358)
         curve.append([100 * (grouped[m] - grouped['ref_' + m]).mean() for m in ('a', 's')])
-    np.testing.assert_allclose(np.asarray(curve).T, chart(z, 10)[1][1:], atol=0.000051)
+    return np.asarray(curve).T
+
+
+def monthly(z):
+    np.testing.assert_allclose(monthly_gaps(), chart(z, 10)[1][1:], atol=0.000051)
 
 
 def roc(z):
