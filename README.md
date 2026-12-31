@@ -58,4 +58,4 @@ python -B check_files.py
 python -B run.py --check
 ```
 
-[完整重训与代码索引](sequel/v3/README.md) · [论文与图表数据](sequel/v3/delivery/图表底数与核对V3.xlsx?raw=true) · [V2](sequel/v2/README.md) · [初版](sequel/README.md) · [早期评论研究](README-reviews.md)
+[完整重训与代码索引](sequel/v3/README.md) · [论文与图表数据](sequel/v3/delivery/图表底数与核对V3.xlsx?raw=true) · [AI 交互记录](AI/README.md) · [V2](sequel/v2/README.md) · [初版](sequel/README.md) · [早期评论研究](README-reviews.md)
